@@ -11,6 +11,7 @@ Two experiments on who is rich, middle or poor in Pakistan, using the HIES 2024-
 | [`2_mac_infographic/`](2_mac_infographic/) | **Experiment 2:** a 2024-25 update of the 2018 KIDE "Middle and Affluent Class" infographic, using fixed dollar-a-day lines | [2-page report](2_mac_infographic/outputs/MAC_report_2024_25.pdf) |
 | [`3_class_infographic/`](3_class_infographic/) | **Experiment 3:** one-page KIDE-style infographic of the five classes ($3/$6/$10/$20, 2023 PPP), by household: number of households, consumption, main income source, durable ownership | [infographic](3_class_infographic/outputs/class_infographic_2024_25.pdf) |
 | [`4_consumption_items/`](4_consumption_items/) | **Experiment 4:** meat consumption by class, and classes and meat by province and by the 31 divisions, with confidence intervals; checked against PBS food tables | [division chart](4_consumption_items/charts/divisions.png) |
+| [`5_food_items_by_area/`](5_food_items_by_area/) | **Experiment 5:** 16 important food and daily items from Section 6F (female questionnaire) in rural areas, smaller towns, large cities and Karachi & Lahore, for all households and for middle-class households only | [chart](5_food_items_by_area/charts/food_by_area_all.png) |
 
 Each folder has its own README with the results, its notebook, an `outputs/` folder, and instructions for re-running.
 

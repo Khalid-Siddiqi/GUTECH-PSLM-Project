@@ -135,6 +135,7 @@ def profile(mask):
     out["meat & fish kg/person/month, bought only"] = est(d.kg_pp_bought, mask)[0]
     out["eggs/person/month"] = est(d["kg_pp_Eggs"], mask)[0]
     out["meat & fish Rs/household/month"] = est(d.rs_meat, mask)[0]
+    out["meat & fish $/household/month (2023 PPP)"] = out["meat & fish Rs/household/month"] / RS_PER_USD23
     out["meat & fish % of food spending"] = est(d.rs_meat, mask, ratio_den=d.food_pbs)[0] * 100
     return out
 

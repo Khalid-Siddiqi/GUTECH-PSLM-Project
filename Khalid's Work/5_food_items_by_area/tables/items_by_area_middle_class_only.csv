@@ -1,0 +1,65 @@
+item,unit,area,sample_households,% households consuming,quantity per person per month,qty lo,qty hi,Rs per household per month,$ per household per month (2023 PPP)
+Wheat & flour,kg,Rural,4277,98.763,8.062,7.923,8.201,3725.649,54.823
+Wheat & flour,kg,Smaller cities & towns,1040,99.060,6.984,6.751,7.216,3602.692,53.014
+Wheat & flour,kg,Large cities,1195,98.802,6.437,6.251,6.622,3323.307,48.902
+Wheat & flour,kg,Karachi & Lahore,1125,98.718,5.274,5.075,5.472,2805.957,41.290
+Rice,kg,Rural,4277,93.666,1.133,1.087,1.179,1322.418,19.459
+Rice,kg,Smaller cities & towns,1040,95.505,1.301,1.111,1.490,1416.457,20.843
+Rice,kg,Large cities,1195,96.500,0.829,0.749,0.909,1192.543,17.548
+Rice,kg,Karachi & Lahore,1125,96.350,0.984,0.944,1.024,1317.505,19.387
+Pulses,kg,Rural,4277,96.250,0.315,0.306,0.324,589.776,8.679
+Pulses,kg,Smaller cities & towns,1040,96.796,0.272,0.254,0.291,541.369,7.966
+Pulses,kg,Large cities,1195,96.906,0.259,0.246,0.272,518.189,7.625
+Pulses,kg,Karachi & Lahore,1125,98.035,0.327,0.313,0.342,634.608,9.338
+"Milk, fresh",litres,Rural,4277,95.439,9.036,8.810,9.262,8304.717,122.204
+"Milk, fresh",litres,Smaller cities & towns,1040,94.843,7.401,7.010,7.792,7189.180,105.789
+"Milk, fresh",litres,Large cities,1195,95.922,7.579,7.258,7.900,8233.035,121.149
+"Milk, fresh",litres,Karachi & Lahore,1125,92.547,6.190,5.934,6.447,6918.652,101.808
+"Milk, packaged",litres,Rural,4277,3.079,0.060,0.043,0.078,82.838,1.219
+"Milk, packaged",litres,Smaller cities & towns,1040,5.778,0.088,0.058,0.119,119.540,1.759
+"Milk, packaged",litres,Large cities,1195,5.574,0.091,0.057,0.125,125.601,1.848
+"Milk, packaged",litres,Karachi & Lahore,1125,6.234,0.092,0.058,0.126,140.523,2.068
+Vegetable ghee,kg,Rural,4277,80.870,0.858,0.835,0.880,2152.563,31.675
+Vegetable ghee,kg,Smaller cities & towns,1040,63.474,0.613,0.561,0.665,1514.102,22.280
+Vegetable ghee,kg,Large cities,1195,66.549,0.600,0.556,0.643,1594.524,23.463
+Vegetable ghee,kg,Karachi & Lahore,1125,48.701,0.328,0.292,0.365,867.429,12.764
+Cooking oil,litres,Rural,4277,31.480,0.274,0.257,0.290,746.696,10.988
+Cooking oil,litres,Smaller cities & towns,1040,52.041,0.452,0.409,0.494,1318.739,19.405
+Cooking oil,litres,Large cities,1195,55.384,0.481,0.446,0.517,1412.671,20.787
+Cooking oil,litres,Karachi & Lahore,1125,76.792,0.739,0.697,0.780,1948.783,28.676
+Sugar,kg,Rural,4277,96.885,1.648,1.605,1.691,1340.114,19.720
+Sugar,kg,Smaller cities & towns,1040,97.974,1.381,1.319,1.443,1186.803,17.464
+Sugar,kg,Large cities,1195,98.308,1.263,1.210,1.317,1087.398,16.001
+Sugar,kg,Karachi & Lahore,1125,96.940,0.965,0.921,1.008,782.061,11.508
+Tea,grams,Rural,4277,98.984,105.359,102.822,107.896,898.856,13.227
+Tea,grams,Smaller cities & towns,1040,99.349,95.856,91.402,100.310,850.771,12.519
+Tea,grams,Large cities,1195,98.510,87.495,82.298,92.693,851.663,12.532
+Tea,grams,Karachi & Lahore,1125,96.681,95.013,90.198,99.828,783.777,11.533
+"Meat (beef, mutton, chicken)",kg,Rural,4277,89.362,0.701,0.671,0.731,3195.915,47.028
+"Meat (beef, mutton, chicken)",kg,Smaller cities & towns,1040,93.897,0.673,0.624,0.723,3277.974,48.235
+"Meat (beef, mutton, chicken)",kg,Large cities,1195,93.504,0.672,0.635,0.710,3026.522,44.535
+"Meat (beef, mutton, chicken)",kg,Karachi & Lahore,1125,93.804,0.678,0.651,0.705,2824.177,41.558
+Eggs,number,Rural,4277,78.270,3.848,3.697,3.998,580.838,8.547
+Eggs,number,Smaller cities & towns,1040,81.604,3.905,3.600,4.210,585.648,8.618
+Eggs,number,Large cities,1195,82.743,4.104,3.769,4.440,589.482,8.674
+Eggs,number,Karachi & Lahore,1125,88.794,4.514,4.229,4.798,658.467,9.689
+Fresh fruit,,Rural,4277,89.153,,,,1429.441,21.034
+Fresh fruit,,Smaller cities & towns,1040,92.002,,,,1408.005,20.719
+Fresh fruit,,Large cities,1195,93.514,,,,1461.259,21.502
+Fresh fruit,,Karachi & Lahore,1125,94.094,,,,1334.155,19.632
+Vegetables,,Rural,4277,99.164,,,,3068.350,45.151
+Vegetables,,Smaller cities & towns,1040,99.196,,,,2724.568,40.092
+Vegetables,,Large cities,1195,99.032,,,,2994.375,44.062
+Vegetables,,Karachi & Lahore,1125,99.154,,,,2716.221,39.969
+Cold drinks,litres,Rural,4277,38.859,0.418,0.383,0.453,288.337,4.243
+Cold drinks,litres,Smaller cities & towns,1040,44.558,0.430,0.371,0.489,282.324,4.154
+Cold drinks,litres,Large cities,1195,46.423,0.396,0.351,0.442,304.624,4.483
+Cold drinks,litres,Karachi & Lahore,1125,36.952,0.346,0.293,0.399,230.635,3.394
+Bottled water,litres,Rural,4277,0.697,0.008,0.002,0.013,3.123,0.046
+Bottled water,litres,Smaller cities & towns,1040,3.018,0.100,0.025,0.175,27.341,0.402
+Bottled water,litres,Large cities,1195,0.549,0.007,-0.001,0.014,3.416,0.050
+Bottled water,litres,Karachi & Lahore,1125,0.870,0.012,0.001,0.023,6.689,0.098
+Eating out & takeaway,,Rural,4277,72.196,,,,1681.031,24.736
+Eating out & takeaway,,Smaller cities & towns,1040,82.750,,,,1706.324,25.109
+Eating out & takeaway,,Large cities,1195,90.578,,,,2141.094,31.506
+Eating out & takeaway,,Karachi & Lahore,1125,88.132,,,,2563.744,37.726

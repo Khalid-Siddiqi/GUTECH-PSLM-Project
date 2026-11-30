@@ -16,7 +16,7 @@
 | Meat and fish, kg per person per month | 0.23 | 0.43 | 0.79 | 1.30 | 2.18 | 0.69 |
 | ... of which bought (not own or gifted) | 0.20 | 0.38 | 0.69 | 1.15 | 2.02 | 0.62 |
 | Eggs per person per month | 1.1 | 2.2 | 4.0 | 6.1 | 9.1 | 3.4 |
-| Spending on meat and fish, Rs per household per month | 1,157 | 2,059 | 3,375 | 4,982 | 8,457 | 2,968 |
+| Spending on meat and fish, $ per household per month (2023 PPP) | 17.0 | 30.3 | 49.7 | 73.3 | 124.4 | 43.7 |
 | Meat and fish, % of food spending | 5.8 | 7.7 | 9.8 | 11.8 | 13.0 | 9.4 |
 
 - **An upper-class person eats about 9 times as much meat as a lower-class person** (2.18 vs 0.23 kg a month).
@@ -49,6 +49,15 @@
 - **Karachi (33%), Rawalpindi (32%) and Lahore (30%)** have the largest shares of upper-middle and upper households.
 - **Mirpur Khas is the clear outlier at the bottom:** 51% of its households are lower class, only 46% ate any meat in the last two weeks (85% nationally), and it eats 0.26 kg per person per month, the lowest of any division.
 
+**One-page infographic:** [`charts/meat_by_division_infographic.pdf`](charts/meat_by_division_infographic.pdf) shows all 31 divisions ranked by meat and fish per person, split into chicken, beef, mutton and fish, with households, % who ate meat and rupees spent. Built by [`build_meat_division_infographic.py`](build_meat_division_infographic.py) from `tables/by_division.csv`. Bold totals are those whose 95% interval excludes the national average.
+
+**Checked against the 2023 Census:**
+- The 31 divisions and all 136 census districts match the HIES coding scheme name for name.
+- HIES weighted households are 1.04 times the census for Pakistan, as expected from growth since 2023.
+- They are within ±15% of the census in 28 of 31 divisions. Dera Ismail Khan, Kohat and Bannu are 17–30% below.
+- This affects only household totals, not the per-person amounts or shares shown.
+- Details: [`../0_household_master/districts_vs_census_2023.py`](../0_household_master/districts_vs_census_2023.py). The infographic reads its numbers from that script's output table.
+
 **Districts are not possible for the whole population.** HIES codes districts only for **rural** households (127 districts, median 128 sample households, minimum 14); urban households carry only their division. District figures would cover rural areas only and would be very imprecise. PBS's district-level survey is PSLM-DLS, not HIES.
 
 ## Checks against the PBS report
@@ -69,7 +78,7 @@ For this check only, quantities are computed as PBS does: total quantity ÷ tota
 
 ## Notes
 
-- **Units.** The `unit` field in Section 6A is empty. The units are inferred from the implied prices (beef about Rs 1,000, mutton Rs 2,000, chicken Rs 600 per unit; eggs Rs 30), which means kilograms for meat and fish and number for eggs. They match PBS Table 3.7.C. Confirm in the questionnaire before publishing.
+- **Units.** The `unit` field in the data is empty, but the female questionnaire (Section 6F, Part A) gives them: kilograms for meat and fish, number for eggs. The implied prices agree (beef about Rs 1,000, mutton Rs 2,000, chicken Rs 600 per kg; eggs Rs 30 each).
 - **Recall.** Meat is asked for the last 14 days. "Ate in the last 14 days" is therefore a two-week measure; monthly amounts are the 14-day amounts × 2.17.
 - **Eid-ul-Adha** (7 June 2025) fell inside the fieldwork. Households interviewed in the two weeks after it report sacrifice meat as own production or gifts. These are 3.7% of the sample, close to the 3.8% a 14-day window takes from a full year, so Eid is fairly represented in an annual average. The "bought only" row shows the totals without it.
 - "Meat" in "ate meat" means beef, mutton, chicken or other poultry. "Meat and fish" quantities also include fish. Other poultry (27 households) is in the totals but not shown separately.
@@ -83,3 +92,4 @@ For this check only, quantities are computed as PBS does: total quantity ÷ tota
 | `tables/by_urban_rural.csv`, `tables/by_province.csv` | The same, by area and province, plus class shares |
 | `tables/by_division.csv` | The same for the 31 divisions, with sample households, PSUs and a small-sample flag |
 | `charts/meat_by_class.png`, `charts/classes_by_province.png`, `charts/divisions.png` | The three charts above |
+| `build_meat_division_infographic.py`, `charts/meat_by_division_infographic.pdf/.png` | One-page A4 infographic of meat and fish in all 31 divisions |
