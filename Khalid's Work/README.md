@@ -9,6 +9,8 @@ Two experiments on who is rich, middle or poor in Pakistan, using the HIES 2024-
 | [`0_household_master/`](0_household_master/) | **Household master file:** one row per household (30,123 × 234 columns) built from all household, person and item files, plus a comparison of HIES totals with Census 2023 | [household_master.csv](0_household_master/outputs/household_master.csv) + [codebook](0_household_master/outputs/household_master_codebook.csv) |
 | [`1_social_classes/`](1_social_classes/) | **Experiment 1:** machine learning (weighted K-means and KNN) splits the population into 5 classes by spending, then checks the classes against income | [5 classes chart](1_social_classes/outputs/test_a_classes.png) |
 | [`2_mac_infographic/`](2_mac_infographic/) | **Experiment 2:** a 2024-25 update of the 2018 KIDE "Middle and Affluent Class" infographic, using fixed dollar-a-day lines | [2-page report](2_mac_infographic/outputs/MAC_report_2024_25.pdf) |
+| [`3_class_infographic/`](3_class_infographic/) | **Experiment 3:** one-page KIDE-style infographic of the five classes ($3/$6/$10/$20, 2023 PPP), by household: number of households, consumption, main income source, durable ownership | [infographic](3_class_infographic/outputs/class_infographic_2024_25.pdf) |
+| [`4_consumption_items/`](4_consumption_items/) | **Experiment 4:** meat consumption by class, and classes and meat by province and by the 31 divisions, with confidence intervals; checked against PBS food tables | [division chart](4_consumption_items/charts/divisions.png) |
 
 Each folder has its own README with the results, its notebook, an `outputs/` folder, and instructions for re-running.
 
