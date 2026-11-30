@@ -1,0 +1,15 @@
+# Official published figures that a build of each round must reproduce, within tolerance_pct.
+# measure: mean_hh_size = household-weighted mean of hh.size; mean_income_full = household-weighted mean of income.full;
+#          mean_cons_total = household-weighted mean of cons.total (both Rs per month).
+# value_nov2026 = value from the household master file in Khalid's Work (pre-package), for reference only.
+# Tolerance for money measures is 5% in Phase 0, to be tightened in Phase 1 once the definitions are reconciled with PBS.
+round,measure,scope,value,unit,source,tolerance_pct,value_nov2026
+hies_2024_25,mean_hh_size,all,5.98,persons,PBS HIES 2024-25 report Table 3.2 (p. 11),0.5,5.98
+hies_2024_25,mean_hh_size,urban,5.69,persons,PBS HIES 2024-25 report Table 3.2 (p. 11),0.5,5.69
+hies_2024_25,mean_hh_size,rural,6.18,persons,PBS HIES 2024-25 report Table 3.2 (p. 11),0.5,6.18
+hies_2024_25,mean_income_full,all,82179,Rs per month,PBS HIES 2024-25 report Table 3.5.A (p. 16),5,84057
+hies_2024_25,mean_income_full,urban,96767,Rs per month,PBS HIES 2024-25 report Table 3.5.A (p. 16),5,99867
+hies_2024_25,mean_income_full,rural,72157,Rs per month,PBS HIES 2024-25 report Table 3.5.A (p. 16),5,73195
+hies_2024_25,mean_cons_total,all,79150,Rs per month,PBS HIES 2024-25 report section 3.7,5,81351
+hies_2024_25,mean_cons_total,urban,95533,Rs per month,PBS HIES 2024-25 report section 3.7 (p. 17),5,98224
+hies_2024_25,mean_cons_total,rural,67894,Rs per month,PBS HIES 2024-25 report section 3.7 (p. 17),5,69759

@@ -1,0 +1,12 @@
+# Conversion parameters. Every value carries its source. Never hard-code these in analysis code.
+# Rs per international $ = PPP conversion factor for private consumption (World Bank WDI, PA.NUS.PRVT.PP).
+# CPI = consumer price index, 2010 = 100 (World Bank WDI, FP.CPI.TOTL).
+# Values as used in Khalid's Work (Nov 2026); retrieval date to be recorded when the WDI pull is automated (Phase 1).
+parameter,country,year,value,unit,source,indicator,note
+ppp_private_consumption,PAK,2023,59.2849,Rs per international $,World Bank WDI,PA.NUS.PRVT.PP,Project standard base (2023 PPP)
+ppp_private_consumption,PAK,2011,25.495556,Rs per international $,World Bank WDI,PA.NUS.PRVT.PP,Used only to replicate 2011-PPP work (KIDE 2018/2019; Experiment 2)
+cpi,PAK,2010,100,index 2010=100,World Bank WDI,FP.CPI.TOTL,
+cpi,PAK,2011,111.91609,index 2010=100,World Bank WDI,FP.CPI.TOTL,
+cpi,PAK,2023,343.42108,index 2010=100,World Bank WDI,FP.CPI.TOTL,
+cpi,PAK,2024,386.80386,index 2010=100,World Bank WDI,FP.CPI.TOTL,
+cpi,PAK,2025,400.51819,index 2010=100,World Bank WDI,FP.CPI.TOTL,HIES 2024-25 price level = average of 2024 and 2025
