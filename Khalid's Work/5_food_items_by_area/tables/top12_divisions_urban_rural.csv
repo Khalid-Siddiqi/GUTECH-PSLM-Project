@@ -1,0 +1,27 @@
+area,division,sample_households,population (m),spending per person ($/day),% households MAC,MAC lo,MAC hi
+Urban,Rawalpindi (Punjab),499,6.249,9.154,68.636,61.321,75.952
+Urban,Karachi (Sindh),1964,17.842,9.902,68.012,63.493,72.531
+Urban,Lahore (Punjab),1374,15.243,9.318,67.572,63.417,71.727
+Urban,Gujranwala (Punjab),627,7.464,8.203,61.844,56.031,67.657
+Urban,Faisalabad (Punjab),542,6.129,9.342,60.336,52.747,67.925
+Urban,Malakand (KP),332,0.975,7.364,57.191,50.857,63.526
+Urban,Sargodha (Punjab),287,2.762,7.501,56.345,47.872,64.817
+Urban,Peshawar (KP),854,2.739,7.571,54.760,48.789,60.730
+Urban,Hyderabad (Sindh),499,4.527,7.528,52.995,44.783,61.207
+Urban,Bahawalpur (Punjab),380,3.995,7.558,45.952,37.269,54.634
+Urban,Multan (Punjab),429,4.443,6.092,39.743,32.078,47.409
+Urban,Dera Ghazi Khan (Punjab),237,2.750,5.390,31.667,23.927,39.406
+Urban,Pakistan,10960,92.931,8.353,58.775,57.026,60.524
+Rural,Rawalpindi (Punjab),730,5.667,7.574,66.000,60.909,71.090
+Rural,Gujranwala (Punjab),1381,10.641,7.362,55.903,52.591,59.216
+Rural,Karachi (Sindh),249,1.393,6.360,55.589,44.633,66.546
+Rural,Lahore (Punjab),699,6.324,7.068,54.037,47.417,60.657
+Rural,Faisalabad (Punjab),1004,9.674,6.704,48.010,43.715,52.304
+Rural,Malakand (KP),928,9.406,5.720,38.665,32.606,44.724
+Rural,Sargodha (Punjab),830,6.748,5.588,37.221,33.177,41.266
+Rural,Peshawar (KP),688,8.821,5.076,31.629,26.318,36.940
+Rural,Multan (Punjab),1082,10.261,5.067,26.386,21.536,31.236
+Rural,Bahawalpur (Punjab),1086,9.248,4.714,23.711,19.191,28.230
+Rural,Dera Ghazi Khan (Punjab),1148,10.961,4.303,19.730,15.901,23.559
+Rural,Hyderabad (Sindh),1715,7.198,3.995,18.419,15.047,21.791
+Rural,Pakistan,19163,146.892,5.463,34.879,33.821,35.936

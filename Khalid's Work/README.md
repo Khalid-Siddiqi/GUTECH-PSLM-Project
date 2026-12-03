@@ -15,6 +15,8 @@ Two experiments on who is rich, middle or poor in Pakistan, using the HIES 2024-
 
 Each folder has its own README with the results, its notebook, an `outputs/` folder, and instructions for re-running.
 
+**Abbreviations** (Div 10, Pak3, TAC, PCC, MAC, Dur5 and others) are defined in [`ABBREVIATIONS.md`](ABBREVIATIONS.md).
+
 **PDF reports:**
 - [Benchmarking HIES 2024-25 against the 2023 Census](0_household_master/HIES_vs_Census_2023.pdf)
 - [Consumption-Based Social Classes in Pakistan](1_social_classes/HOW_CLASSES_ARE_DEFINED.pdf)

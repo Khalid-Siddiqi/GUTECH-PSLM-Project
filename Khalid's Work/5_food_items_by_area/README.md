@@ -75,7 +75,39 @@ Script: [`build_food_infographics.py`](build_food_infographics.py). Every amount
 - **[Class heatmap](charts/food_by_class_heatmap.png):** every item by class. Wheat barely changes (×1.3 from lower to upper class); fruit ×16, cold drinks ×22, eating out ×25 and packaged milk ×36. **Vegetable ghee is the only item the upper class uses less of** than the lower-middle class, because richer households switch to cooking oil (×13).
 - **[City heatmap](charts/food_by_city_heatmap.png):** the urban parts of the 10 largest cities' divisions. Karachi stands out for cooking oil, packaged milk, bottled water and eating out, and uses the least vegetable ghee. Peshawar has the most packaged milk and vegetable ghee. Quetta has the least fresh milk (2.0 litres) and the most sugar. Multan (7.8 kg) and Quetta (7.1 kg) eat the most wheat; Karachi, Lahore and Hyderabad the least (about 5.2 kg). Islamabad (91 households, 8 PSUs) is indicative only.
 
-`food_data.py` holds the households, areas, classes, items and estimator shared by both scripts.
+- **[Urban consumer markets: the 12 largest urban divisions (A4 landscape)](charts/urban_divisions_infographic.pdf):** urban areas of the 12 divisions with the largest urban population (82% of urban Pakistan), built by [`build_urban_divisions_infographic.py`](build_urban_divisions_infographic.py).
+  - **Ten bar charts,** with the same 12 cities in the same order in each:
+    - 2 market-size charts: households, and spending per person;
+    - 8 key items: wheat, cooking oil, ghee, fresh milk, meat, eggs, fruit, eating out.
+  - **Each chart** has its values on the bars and a dashed line for the urban average. Divisions with small samples have lighter bars.
+  - **Tables with all 16 items:**
+    - `tables/urban_divisions_items.csv`, with confidence intervals and tests against the rest of urban Pakistan;
+    - `tables/urban_divisions_market.csv`, with households, population, consumption and the class share.
+
+- **[Pakistan's 12 largest divisions (A4)](charts/top12_divisions_infographic.pdf):** the 12 most populous divisions (71% of the population), urban and rural together, ranked by % of households in the middle and upper class (MAC: $6 or more per person a day). Built by [`build_top12_divisions_infographic.py`](build_top12_divisions_infographic.py).
+  - **Table:** population (total, urban, rural), spending per person, % MAC and eating out.
+  - **Durable goods:** % of households owning nine items, with the same definitions as Experiment 3.
+  - **Data:** `tables/top12_divisions_profile.csv`, which includes the confidence interval for % MAC.
+
+- **[Urban and rural table for the 12 largest divisions (A4)](charts/top12_divisions_urban_rural_tables.pdf):** one table, largest division first, with population (urban, rural) and spending per person (urban, rural) side by side to two decimals. Built by [`build_top12_urban_rural_tables.py`](build_top12_urban_rural_tables.py).
+  - `tables/top12_divisions_urban_rural_one_table.csv` holds the table.
+  - `tables/top12_divisions_urban_rural.csv` adds % MAC with confidence intervals.
+
+- **[Div 10: urban areas of 10 large divisions (A4)](charts/div10_urban_table.pdf):** the 12 most populous divisions minus D.G. Khan and Malakand, urban areas only. Built by [`build_div10_urban_table.py`](build_div10_urban_table.py).
+  - **Three shares of Pakistan:** 29.77% of the population, 43.85% of the MAC population (44.44% of MAC households) and 39.73% of total consumption.
+  - **Table:** % MAC (households), PCC ($ a day) and TAC ($ billion a year).
+  - **Data:** `tables/div10_urban_table.csv` and `tables/div10_urban_shares.csv`.
+
+- **[Div 10 and Pak3 (A4, 2 pages)](charts/pak3_table.pdf):** built by [`build_pak3_table.py`](build_pak3_table.py).
+  - **Page 1:** the three Div 10 shares of Pakistan and the 10 divisions' urban areas ranked by % MAC (with PCC and TAC). Data: `tables/div10_by_division.csv`.
+  - **Page 2:** the Pak3 table (Div 10, other urban and rural, together equal to Pakistan), with rows Pop, %Pop, TAC, %TAC, PCC, %MAC, % of total MAC, Dur5 (five durables) and Eat. Data: `tables/pak3_table.csv`.
+- **[Div 5 and Pak3 (A4, 2 pages)](charts/Pakistan_5_Major_Urban_Areas_2024-25.pdf):** the same two pages for **Div 5** (urban Karachi, Lahore, Gujranwala, Rawalpindi, Faisalabad).
+  - **Build command:** `python build_pak3_table.py 5`.
+  - **Page 1** adds comparison rows for Div 10, urban Pakistan and Pakistan.
+  - **Data:** `tables/Pakistan_5_Major_Urban_Areas_2024-25.csv` and `tables/div5_by_division.csv`.
+  - **Definitions:** see [`../ABBREVIATIONS.md`](../ABBREVIATIONS.md).
+
+`food_data.py` holds the households, areas, classes, items and estimator shared by the scripts.
 
 ## Checks against PBS Table 3.7.C (per capita quantities, urban and rural)
 

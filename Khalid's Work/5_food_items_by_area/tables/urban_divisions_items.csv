@@ -1,0 +1,209 @@
+item,unit (per person per month),division,sample_households,amount,amount lo,amount hi,diff vs rest of urban,diff lo,diff hi,significant
+Wheat & flour,kg,Karachi,1964,5.2349,5.0185,5.4513,-1.0103,-1.2477,-0.7729,True
+Wheat & flour,kg,Lahore,1374,5.1751,4.9849,5.3652,-1.0462,-1.2614,-0.8311,True
+Wheat & flour,kg,Gujranwala,627,6.0498,5.7218,6.3778,0.0108,-0.3302,0.3517,False
+Wheat & flour,kg,Rawalpindi,499,5.9402,5.5461,6.3343,-0.1066,-0.5112,0.2980,False
+Wheat & flour,kg,Faisalabad,542,6.9157,6.6258,7.2056,0.9396,0.6349,1.2443,True
+Wheat & flour,kg,Hyderabad,499,5.3218,4.9050,5.7386,-0.7575,-1.1842,-0.3308,True
+Wheat & flour,kg,Multan,429,7.7848,7.2804,8.2892,1.8351,1.3227,2.3475,True
+Wheat & flour,kg,Bahawalpur,380,6.5146,6.0264,7.0027,0.4962,-0.0004,0.9927,False
+Wheat & flour,kg,Sargodha,287,7.6987,7.2449,8.1525,1.7120,1.2492,2.1749,True
+Wheat & flour,kg,Dera Ghazi Khan,237,7.6851,6.9333,8.4368,1.6955,0.9384,2.4525,True
+Wheat & flour,kg,Peshawar,854,6.3761,6.1388,6.6134,0.3443,0.0899,0.5986,True
+Wheat & flour,kg,Sukkur,236,6.3621,5.9060,6.8181,0.3294,-0.1357,0.7944,False
+Wheat & flour,kg,Urban Pakistan,10960,6.0399,5.9504,6.1294,,,,
+Rice,kg,Karachi,1964,1.0548,0.9901,1.1194,0.1028,0.0190,0.1866,True
+Rice,kg,Lahore,1374,0.9608,0.9206,1.0009,-0.0146,-0.0812,0.0520,False
+Rice,kg,Gujranwala,627,1.3935,1.3144,1.4725,0.4566,0.3642,0.5490,True
+Rice,kg,Rawalpindi,499,0.5393,0.4917,0.5868,-0.4636,-0.5307,-0.3965,True
+Rice,kg,Faisalabad,542,0.6186,0.5625,0.6748,-0.3800,-0.4536,-0.3065,True
+Rice,kg,Hyderabad,499,1.0759,0.6023,1.5495,0.1087,-0.3665,0.5839,False
+Rice,kg,Multan,429,0.3715,0.3323,0.4107,-0.6325,-0.6934,-0.5715,True
+Rice,kg,Bahawalpur,380,0.5985,0.5464,0.6506,-0.3913,-0.4611,-0.3215,True
+Rice,kg,Sargodha,287,0.4752,0.4011,0.5493,-0.5136,-0.6007,-0.4265,True
+Rice,kg,Dera Ghazi Khan,237,0.3985,0.3315,0.4655,-0.5919,-0.6730,-0.5107,True
+Rice,kg,Peshawar,854,0.4337,0.3774,0.4899,-0.5521,-0.6245,-0.4798,True
+Rice,kg,Sukkur,236,1.8205,1.5318,2.1092,0.8665,0.5743,1.1587,True
+Rice,kg,Urban Pakistan,10960,0.9729,0.9284,1.0173,,,,
+Pulses,kg,Karachi,1964,0.3452,0.3245,0.3659,0.0781,0.0562,0.0999,True
+Pulses,kg,Lahore,1374,0.3390,0.3205,0.3574,0.0677,0.0478,0.0876,True
+Pulses,kg,Gujranwala,627,0.2500,0.2231,0.2769,-0.0358,-0.0636,-0.0079,True
+Pulses,kg,Rawalpindi,499,0.2326,0.2092,0.2559,-0.0539,-0.0783,-0.0294,True
+Pulses,kg,Faisalabad,542,0.2664,0.2452,0.2877,-0.0178,-0.0402,0.0047,False
+Pulses,kg,Hyderabad,499,0.2135,0.1889,0.2382,-0.0733,-0.0989,-0.0476,True
+Pulses,kg,Multan,429,0.2213,0.2023,0.2402,-0.0649,-0.0852,-0.0446,True
+Pulses,kg,Bahawalpur,380,0.2030,0.1709,0.2351,-0.0836,-0.1165,-0.0507,True
+Pulses,kg,Sargodha,287,0.2894,0.2591,0.3198,0.0067,-0.0245,0.0378,False
+Pulses,kg,Dera Ghazi Khan,237,0.2756,0.2356,0.3156,-0.0076,-0.0482,0.0331,False
+Pulses,kg,Peshawar,854,0.3270,0.3054,0.3487,0.0451,0.0224,0.0679,True
+Pulses,kg,Sukkur,236,0.1622,0.1412,0.1832,-0.1234,-0.1456,-0.1013,True
+Pulses,kg,Urban Pakistan,10960,0.2830,0.2760,0.2899,,,,
+"Milk, fresh",litres,Karachi,1964,4.5105,4.1475,4.8736,-2.9387,-3.3517,-2.5257,True
+"Milk, fresh",litres,Lahore,1374,9.0386,8.5917,9.4854,2.6452,2.1606,3.1298,True
+"Milk, fresh",litres,Gujranwala,627,8.7197,7.7827,9.6567,2.0274,1.0750,2.9798,True
+"Milk, fresh",litres,Rawalpindi,499,6.5210,5.9662,7.0758,-0.3539,-0.9376,0.2298,False
+"Milk, fresh",litres,Faisalabad,542,8.4938,7.6842,9.3033,1.7613,0.9328,2.5899,True
+"Milk, fresh",litres,Hyderabad,499,5.3628,4.7666,5.9589,-1.5710,-2.1937,-0.9482,True
+"Milk, fresh",litres,Multan,429,8.3813,7.6270,9.1356,1.6083,0.8333,2.3833,True
+"Milk, fresh",litres,Bahawalpur,380,8.9831,7.8668,10.0995,2.2276,1.0977,3.3575,True
+"Milk, fresh",litres,Sargodha,287,9.6008,8.8158,10.3858,2.8370,2.0323,3.6418,True
+"Milk, fresh",litres,Dera Ghazi Khan,237,7.1765,6.3372,8.0158,0.3344,-0.5233,1.1922,False
+"Milk, fresh",litres,Peshawar,854,4.2030,3.8147,4.5913,-2.7126,-3.1395,-2.2858,True
+"Milk, fresh",litres,Sukkur,236,6.0039,5.3038,6.7040,-0.8670,-1.5890,-0.1449,True
+"Milk, fresh",litres,Urban Pakistan,10960,6.8520,6.6786,7.0254,,,,
+"Milk, packaged",litres,Karachi,1964,0.4345,0.2642,0.6048,0.3538,0.1830,0.5247,True
+"Milk, packaged",litres,Lahore,1374,0.0995,0.0602,0.1389,-0.0642,-0.1224,-0.0060,True
+"Milk, packaged",litres,Gujranwala,627,0.0516,0.0054,0.0978,-0.1096,-0.1701,-0.0492,True
+"Milk, packaged",litres,Rawalpindi,499,0.0888,0.0338,0.1437,-0.0682,-0.1353,-0.0012,True
+"Milk, packaged",litres,Faisalabad,542,0.0112,0.0014,0.0211,-0.1516,-0.1916,-0.1116,True
+"Milk, packaged",litres,Hyderabad,499,0.0202,0.0014,0.0390,-0.1397,-0.1822,-0.0971,True
+"Milk, packaged",litres,Multan,429,0.0318,-0.0030,0.0666,-0.1271,-0.1785,-0.0756,True
+"Milk, packaged",litres,Bahawalpur,380,0.0000,0.0000,0.0000,-0.1595,-0.1973,-0.1217,True
+"Milk, packaged",litres,Sargodha,287,0.0765,0.0279,0.1252,-0.0785,-0.1397,-0.0172,True
+"Milk, packaged",litres,Dera Ghazi Khan,237,0.0201,-0.0068,0.0470,-0.1365,-0.1824,-0.0906,True
+"Milk, packaged",litres,Peshawar,854,0.6345,0.4779,0.7911,0.4935,0.3326,0.6544,True
+"Milk, packaged",litres,Sukkur,236,0.0121,-0.0087,0.0328,-0.1436,-0.1860,-0.1013,True
+"Milk, packaged",litres,Urban Pakistan,10960,0.1526,0.1165,0.1887,,,,
+Vegetable ghee,kg,Karachi,1964,0.2157,0.1889,0.2425,-0.3401,-0.3742,-0.3059,True
+Vegetable ghee,kg,Lahore,1374,0.4822,0.4312,0.5331,-0.0055,-0.0597,0.0487,False
+Vegetable ghee,kg,Gujranwala,627,0.6356,0.5677,0.7034,0.1616,0.0914,0.2319,True
+Vegetable ghee,kg,Rawalpindi,499,0.3813,0.3121,0.4506,-0.1126,-0.1843,-0.0410,True
+Vegetable ghee,kg,Faisalabad,542,0.7215,0.6593,0.7837,0.2519,0.1870,0.3168,True
+Vegetable ghee,kg,Hyderabad,499,0.4083,0.2966,0.5200,-0.0826,-0.1957,0.0305,False
+Vegetable ghee,kg,Multan,429,0.6182,0.5694,0.6670,0.1383,0.0861,0.1905,True
+Vegetable ghee,kg,Bahawalpur,380,0.6954,0.5690,0.8217,0.2182,0.0906,0.3457,True
+Vegetable ghee,kg,Sargodha,287,0.6888,0.6030,0.7746,0.2086,0.1209,0.2963,True
+Vegetable ghee,kg,Dera Ghazi Khan,237,0.6905,0.5940,0.7869,0.2100,0.1119,0.3082,True
+Vegetable ghee,kg,Peshawar,854,0.8796,0.8153,0.9439,0.4024,0.3356,0.4691,True
+Vegetable ghee,kg,Sukkur,236,0.3531,0.2648,0.4413,-0.1366,-0.2267,-0.0465,True
+Vegetable ghee,kg,Urban Pakistan,10960,0.4867,0.4689,0.5044,,,,
+Cooking oil,litres,Karachi,1964,0.9678,0.9129,1.0227,0.5100,0.4501,0.5698,True
+Cooking oil,litres,Lahore,1374,0.5160,0.4594,0.5725,-0.0550,-0.1164,0.0063,False
+Cooking oil,litres,Gujranwala,627,0.5594,0.4555,0.6633,-0.0022,-0.1084,0.1040,False
+Cooking oil,litres,Rawalpindi,499,0.6475,0.5551,0.7399,0.0920,-0.0031,0.1871,False
+Cooking oil,litres,Faisalabad,542,0.3527,0.2790,0.4264,-0.2240,-0.3012,-0.1468,True
+Cooking oil,litres,Hyderabad,499,0.5308,0.4426,0.6190,-0.0324,-0.1234,0.0587,False
+Cooking oil,litres,Multan,429,0.2182,0.1631,0.2732,-0.3610,-0.4207,-0.3014,True
+Cooking oil,litres,Bahawalpur,380,0.3972,0.2812,0.5132,-0.1717,-0.2898,-0.0536,True
+Cooking oil,litres,Sargodha,287,0.3288,0.2273,0.4303,-0.2401,-0.3441,-0.1361,True
+Cooking oil,litres,Dera Ghazi Khan,237,0.1544,0.0916,0.2173,-0.4194,-0.4862,-0.3527,True
+Cooking oil,litres,Peshawar,854,0.3518,0.2657,0.4378,-0.2147,-0.3036,-0.1258,True
+Cooking oil,litres,Sukkur,236,0.4957,0.3951,0.5964,-0.0672,-0.1703,0.0359,False
+Cooking oil,litres,Urban Pakistan,10960,0.5615,0.5395,0.5834,,,,
+Sugar,kg,Karachi,1964,1.0631,1.0142,1.1119,-0.1153,-0.1703,-0.0603,True
+Sugar,kg,Lahore,1374,0.8905,0.8400,0.9409,-0.3199,-0.3762,-0.2636,True
+Sugar,kg,Gujranwala,627,0.8849,0.8195,0.9504,-0.2931,-0.3627,-0.2235,True
+Sugar,kg,Rawalpindi,499,1.5603,1.4662,1.6544,0.4334,0.3365,0.5303,True
+Sugar,kg,Faisalabad,542,1.1542,1.0451,1.2634,-0.0008,-0.1123,0.1107,False
+Sugar,kg,Hyderabad,499,1.0758,0.9794,1.1722,-0.0835,-0.1826,0.0157,False
+Sugar,kg,Multan,429,1.1854,1.1052,1.2655,0.0320,-0.0515,0.1154,False
+Sugar,kg,Bahawalpur,380,1.5601,1.4301,1.6900,0.4235,0.2916,0.5554,True
+Sugar,kg,Sargodha,287,1.2638,1.1844,1.3433,0.1124,0.0296,0.1951,True
+Sugar,kg,Dera Ghazi Khan,237,1.2158,1.0689,1.3627,0.0627,-0.0859,0.2114,False
+Sugar,kg,Peshawar,854,1.6176,1.5106,1.7247,0.4738,0.3643,0.5833,True
+Sugar,kg,Sukkur,236,0.7067,0.6659,0.7475,-0.4582,-0.5050,-0.4114,True
+Sugar,kg,Urban Pakistan,10960,1.1549,1.1325,1.1774,,,,
+Tea,grams,Karachi,1964,120.9709,114.5602,127.3817,36.3249,29.5293,43.1204,True
+Tea,grams,Lahore,1374,75.4671,71.0638,79.8704,-20.0349,-25.1086,-14.9612,True
+Tea,grams,Gujranwala,627,86.1159,77.0877,95.1440,-6.4178,-15.7298,2.8942,False
+Tea,grams,Rawalpindi,499,88.5083,77.6251,99.3915,-3.7634,-14.8767,7.3499,False
+Tea,grams,Faisalabad,542,66.3904,59.2518,73.5290,-27.5051,-35.0122,-19.9981,True
+Tea,grams,Hyderabad,499,96.2795,86.4139,106.1452,4.4847,-5.6403,14.6098,False
+Tea,grams,Multan,429,73.7138,65.0905,82.3371,-19.2608,-28.1832,-10.3384,True
+Tea,grams,Bahawalpur,380,87.5124,75.9330,99.0918,-4.7202,-16.5180,7.0776,False
+Tea,grams,Sargodha,287,91.9263,83.6962,100.1563,-0.1051,-8.6438,8.4335,False
+Tea,grams,Dera Ghazi Khan,237,82.8236,70.9527,94.6944,-9.4860,-21.5696,2.5977,False
+Tea,grams,Peshawar,854,116.3838,110.1082,122.6593,24.9406,18.2681,31.6131,True
+Tea,grams,Sukkur,236,78.7785,69.8638,87.6932,-13.5447,-22.7414,-4.3480,True
+Tea,grams,Urban Pakistan,10960,92.0281,89.8092,94.2471,,,,
+"Meat (beef, mutton, chicken)",kg,Karachi,1964,0.8887,0.8053,0.9721,0.2090,0.1197,0.2982,True
+"Meat (beef, mutton, chicken)",kg,Lahore,1374,0.6620,0.6014,0.7226,-0.0728,-0.1426,-0.0030,True
+"Meat (beef, mutton, chicken)",kg,Gujranwala,627,0.5494,0.4860,0.6128,-0.1875,-0.2588,-0.1162,True
+"Meat (beef, mutton, chicken)",kg,Rawalpindi,499,0.8577,0.7794,0.9361,0.1450,0.0603,0.2296,True
+"Meat (beef, mutton, chicken)",kg,Faisalabad,542,0.7239,0.5507,0.8972,0.0019,-0.1740,0.1778,False
+"Meat (beef, mutton, chicken)",kg,Hyderabad,499,0.7582,0.6403,0.8761,0.0380,-0.0841,0.1600,False
+"Meat (beef, mutton, chicken)",kg,Multan,429,0.5677,0.4577,0.6777,-0.1624,-0.2769,-0.0480,True
+"Meat (beef, mutton, chicken)",kg,Bahawalpur,380,0.8599,0.5511,1.1688,0.1440,-0.1661,0.4542,False
+"Meat (beef, mutton, chicken)",kg,Sargodha,287,0.6770,0.5261,0.8279,-0.0466,-0.2007,0.1075,False
+"Meat (beef, mutton, chicken)",kg,Dera Ghazi Khan,237,0.5325,0.3973,0.6678,-0.1954,-0.3342,-0.0566,True
+"Meat (beef, mutton, chicken)",kg,Peshawar,854,0.9805,0.8423,1.1187,0.2645,0.1229,0.4062,True
+"Meat (beef, mutton, chicken)",kg,Sukkur,236,0.4205,0.2774,0.5635,-0.3084,-0.4547,-0.1621,True
+"Meat (beef, mutton, chicken)",kg,Urban Pakistan,10960,0.7222,0.6916,0.7527,,,,
+Eggs,number,Karachi,1964,4.5346,4.1853,4.8839,0.4325,0.0404,0.8246,True
+Eggs,number,Lahore,1374,5.4030,4.9199,5.8860,1.4674,0.9576,1.9772,True
+Eggs,number,Gujranwala,627,4.6391,3.9456,5.3326,0.4875,-0.2247,1.1996,False
+Eggs,number,Rawalpindi,499,4.5471,3.8482,5.2459,0.3818,-0.3357,1.0993,False
+Eggs,number,Faisalabad,542,3.8903,3.4553,4.3253,-0.3216,-0.7876,0.1445,False
+Eggs,number,Hyderabad,499,3.3493,2.8355,3.8630,-0.8869,-1.4264,-0.3473,True
+Eggs,number,Multan,429,3.5130,2.8796,4.1464,-0.7120,-1.3662,-0.0578,True
+Eggs,number,Bahawalpur,380,3.8309,2.8999,4.7619,-0.3754,-1.3201,0.5694,False
+Eggs,number,Sargodha,287,3.9458,3.3152,4.5763,-0.2521,-0.9032,0.3991,False
+Eggs,number,Dera Ghazi Khan,237,3.1332,2.3786,3.8877,-1.0891,-1.8609,-0.3174,True
+Eggs,number,Peshawar,854,1.9631,1.4231,2.5032,-2.2804,-2.8442,-1.7166,True
+Eggs,number,Sukkur,236,2.0763,1.4565,2.6961,-2.1608,-2.8013,-1.5203,True
+Eggs,number,Urban Pakistan,10960,4.1900,4.0313,4.3487,,,,
+Fresh fruit,$,Karachi,1964,5.0498,4.1677,5.9318,1.0042,0.0993,1.9091,True
+Fresh fruit,$,Lahore,1374,4.5279,4.0467,5.0091,0.3367,-0.2168,0.8901,False
+Fresh fruit,$,Gujranwala,627,4.5381,3.9684,5.1077,0.3131,-0.3118,0.9380,False
+Fresh fruit,$,Rawalpindi,499,5.2509,4.1314,6.3704,1.0706,-0.0756,2.2167,False
+Fresh fruit,$,Faisalabad,542,3.4385,2.8840,3.9930,-0.8702,-1.4807,-0.2597,True
+Fresh fruit,$,Hyderabad,499,2.8709,2.3702,3.3716,-1.4544,-2.0152,-0.8935,True
+Fresh fruit,$,Multan,429,4.1259,3.0504,5.2013,-0.1302,-1.2337,0.9733,False
+Fresh fruit,$,Bahawalpur,380,4.7111,3.4599,5.9623,0.4824,-0.7927,1.7574,False
+Fresh fruit,$,Sargodha,287,4.3677,3.4354,5.3001,0.1219,-0.8426,1.0864,False
+Fresh fruit,$,Dera Ghazi Khan,237,3.4795,2.6963,4.2627,-0.7937,-1.6150,0.0276,False
+Fresh fruit,$,Peshawar,854,3.2373,2.8047,3.6698,-1.0367,-1.5346,-0.5388,True
+Fresh fruit,$,Sukkur,236,2.2902,1.6758,2.9046,-2.0031,-2.6648,-1.3413,True
+Fresh fruit,$,Urban Pakistan,10960,4.2496,4.0087,4.4906,,,,
+Vegetables,$,Karachi,1964,8.8858,8.3428,9.4289,1.1524,0.5759,1.7290,True
+Vegetables,$,Lahore,1374,7.8069,7.4060,8.2077,-0.1944,-0.6486,0.2598,False
+Vegetables,$,Gujranwala,627,8.0208,7.1970,8.8446,0.0577,-0.7885,0.9040,False
+Vegetables,$,Rawalpindi,499,8.7964,8.1698,9.4230,0.8861,0.2289,1.5433,True
+Vegetables,$,Faisalabad,542,7.8035,7.1276,8.4793,-0.1761,-0.8803,0.5281,False
+Vegetables,$,Hyderabad,499,7.1340,6.4391,7.8289,-0.8793,-1.6015,-0.1571,True
+Vegetables,$,Multan,429,7.9777,6.8381,9.1172,0.0106,-1.1448,1.1660,False
+Vegetables,$,Bahawalpur,380,7.1909,6.3739,8.0079,-0.8119,-1.6518,0.0280,False
+Vegetables,$,Sargodha,287,6.2901,5.5246,7.0557,-1.7313,-2.5211,-0.9415,True
+Vegetables,$,Dera Ghazi Khan,237,8.1148,6.7234,9.5063,0.1517,-1.2528,1.5562,False
+Vegetables,$,Peshawar,854,8.3802,7.9170,8.8434,0.4225,-0.0797,0.9247,False
+Vegetables,$,Sukkur,236,5.8286,5.1932,6.4641,-2.1866,-2.8508,-1.5224,True
+Vegetables,$,Urban Pakistan,10960,7.9676,7.7778,8.1574,,,,
+Cold drinks,litres,Karachi,1964,0.4088,0.3286,0.4890,-0.0150,-0.1022,0.0721,False
+Cold drinks,litres,Lahore,1374,0.5059,0.3990,0.6127,0.1030,-0.0083,0.2142,False
+Cold drinks,litres,Gujranwala,627,0.6158,0.4912,0.7405,0.2117,0.0828,0.3406,True
+Cold drinks,litres,Rawalpindi,499,0.3122,0.2096,0.4147,-0.1161,-0.2239,-0.0083,True
+Cold drinks,litres,Faisalabad,542,0.6842,0.5765,0.7919,0.2826,0.1699,0.3953,True
+Cold drinks,litres,Hyderabad,499,0.2712,0.1936,0.3487,-0.1578,-0.2422,-0.0735,True
+Cold drinks,litres,Multan,429,0.3176,0.2158,0.4193,-0.1085,-0.2155,-0.0016,True
+Cold drinks,litres,Bahawalpur,380,0.6036,0.4142,0.7930,0.1911,-0.0010,0.3832,False
+Cold drinks,litres,Sargodha,287,0.4152,0.2841,0.5463,-0.0057,-0.1408,0.1293,False
+Cold drinks,litres,Dera Ghazi Khan,237,0.2802,0.1415,0.4189,-0.1449,-0.2873,-0.0025,True
+Cold drinks,litres,Peshawar,854,0.2154,0.1332,0.2975,-0.2104,-0.2987,-0.1220,True
+Cold drinks,litres,Sukkur,236,0.2402,0.1415,0.3390,-0.1846,-0.2885,-0.0807,True
+Cold drinks,litres,Urban Pakistan,10960,0.4208,0.3891,0.4525,,,,
+Bottled water,litres,Karachi,1964,0.4199,0.0805,0.7593,0.3726,0.0328,0.7125,True
+Bottled water,litres,Lahore,1374,0.0497,-0.0084,0.1078,-0.0887,-0.1911,0.0138,False
+Bottled water,litres,Gujranwala,627,0.0194,-0.0128,0.0516,-0.1125,-0.1954,-0.0295,True
+Bottled water,litres,Rawalpindi,499,0.0592,0.0031,0.1153,-0.0682,-0.1620,0.0256,False
+Bottled water,litres,Faisalabad,542,0.0311,-0.0040,0.0662,-0.0985,-0.1819,-0.0152,True
+Bottled water,litres,Hyderabad,499,0.0423,-0.0075,0.0922,-0.0851,-0.1746,0.0044,False
+Bottled water,litres,Multan,429,0.0021,-0.0008,0.0050,-0.1272,-0.2013,-0.0530,True
+Bottled water,litres,Bahawalpur,380,0.0068,-0.0065,0.0201,-0.1215,-0.1963,-0.0466,True
+Bottled water,litres,Sargodha,287,0.0057,-0.0033,0.0148,-0.1210,-0.1943,-0.0477,True
+Bottled water,litres,Dera Ghazi Khan,237,0.0060,-0.0058,0.0179,-0.1205,-0.1941,-0.0470,True
+Bottled water,litres,Peshawar,854,0.0000,0.0000,0.0000,-0.1260,-0.1981,-0.0538,True
+Bottled water,litres,Sukkur,236,0.0612,-0.0280,0.1504,-0.0631,-0.1778,0.0515,False
+Bottled water,litres,Urban Pakistan,10960,0.1230,0.0525,0.1935,,,,
+Eating out & takeaway,$,Karachi,1964,15.5145,11.9781,19.0509,8.7923,5.2264,12.3582,True
+Eating out & takeaway,$,Lahore,1374,6.9746,5.7814,8.1679,-1.8562,-3.3768,-0.3357,True
+Eating out & takeaway,$,Gujranwala,627,7.0319,5.5191,8.5447,-1.6034,-3.3462,0.1394,False
+Eating out & takeaway,$,Rawalpindi,499,11.6457,9.6261,13.6654,3.3538,1.1624,5.5452,True
+Eating out & takeaway,$,Faisalabad,542,8.0066,6.1029,9.9103,-0.5390,-2.6253,1.5472,False
+Eating out & takeaway,$,Hyderabad,499,6.4505,4.7422,8.1588,-2.1715,-4.0774,-0.2656,True
+Eating out & takeaway,$,Multan,429,3.8735,2.8769,4.8701,-4.8751,-6.1824,-3.5678,True
+Eating out & takeaway,$,Bahawalpur,380,6.6921,4.9207,8.4635,-1.8992,-3.8591,0.0607,False
+Eating out & takeaway,$,Sargodha,287,5.4440,3.3693,7.5187,-3.1634,-5.3976,-0.9291,True
+Eating out & takeaway,$,Dera Ghazi Khan,237,3.0912,1.7278,4.4547,-5.5834,-7.1794,-3.9874,True
+Eating out & takeaway,$,Peshawar,854,6.3690,5.3621,7.3759,-2.1914,-3.4931,-0.8896,True
+Eating out & takeaway,$,Sukkur,236,2.7748,1.9527,3.5968,-5.8620,-7.0257,-4.6982,True
+Eating out & takeaway,$,Urban Pakistan,10960,8.5090,7.7030,9.3150,,,,
