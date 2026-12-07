@@ -1,0 +1,9 @@
+# QC-only consistency checks (never corrections). A mismatch is reported, rows are left as they are.
+product_checks:
+  - file: sec_11ab_nonagri
+    a: s11a
+    b: s11b
+    c: s11c
+    tolerance: 1.0
+    warn_share: 0.05
+    source: "README 7 says ~99% of rows satisfy it; Male questionnaire Section 11: A = average amount per month, B = number of months, C = total"

@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------------------------------------
+# SENTINEL -> MISSING RULES  (scoped to an explicit (file, column) pair; never global)
+#
+#   file     lower-cased .dta file stem (e.g. sec_05m4_fies for sec_05m4_fies.dta)
+#   columns  explicit list of column names as they appear in the raw file
+#   codes    numeric codes that mean "don't know / refused / etc." in THESE columns only
+#
+# 98 / 99 mean different things in different columns (age, amounts, item codes, parent ids...).
+# Do NOT add a rule unless the questionnaire / README documents the code for that column.
+# Only codes documented in the project README (sections 4.4, 4.5, 9.7, 9.13) are seeded here.
+# Anything else is left raw on purpose; extend this file after reading the questionnaires.
+# Duplicate (file, column) pairs across rules are rejected at load time.
+# ---------------------------------------------------------------------------------------------
+sentinels:
+  - file: sec_05m4_fies
+    columns: [q1, q2, q3, q4, q5, q6, q7, q8]
+    codes: [98, 99]
+    label: "FIES yes/no items: 1=yes, 2=no, 98=don't know, 99=refused (questionnaire; README 4.5, 9.7, 9.13)"
+
+# ---------------------------------------------------------------------------------------------
+# STRUCTURAL CODES  (documented, NOT replaced; counted in QC only: qc/structural_codes_counts.csv)
+# These carry information, so they are NOT "don't know" and stay raw. Source: roster page of the
+# Male/Female questionnaires (Section 1, columns 5, 7, 8, 9) + README 4.4.
+# ---------------------------------------------------------------------------------------------
+structural_codes:
+  - file: plist_roster
+    columns: [s1aq07]          # Q7 ID code of spouse: "if not in the roster write code 99" (98 is NOT documented here)
+    codes:
+      99: "spouse not in the roster"
+      98: "NOT documented for spouse (questionnaire gives only 99): investigate if non-zero"
+  - file: plist_roster
+    columns: [s1aq08, s1aq09]  # Q8/Q9 ID code of father / mother
+    codes:
+      98: "parent not alive"
+      99: "parent not in the roster (README: not in the household)"
+  - file: plist_roster
+    columns: [s1aq51]          # Q5 age in completed years: "write 99 for age 100 or greater"
+    codes:
+      99: "age 100 or greater (top code: a real age, NOT don't know)"
+  - file: plist_roster
+    columns: [s1aq52, s1aq53, s1aq54]   # day / month / year of birth: "write 00 ... whichever is not known"
+    codes:
+      0: "unknown (questionnaire: write 00 for the unknown part)"
