@@ -1,0 +1,2447 @@
+{
+  "run": {
+    "timestamp": "2026-12-07T08:29:59",
+    "data_dir": "C:\\STM\\GU Tech\\0 Masters\\Fall 2026\\Foundations Of Data Science\\0 PSLM Dataset\\Stata data",
+    "out_dir": "C:\\STM\\GU Tech\\0 Masters\\Fall 2026\\Foundations Of Data Science\\0 PSLM Dataset\\outputs",
+    "pipeline_version": "0.1.0",
+    "pandas": "3.1.1",
+    "readme": null
+  },
+  "global_checks": [
+    {
+      "name": "readme_expectations",
+      "status": "SKIP",
+      "detail": "no README found near the data folder: row/household expectation checks skipped (use --readme or --force-expectations)"
+    },
+    {
+      "name": "weight_file",
+      "status": "PASS",
+      "detail": "2,153 PSU weights loaded; prcode unique"
+    },
+    {
+      "name": "dk_label_candidates",
+      "status": "WARN",
+      "detail": "45 (file, column, code) value labels mention don't-know/refused; 29 have NO rule in config/sentinels.yaml. See qc/dk_label_candidates.csv: decide per column whether the code is a missing marker or a real answer."
+    }
+  ],
+  "files": [
+    {
+      "file": "weight.dta",
+      "key": "weight",
+      "rel_path": "weight.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "psu",
+      "rows_raw": 2153,
+      "rows_clean": 2153,
+      "n_columns_raw": 2,
+      "n_households": null,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "INFO",
+          "detail": "no hhcode and no prcode+hhno: file has no household key"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "2 variables, 0 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 2,153 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "16 Islamabad rows"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_prcode_unique",
+          "status": "PASS",
+          "detail": "2,153 PSU rows, prcode unique; weight min/median/max = 222.2/1499.2/4294.2; 0 null, 0 non-positive"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "2,153 rows unique on ['prcode'] (psu, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\weight.parquet",
+        "cleaned\\weight.csv"
+      ]
+    },
+    {
+      "file": "plist_roster.dta",
+      "key": "plist_roster",
+      "rel_path": "plist_roster.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 184564,
+      "rows_clean": 184564,
+      "n_columns_raw": 20,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 184,564 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "20 variables, 32 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 184,564 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "1,296 Islamabad rows; province==2 on 1,296 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "structural_codes",
+          "status": "INFO",
+          "detail": "kept raw (not DK): s1aq07=99 (spouse not in the roster): 5,057; s1aq07=98 (NOT documented for spouse (questionnaire gives only 99): investigate if non-zero): 0; s1aq08=98 (parent not alive): 47,914; s1aq08=99 (parent not in the roster (README: not in the household)): 39,853; s1aq09=98 (parent not alive): 36,618; s1aq09=99 (parent not in the roster (README: not in the household)): 36,787; s1aq51=99 (age 100 or greater (top code: a real age, NOT don't know)): 35; s1aq52=0 (unknown (questionnaire: write 00 for the unknown part)): 86,803; s1aq53=0 (unknown (questionnaire: write 00 for the unknown part)): 85,256; s1aq54=0 (unknown (questionnaire: write 00 for the unknown part)): 0"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 184,564/184,564 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=240,649,603"
+        },
+        {
+          "name": "weight_copy_consistency",
+          "status": "PASS",
+          "detail": "file's own `weight` column vs weight file on 184,564 rows: 0 differ"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "184,564 rows unique on ['hhcode', 'idc'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\plist_roster.parquet",
+        "cleaned\\plist_roster.csv"
+      ]
+    },
+    {
+      "file": "sec_02c_ict.dta",
+      "key": "sec_02c_ict",
+      "rel_path": "sec_02c_ict.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 161203,
+      "rows_clean": 161203,
+      "n_columns_raw": 110,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: float64->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 161,203 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "110 variables, 125 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 161,203 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "1,164 Islamabad rows; province==2 on 1,164 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 161,203/161,203 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=210,990,855"
+        },
+        {
+          "name": "uniqueness",
+          "status": "FAIL",
+          "detail": "0 rows in 0 duplicated keys; 1 rows with null key part; example None on ['hhcode', 'idc'] (key readme). Rows were NOT dropped."
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_02c_ict.parquet",
+        "cleaned\\sec_02c_ict.csv"
+      ]
+    },
+    {
+      "file": "Sec_03a_diarrhoea.dta",
+      "key": "sec_03a_diarrhoea",
+      "rel_path": "Sec_03a_diarrhoea.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 22934,
+      "rows_clean": 22934,
+      "n_columns_raw": 31,
+      "n_households": 13964,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "5 string columns changed: 112,375 stripped, 2,295 blank->NA, 112,315 'NULL'->NA (no zero-fill)"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 22,934 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "13,964 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "31 variables, 88 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 22,934 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "131 Islamabad rows; province==2 on 131 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 22,934/22,934 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 5"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=17,861,147; n_distinct_households=13964; weighted_persons_rows=28,971,133"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "22,934 rows unique on ['hhcode', 'idc'] (person, key assumed)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\Sec_03a_diarrhoea.parquet",
+        "cleaned\\Sec_03a_diarrhoea.csv"
+      ]
+    },
+    {
+      "file": "Sec_03b_immunisation.dta",
+      "key": "sec_03b_immunisation",
+      "rel_path": "Sec_03b_immunisation.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 22934,
+      "rows_clean": 22934,
+      "n_columns_raw": 49,
+      "n_households": 13964,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "2 string columns changed: 44,231 stripped, 1,637 blank->NA, 44,111 'NULL'->NA (no zero-fill)"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 22,934 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "13,964 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "49 variables, 116 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 22,934 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "131 Islamabad rows; province==2 on 131 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 22,934/22,934 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 5"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=17,861,147; n_distinct_households=13964; weighted_persons_rows=28,971,133"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "22,934 rows unique on ['hhcode', 'idc'] (person, key assumed)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\Sec_03b_immunisation.parquet",
+        "cleaned\\Sec_03b_immunisation.csv"
+      ]
+    },
+    {
+      "file": "sec_03c_malaria.dta",
+      "key": "sec_03c_malaria",
+      "rel_path": "sec_03c_malaria.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 183967,
+      "rows_clean": 183967,
+      "n_columns_raw": 48,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "2 string columns changed: 358,937 stripped, 8,997 blank->NA, 358,652 'NULL'->NA (no zero-fill)"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 183,967 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "48 variables, 30 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 183,967 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "1,293 Islamabad rows; province==2 on 1,293 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 183,967/183,967 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=239,760,821"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "183,967 rows unique on ['hhcode', 'idc'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_03c_malaria.parquet",
+        "cleaned\\sec_03c_malaria.csv"
+      ]
+    },
+    {
+      "file": "Sec_04a_pregnancyhistory.dta",
+      "key": "sec_04a_pregnancyhistory",
+      "rel_path": "Sec_04a_pregnancyhistory.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 44103,
+      "rows_clean": 44103,
+      "n_columns_raw": 25,
+      "n_households": 27526,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 44,103 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "27,526 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "25 variables, 19 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 44,103 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "314 Islamabad rows; province==2 on 314 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 44,103/44,103 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=36,524,599; n_distinct_households=27526; weighted_persons_rows=58,610,047"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "44,103 rows unique on ['hhcode', 'idc'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\Sec_04a_pregnancyhistory.parquet",
+        "cleaned\\Sec_04a_pregnancyhistory.csv"
+      ]
+    },
+    {
+      "file": "sec_04b_maternityhistory.dta",
+      "key": "sec_04b_maternityhistory",
+      "rel_path": "sec_04b_maternityhistory.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 80978,
+      "rows_clean": 80978,
+      "n_columns_raw": 18,
+      "n_households": 21255,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64; ino: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 80,978 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "21,255 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "18 variables, 14 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 80,978 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "459 Islamabad rows; province==2 on 459 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 80,978/80,978 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 29"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=28,072,043; n_distinct_households=21255; weighted_persons_rows=104,278,826"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "80,978 rows unique on ['hhcode', 'idc', 'ino'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_04b_maternityhistory.parquet",
+        "cleaned\\sec_04b_maternityhistory.csv"
+      ]
+    },
+    {
+      "file": "sec_04c_familyplanning.dta",
+      "key": "sec_04c_familyplanning",
+      "rel_path": "sec_04c_familyplanning.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 28567,
+      "rows_clean": 28567,
+      "n_columns_raw": 50,
+      "n_households": 24236,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 28,567 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "24,236 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "50 variables, 85 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 28,567 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 28,567/28,567 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=32,011,750; n_distinct_households=24236; weighted_persons_rows=37,514,410"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "28,567 rows unique on ['hhcode', 'idc'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_04c_familyplanning.parquet",
+        "cleaned\\sec_04c_familyplanning.csv"
+      ]
+    },
+    {
+      "file": "Sec_04d_pre_post_natal.dta",
+      "key": "sec_04d_pre_post_natal",
+      "rel_path": "Sec_04d_pre_post_natal.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 29601,
+      "rows_clean": 29601,
+      "n_columns_raw": 28,
+      "n_households": 24897,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "4 string columns changed: 117,972 stripped, 432 blank->NA, 117,617 'NULL'->NA (no zero-fill)"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 29,601 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "24,897 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "28 variables, 53 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 29,601 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "214 Islamabad rows; province==2 on 214 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 29,601/29,601 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=32,959,119; n_distinct_households=24897; weighted_persons_rows=38,986,138"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "29,601 rows unique on ['hhcode', 'idc'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\Sec_04d_pre_post_natal.parquet",
+        "cleaned\\Sec_04d_pre_post_natal.csv"
+      ]
+    },
+    {
+      "file": "Sec_04e_decisionmaking.dta",
+      "key": "sec_04e_decisionmaking",
+      "rel_path": "Sec_04e_decisionmaking.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 44155,
+      "rows_clean": 44155,
+      "n_columns_raw": 19,
+      "n_households": 27533,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 44,155 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "27,533 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "19 variables, 85 value-label rows; label-set mapping: stata; overrides: region: [1, 2]"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 44,155 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "314 Islamabad rows; province==2 on 314 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 44,155/44,155 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=36,534,660; n_distinct_households=27533; weighted_persons_rows=58,664,263"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "44,155 rows unique on ['hhcode', 'idc'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\Sec_04e_decisionmaking.parquet",
+        "cleaned\\Sec_04e_decisionmaking.csv"
+      ]
+    },
+    {
+      "file": "sec_05m1_housingchar.dta",
+      "key": "sec_05m1_housingchar",
+      "rel_path": "sec_05m1_housingchar.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "household",
+      "rows_raw": 30123,
+      "rows_clean": 30123,
+      "n_columns_raw": 74,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "8 string columns changed: 240,908 stripped, 68 blank->NA, 235,663 'NULL'->NA (no zero-fill)"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "74 variables, 100 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 30,123 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_05m1_housingchar.parquet",
+        "cleaned\\sec_05m1_housingchar.csv"
+      ]
+    },
+    {
+      "file": "sec_05m2_watersanitation.dta",
+      "key": "sec_05m2_watersanitation",
+      "rel_path": "sec_05m2_watersanitation.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "household",
+      "rows_raw": 30123,
+      "rows_clean": 30123,
+      "n_columns_raw": 30,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "4 string columns changed: 108,643 stripped, 11,845 blank->NA, 101,601 'NULL'->NA (no zero-fill)"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "30 variables, 108 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 30,123 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_05m2_watersanitation.parquet",
+        "cleaned\\sec_05m2_watersanitation.csv"
+      ]
+    },
+    {
+      "file": "sec_05m3_wastemanagment.dta",
+      "key": "sec_05m3_wastemanagment",
+      "rel_path": "sec_05m3_wastemanagment.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "household",
+      "rows_raw": 30123,
+      "rows_clean": 30123,
+      "n_columns_raw": 11,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "2 string columns changed: 55,527 stripped, 4,717 blank->NA, 53,176 'NULL'->NA (no zero-fill)"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode absent in raw file; derived as prcode*1000+hhno (int64) for 30,123 rows; hhno<1000 asserted"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "11 variables, 29 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 30,123 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_05m3_wastemanagment.parquet",
+        "cleaned\\sec_05m3_wastemanagment.csv"
+      ]
+    },
+    {
+      "file": "sec_05m4_fies.dta",
+      "key": "sec_05m4_fies",
+      "rel_path": "sec_05m4_fies.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "household",
+      "rows_raw": 30123,
+      "rows_clean": 30123,
+      "n_columns_raw": 14,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "14 variables, 41 value-label rows; label-set mapping: stata; overrides: q1: [98, 99]; q2: [98, 99]; q3: [98, 99]; q4: [98, 99]; q5: [98, 99]; q6: [98, 99]; q7: [98, 99]; q8: [98, 99]"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 30,123 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "replaced by NA (config columns only): q1=378, q2=396, q3=553, q4=789, q5=900, q6=1,120, q7=1,199, q8=1,214"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_05m4_fies.parquet",
+        "cleaned\\sec_05m4_fies.csv"
+      ]
+    },
+    {
+      "file": "sec_10a_agrisheet.dta",
+      "key": "sec_10a_agrisheet",
+      "rel_path": "sec_10a_agrisheet.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "item",
+      "rows_raw": 150530,
+      "rows_clean": 139703,
+      "n_columns_raw": 14,
+      "n_households": 5447,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64; code: int16->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 150,530 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "5,447 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "14 variables, 30 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 150,530 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "55 Islamabad rows; province==2 on 55 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "item_total_exclusion",
+          "status": "INFO",
+          "detail": "item column `code`: excluded 10,827 rows (README totals [135, 150]; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 101 (yes_no): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 103 (yes_no): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 106 (yes_no): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 102 (acres): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 104 (acres): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 109 (acres): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 110 (acres): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 111 (acres): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 112 (acres): 5,432 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 139,703/139,703 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 1001"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=6,725,589; n_distinct_households=5441; note=item-grain rows are NOT summed; only distinct households are weighted"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "139,703 rows unique on ['hhcode', 'code'] (item, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_10a_agrisheet.parquet",
+        "cleaned\\sec_10a_agrisheet.csv",
+        "cleaned\\sec_10a_agrisheet__item_totals_excluded.parquet"
+      ]
+    },
+    {
+      "file": "sec_10b_livestock.dta",
+      "key": "sec_10b_livestock",
+      "rel_path": "sec_10b_livestock.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "item",
+      "rows_raw": 60704,
+      "rows_clean": 42856,
+      "n_columns_raw": 17,
+      "n_households": 5953,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64; code: int16->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 60,704 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "5,953 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "17 variables, 43 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 60,704 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "15 Islamabad rows; province==2 on 15 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "item_total_exclusion",
+          "status": "INFO",
+          "detail": "item column `code`: excluded 17,848 rows (README totals [165, 180, 195]; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 42,856/42,856 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 941"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=7,536,683; n_distinct_households=5947; note=item-grain rows are NOT summed; only distinct households are weighted"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "42,856 rows unique on ['hhcode', 'code'] (item, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_10b_livestock.parquet",
+        "cleaned\\sec_10b_livestock.csv",
+        "cleaned\\sec_10b_livestock__item_totals_excluded.parquet"
+      ]
+    },
+    {
+      "file": "sec_11ab_nonagri.dta",
+      "key": "sec_11ab_nonagri",
+      "rel_path": "sec_11ab_nonagri.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "business_item",
+      "rows_raw": 128699,
+      "rows_clean": 108995,
+      "n_columns_raw": 14,
+      "n_households": 6218,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64; code: int16->Int64; ind_code: float64->Int64; sheetno: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 128,699 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "6,218 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "14 variables, 486 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 128,699 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "1,326 Islamabad rows; province==2 on 1,326 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "item_total_exclusion",
+          "status": "INFO",
+          "detail": "item column `code`: excluded 19,704 rows (README totals [220, 230, 250, 265, 285]; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 292 (yes_no): 6,796 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 293 (percent): 6,821 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 108,995/108,995 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 328"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=8,668,560; n_distinct_households=6162; note=item-grain rows are NOT summed; only distinct households are weighted"
+        },
+        {
+          "name": "consistency_s11a*s11b=s11c",
+          "status": "INFO",
+          "detail": "700 of 54,306 rows differ (1.29%); README 7 says ~99% of rows satisfy it; Male questionnaire Section 11: A = average amount per month, B = number of months, C = total. Rows were NOT changed."
+        },
+        {
+          "name": "uniqueness",
+          "status": "WARN",
+          "detail": "16,750 rows in 7,823 duplicated keys; 0 rows with null key part; example {'hhcode': 11021005060, 'sheetno': 1, 'code': 201} on ['hhcode', 'sheetno', 'code'] (key assumed). Rows were NOT dropped."
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_11ab_nonagri.parquet",
+        "cleaned\\sec_11ab_nonagri.csv",
+        "cleaned\\sec_11ab_nonagri__item_totals_excluded.parquet"
+      ]
+    },
+    {
+      "file": "sec_1b_emp_income.dta",
+      "key": "sec_1b_emp_income",
+      "rel_path": "sec_1b_emp_income.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 134468,
+      "rows_clean": 134468,
+      "n_columns_raw": 35,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 134,468 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "35 variables, 58 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 134,468 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "994 Islamabad rows; province==2 on 994 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 134,468/134,468 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=177,701,168"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "134,468 rows unique on ['hhcode', 'idc'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_1b_emp_income.parquet",
+        "cleaned\\sec_1b_emp_income.csv"
+      ]
+    },
+    {
+      "file": "sec_2ab_education.dta",
+      "key": "sec_2ab_education",
+      "rel_path": "sec_2ab_education.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "person",
+      "rows_raw": 170901,
+      "rows_clean": 170901,
+      "n_columns_raw": 20,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 170,901 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "20 variables, 134 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 170,901 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "1,222 Islamabad rows; province==2 on 1,222 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 170,901/170,901 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=223,189,452"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "170,901 rows unique on ['hhcode', 'idc'] (person, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_2ab_education.parquet",
+        "cleaned\\sec_2ab_education.csv"
+      ]
+    },
+    {
+      "file": "sec_6a_consum_exp.dta",
+      "key": "sec_6a_consum_exp",
+      "rel_path": "sec_6a_consum_exp.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "item",
+      "rows_raw": 2396159,
+      "rows_clean": 2252450,
+      "n_columns_raw": 17,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; itc: int32->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 2,396,159 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "17 variables, 314 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 250,000 rows probed (first rows only)"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "20,671 Islamabad rows; province==2 on 20,671 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "item_total_exclusion",
+          "status": "INFO",
+          "detail": "item column `itc`: excluded 143,709 rows (README totals [1000, 2000, 4000, 5000, 6000]; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 2,252,450/2,252,450 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; note=item-grain rows are NOT summed; only distinct households are weighted"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "2,252,450 rows unique on ['hhcode', 'itc'] (item, key readme)"
+        },
+        {
+          "name": "csv_output",
+          "status": "INFO",
+          "detail": "parquet only: 2,252,450 rows exceed the Excel/CSV row limit (1,048,575)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_6a_consum_exp.parquet",
+        "cleaned\\sec_6a_consum_exp__item_totals_excluded.parquet"
+      ]
+    },
+    {
+      "file": "sec_7.dta",
+      "key": "sec_7",
+      "rel_path": "sec_7.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "item",
+      "rows_raw": 275914,
+      "rows_clean": 245812,
+      "n_columns_raw": 10,
+      "n_households": 30102,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; itc: int16->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 275,914 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,102 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "10 variables, 42 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 250,000 rows probed (first rows only)"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "2,958 Islamabad rows; province==2 on 2,958 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "item_total_exclusion",
+          "status": "INFO",
+          "detail": "item column `itc`: excluded 30,102 rows (README totals [700]; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 245,812/245,812 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=39,331,327; n_distinct_households=29305; note=item-grain rows are NOT summed; only distinct households are weighted"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "245,812 rows unique on ['hhcode', 'itc'] (item, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_7.parquet",
+        "cleaned\\sec_7.csv",
+        "cleaned\\sec_7__item_totals_excluded.parquet"
+      ]
+    },
+    {
+      "file": "sec_8a.dta",
+      "key": "sec_8a",
+      "rel_path": "sec_8a.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "item",
+      "rows_raw": 1204354,
+      "rows_clean": 1144136,
+      "n_columns_raw": 8,
+      "n_households": 30109,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; code: int16->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 1,204,354 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,109 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "8 variables, 46 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 250,000 rows probed (first rows only)"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "8,480 Islamabad rows; province==2 on 8,480 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "item_total_exclusion",
+          "status": "INFO",
+          "detail": "item column `code`: excluded 60,218 rows (README totals [800, 850]; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 803 (district_code): 30,108 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 833 (district_code): 30,108 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 809 (country_code): 30,108 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 839 (country_code): 30,108 rows hold a non-rupee value; keep out of rupee sums"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "WARN",
+          "detail": "code 810 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "WARN",
+          "detail": "code 840 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 804 (yes_no): 30,109 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 811 (yes_no): 30,109 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 834 (yes_no): 30,109 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 841 (yes_no_unverified): 30,109 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 1,144,136/1,144,136 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,096,316; n_distinct_households=30109; note=item-grain rows are NOT summed; only distinct households are weighted"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "1,144,136 rows unique on ['hhcode', 'code'] (item, key readme)"
+        },
+        {
+          "name": "csv_output",
+          "status": "INFO",
+          "detail": "parquet only: 1,144,136 rows exceed the Excel/CSV row limit (1,048,575)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_8a.parquet",
+        "cleaned\\sec_8a__item_totals_excluded.parquet"
+      ]
+    },
+    {
+      "file": "sec_9a.dta",
+      "key": "sec_9a",
+      "rel_path": "sec_9a.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "item",
+      "rows_raw": 149868,
+      "rows_clean": 119906,
+      "n_columns_raw": 36,
+      "n_households": 29981,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; code: int16->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 149,868 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "29,981 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "36 variables, 15 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 149,868 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "1,060 Islamabad rows; province==2 on 1,060 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "item_total_exclusion",
+          "status": "INFO",
+          "detail": "item column `code`: excluded 29,962 rows (README totals [910]; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 119,906/119,906 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 8"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=39,999,509; n_distinct_households=29981; note=item-grain rows are NOT summed; only distinct households are weighted"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "119,906 rows unique on ['hhcode', 'code'] (item, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_9a.parquet",
+        "cleaned\\sec_9a.csv",
+        "cleaned\\sec_9a__item_totals_excluded.parquet"
+      ]
+    },
+    {
+      "file": "sec_9b.dta",
+      "key": "sec_9b",
+      "rel_path": "sec_9b.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "item",
+      "rows_raw": 632119,
+      "rows_clean": 632119,
+      "n_columns_raw": 8,
+      "n_households": 30108,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "quarter_name",
+          "status": "INFO",
+          "detail": "quater -> quarter"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; code: int16->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 632,119 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,108 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "8 variables, 29 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 250,000 rows probed (first rows only)"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "4,452 Islamabad rows; province==2 on 4,452 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "item_total_exclusion",
+          "status": "INFO",
+          "detail": "item column `code`: excluded 0 rows (README totals []; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+        },
+        {
+          "name": "non_amount_code",
+          "status": "INFO",
+          "detail": "code 967 (coded_answer): 30,098 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 632,119/632,119 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,095,646; n_distinct_households=30108; note=item-grain rows are NOT summed; only distinct households are weighted"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "632,119 rows unique on ['hhcode', 'code'] (item, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\sec_9b.parquet",
+        "cleaned\\sec_9b.csv"
+      ]
+    },
+    {
+      "file": "section_info.dta",
+      "key": "section_info",
+      "rel_path": "section_info.dta",
+      "status": "OK",
+      "error": "",
+      "grain": "household",
+      "rows_raw": 30123,
+      "rows_clean": 30123,
+      "n_columns_raw": 9,
+      "n_households": 30123,
+      "checks": [
+        {
+          "name": "lfs_pointer",
+          "status": "PASS",
+          "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "string_cleaning",
+          "status": "INFO",
+          "detail": "no string changes needed"
+        },
+        {
+          "name": "id_dtypes",
+          "status": "INFO",
+          "detail": "prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64"
+        },
+        {
+          "name": "hhcode_formula",
+          "status": "PASS",
+          "detail": "hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
+        },
+        {
+          "name": "household_count",
+          "status": "INFO",
+          "detail": "30,123 distinct hhcode"
+        },
+        {
+          "name": "codebook",
+          "status": "INFO",
+          "detail": "9 variables, 13 value-label rows; label-set mapping: stata"
+        },
+        {
+          "name": "extended_missings",
+          "status": "INFO",
+          "detail": "none found in 30,123 rows probed"
+        },
+        {
+          "name": "islamabad_flag",
+          "status": "INFO",
+          "detail": "212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)"
+        },
+        {
+          "name": "sentinel_replacements",
+          "status": "INFO",
+          "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "weight_merge",
+          "status": "PASS",
+          "detail": "many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
+        },
+        {
+          "name": "weighted_totals",
+          "status": "INFO",
+          "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+        },
+        {
+          "name": "uniqueness",
+          "status": "PASS",
+          "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
+        },
+        {
+          "name": "original_unchanged",
+          "status": "PASS",
+          "detail": "sha256 identical before and after the run"
+        }
+      ],
+      "outputs": [
+        "cleaned\\section_info.parquet",
+        "cleaned\\section_info.csv"
+      ]
+    }
+  ]
+}

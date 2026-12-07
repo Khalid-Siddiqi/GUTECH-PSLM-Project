@@ -1,0 +1,11 @@
+file,column,code,meaning,n_rows,status
+plist_roster,s1aq07,99,spouse not in the roster,5057,ok
+plist_roster,s1aq07,98,NOT documented for spouse (questionnaire gives only 99): investigate if non-zero,0,ok
+plist_roster,s1aq08,98,parent not alive,47914,ok
+plist_roster,s1aq08,99,parent not in the roster (README: not in the household),39853,ok
+plist_roster,s1aq09,98,parent not alive,36618,ok
+plist_roster,s1aq09,99,parent not in the roster (README: not in the household),36787,ok
+plist_roster,s1aq51,99,"age 100 or greater (top code: a real age, NOT don't know)",35,ok
+plist_roster,s1aq52,0,unknown (questionnaire: write 00 for the unknown part),86803,ok
+plist_roster,s1aq53,0,unknown (questionnaire: write 00 for the unknown part),85256,ok
+plist_roster,s1aq54,0,unknown (questionnaire: write 00 for the unknown part),0,ok

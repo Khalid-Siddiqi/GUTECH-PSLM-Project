@@ -1,0 +1,753 @@
+﻿file,column,clean_column,stata_type,pandas_dtype_raw,variable_label,label_set,source
+weight,prcode,prcode,l,int32,p-code,,stata
+weight,weight,weight,f,float32,,,stata
+weight,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+plist_roster,prcode,prcode,l,int32,,,stata
+plist_roster,hhno,hhno,h,int16,,,stata
+plist_roster,idc,idc,b,int8,,,stata
+plist_roster,province,province,b,int8,,province,stata
+plist_roster,region,region,b,int8,,region,stata
+plist_roster,quater,quarter,b,int8,,,stata
+plist_roster,s1aq02,s1aq02,b,int8,relation to head,s1aq02,stata
+plist_roster,s1aq03,s1aq03,b,int8,sex,s1aq03,stata
+plist_roster,s1aq04,s1aq04,b,int8,residential status,s1aq04,stata
+plist_roster,s1aq51,s1aq51,b,int8,age in complete year,,stata
+plist_roster,s1aq52,s1aq52,b,int8,days,,stata
+plist_roster,s1aq53,s1aq53,b,int8,month,,stata
+plist_roster,s1aq54,s1aq54,h,int16,year,,stata
+plist_roster,s1aq06,s1aq06,b,int8,marital status,s1aq06,stata
+plist_roster,s1aq07,s1aq07,b,float64,id code of spouse,,stata
+plist_roster,s1aq08,s1aq08,b,int8,id code of father,,stata
+plist_roster,s1aq09,s1aq09,h,int16,id code of mother,,stata
+plist_roster,s1aq10,s1aq10,b,int8,is  a hh member?,s1aq10,stata
+plist_roster,weight,weight,f,float32,,,stata
+plist_roster,hhcode,hhcode,d,float64,,,stata
+plist_roster,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_02c_ict,prcode,prcode,l,int32,,,stata
+sec_02c_ict,province,province,b,int8,,province,stata
+sec_02c_ict,region,region,b,int8,,region,stata
+sec_02c_ict,quater,quarter,b,int8,,,stata
+sec_02c_ict,hhno,hhno,h,int16,,,stata
+sec_02c_ict,idc,idc,b,float64,,,stata
+sec_02c_ict,s2cq01,s2cq01,b,int8,have you used cell phone in the last three months?,s2cq01,stata
+sec_02c_ict,s2cq02,s2cq02,b,int8,do you own a cell phone,s2cq02,stata
+sec_02c_ict,s2cq03,s2cq03,b,int8,"have you used desktop, laptop/ tablet or similar?",s2cq03,stata
+sec_02c_ict,s2cq041,s2cq041,b,float64,which of the following activities have you carried out in the last three months,s2cq041,stata
+sec_02c_ict,s2cq042,s2cq042,b,float64,which of the following activities have you carried out in the last three months,s2cq042,stata
+sec_02c_ict,s2cq043,s2cq043,b,float64,which of the following activities have you carried out in the last three months,s2cq043,stata
+sec_02c_ict,s2cq044,s2cq044,b,float64,which of the following activities have you carried out in the last three months,s2cq044,stata
+sec_02c_ict,s2cq045,s2cq045,b,float64,which of the following activities have you carried out in the last three months,s2cq045,stata
+sec_02c_ict,s2cq046,s2cq046,b,float64,which of the following activities have you carried out in the last three months,s2cq046,stata
+sec_02c_ict,s2cq047,s2cq047,b,float64,which of the following activities have you carried out in the last three months,s2cq047,stata
+sec_02c_ict,s2cq048,s2cq048,b,float64,which of the following activities have you carried out in the last three months,s2cq048,stata
+sec_02c_ict,s2cq049,s2cq049,b,float64,which of the following activities have you carried out in the last three months,s2cq049,stata
+sec_02c_ict,s2cq0410,s2cq0410,b,float64,which of the following activities have you carried out in the last three months,s2cq0410,stata
+sec_02c_ict,s2cq0411,s2cq0411,b,float64,which of the following activities have you carried out in the last three months,s2cq0411,stata
+sec_02c_ict,s2cq05,s2cq05,b,int8,"have you used internet including whatsapp, youtube, facebook, tik-tok. twitter. ",s2cq05,stata
+sec_02c_ict,s2cq061,s2cq061,b,float64,where did you use the internet in the last three months,s2cq061,stata
+sec_02c_ict,s2cq062,s2cq062,b,float64,where did you use the internet in the last three months,s2cq062,stata
+sec_02c_ict,s2cq063,s2cq063,b,float64,where did you use the internet in the last three months,s2cq063,stata
+sec_02c_ict,s2cq064,s2cq064,b,float64,where did you use the internet in the last three months,s2cq064,stata
+sec_02c_ict,s2cq065,s2cq065,b,float64,where did you use the internet in the last three months,s2cq065,stata
+sec_02c_ict,s2cq066,s2cq066,b,float64,where did you use the internet in the last three months,s2cq066,stata
+sec_02c_ict,s2cq067,s2cq067,b,float64,where did you use the internet in the last three months,s2cq067,stata
+sec_02c_ict,s2cq068,s2cq068,b,float64,where did you use the internet in the last three months,s2cq068,stata
+sec_02c_ict,s2cq071,s2cq071,b,float64,have you used internet in the last three months using,s2cq071,stata
+sec_02c_ict,s2cq072,s2cq072,b,float64,have you used internet in the last three months using,s2cq072,stata
+sec_02c_ict,s2cq073,s2cq073,b,float64,have you used internet in the last three months using,s2cq073,stata
+sec_02c_ict,s2cq074,s2cq074,b,float64,have you used internet in the last three months using,s2cq074,stata
+sec_02c_ict,s2cq075,s2cq075,b,float64,have you used internet in the last three months using,s2cq075,stata
+sec_02c_ict,s2cq076,s2cq076,b,float64,have you used internet in the last three months using,s2cq076,stata
+sec_02c_ict,s2cq077,s2cq077,b,float64,have you used internet in the last three months using,s2cq077,stata
+sec_02c_ict,s2cq08,s2cq08,b,float64,how often did you used internet in the last three months,s2cq08,stata
+sec_02c_ict,s2cq091,s2cq091,b,float64,for which of the following activities did you use internet for private purposes ,s2cq091,stata
+sec_02c_ict,s2cq092,s2cq092,b,float64,for which of the following activities did you use internet for private purposes ,s2cq092,stata
+sec_02c_ict,s2cq093,s2cq093,b,float64,for which of the following activities did you use internet for private purposes ,s2cq093,stata
+sec_02c_ict,s2cq094,s2cq094,b,float64,for which of the following activities did you use internet for private purposes ,s2cq094,stata
+sec_02c_ict,s2cq095,s2cq095,b,float64,for which of the following activities did you use internet for private purposes ,s2cq095,stata
+sec_02c_ict,s2cq096,s2cq096,b,float64,for which of the following activities did you use internet for private purposes ,s2cq096,stata
+sec_02c_ict,s2cq097,s2cq097,b,float64,for which of the following activities did you use internet for private purposes ,s2cq097,stata
+sec_02c_ict,s2cq098,s2cq098,b,float64,for which of the following activities did you use internet for private purposes ,s2cq098,stata
+sec_02c_ict,s2cq099,s2cq099,b,float64,for which of the following activities did you use internet for private purposes ,s2cq099,stata
+sec_02c_ict,s2cq0910,s2cq0910,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0910,stata
+sec_02c_ict,s2cq0911,s2cq0911,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0911,stata
+sec_02c_ict,s2cq0912,s2cq0912,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0912,stata
+sec_02c_ict,s2cq0913,s2cq0913,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0913,stata
+sec_02c_ict,s2cq0914,s2cq0914,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0914,stata
+sec_02c_ict,s2cq0915,s2cq0915,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0915,stata
+sec_02c_ict,s2cq0916,s2cq0916,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0916,stata
+sec_02c_ict,s2cq0917,s2cq0917,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0917,stata
+sec_02c_ict,s2cq0918,s2cq0918,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0918,stata
+sec_02c_ict,s2cq0919,s2cq0919,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0919,stata
+sec_02c_ict,s2cq0920,s2cq0920,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0920,stata
+sec_02c_ict,s2cq0921,s2cq0921,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0921,stata
+sec_02c_ict,s2cq0922,s2cq0922,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0922,stata
+sec_02c_ict,s2cq0923,s2cq0923,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0923,stata
+sec_02c_ict,s2cq0924,s2cq0924,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0924,stata
+sec_02c_ict,s2cq0925,s2cq0925,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0925,stata
+sec_02c_ict,s2cq0926,s2cq0926,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0926,stata
+sec_02c_ict,s2cq0927,s2cq0927,b,float64,for which of the following activities did you use internet for private purposes ,s2cq0927,stata
+sec_02c_ict,s2cq101,s2cq101,b,float64,what type of good or services did you buy or order over the internet for private,s2cq101,stata
+sec_02c_ict,s2cq102,s2cq102,b,float64,what type of good or services did you buy or order over the internet for private,s2cq102,stata
+sec_02c_ict,s2cq103,s2cq103,b,float64,what type of good or services did you buy or order over the internet for private,s2cq103,stata
+sec_02c_ict,s2cq104,s2cq104,b,float64,what type of good or services did you buy or order over the internet for private,s2cq104,stata
+sec_02c_ict,s2cq105,s2cq105,b,float64,what type of good or services did you buy or order over the internet for private,s2cq105,stata
+sec_02c_ict,s2cq106,s2cq106,b,float64,what type of good or services did you buy or order over the internet for private,s2cq106,stata
+sec_02c_ict,s2cq107,s2cq107,b,float64,what type of good or services did you buy or order over the internet for private,s2cq107,stata
+sec_02c_ict,s2cq108,s2cq108,b,float64,what type of good or services did you buy or order over the internet for private,s2cq108,stata
+sec_02c_ict,s2cq109,s2cq109,b,float64,what type of good or services did you buy or order over the internet for private,s2cq109,stata
+sec_02c_ict,s2cq1010,s2cq1010,b,float64,what type of good or services did you buy or order over the internet for private,s2cq1010,stata
+sec_02c_ict,s2cq1011,s2cq1011,b,float64,what type of good or services did you buy or order over the internet for private,s2cq1011,stata
+sec_02c_ict,s2cq1012,s2cq1012,b,float64,what type of good or services did you buy or order over the internet for private,s2cq1012,stata
+sec_02c_ict,s2cq1013,s2cq1013,b,float64,what type of good or services did you buy or order over the internet for private,s2cq1013,stata
+sec_02c_ict,s2cq1014,s2cq1014,b,float64,what type of good or services did you buy or order over the internet for private,s2cq1014,stata
+sec_02c_ict,s2cq1015,s2cq1015,b,float64,what type of good or services did you buy or order over the internet for private,s2cq1015,stata
+sec_02c_ict,s2cq1016,s2cq1016,b,float64,what type of good or services did you buy or order over the internet for private,s2cq1016,stata
+sec_02c_ict,s2cq111,s2cq111,b,float64,how did you pay for the goods or services you bought over the internet for priva,s2cq111,stata
+sec_02c_ict,s2cq112,s2cq112,b,float64,how did you pay for the goods or services you bought over the internet for priva,s2cq112,stata
+sec_02c_ict,s2cq113,s2cq113,b,float64,how did you pay for the goods or services you bought over the internet for priva,s2cq113,stata
+sec_02c_ict,s2cq114,s2cq114,b,float64,how did you pay for the goods or services you bought over the internet for priva,s2cq114,stata
+sec_02c_ict,s2cq115,s2cq115,b,float64,how did you pay for the goods or services you bought over the internet for priva,s2cq115,stata
+sec_02c_ict,s2cq116,s2cq116,b,float64,how did you pay for the goods or services you bought over the internet for priva,s2cq116,stata
+sec_02c_ict,s2cq117,s2cq117,b,float64,how did you pay for the goods or services you bought over the internet for priva,s2cq117,stata
+sec_02c_ict,s2cq118,s2cq118,b,float64,how did you pay for the goods or services you bought over the internet for priva,s2cq118,stata
+sec_02c_ict,s2cq121,s2cq121,b,float64,how did you recieve the goods or services you bought over the internet for priva,s2cq121,stata
+sec_02c_ict,s2cq122,s2cq122,b,float64,how did you recieve the goods or services you bought over the internet for priva,s2cq122,stata
+sec_02c_ict,s2cq123,s2cq123,b,float64,how did you recieve the goods or services you bought over the internet for priva,s2cq123,stata
+sec_02c_ict,s2cq131,s2cq131,b,float64, what are the reasons why you did not purchase goods or services over the intern,s2cq131,stata
+sec_02c_ict,s2cq132,s2cq132,b,float64,what are the reasons why you did not purchase goods or services over the interne,s2cq132,stata
+sec_02c_ict,s2cq133,s2cq133,b,float64,what are the reasons why you did not purchase goods or services over the interne,s2cq133,stata
+sec_02c_ict,s2cq134,s2cq134,b,float64,what are the reasons why you did not purchase goods or services over the interne,s2cq134,stata
+sec_02c_ict,s2cq135,s2cq135,b,float64,what are the reasons why you did not purchase goods or services over the interne,s2cq135,stata
+sec_02c_ict,s2cq136,s2cq136,b,float64,what are the reasons why you did not purchase goods or services over the interne,s2cq136,stata
+sec_02c_ict,s2cq137,s2cq137,b,float64,what are the reasons why you did not purchase goods or services over the interne,s2cq137,stata
+sec_02c_ict,s2cq141,s2cq141,b,float64,what are the reasons for not using the internet,s2cq141,stata
+sec_02c_ict,s2cq142,s2cq142,b,float64,what are the reasons for not using the internet,s2cq142,stata
+sec_02c_ict,s2cq143,s2cq143,b,float64,what are the reasons for not using the internet,s2cq143,stata
+sec_02c_ict,s2cq144,s2cq144,b,float64,what are the reasons for not using the internet,s2cq144,stata
+sec_02c_ict,s2cq145,s2cq145,b,float64,what are the reasons for not using the internet,s2cq145,stata
+sec_02c_ict,s2cq146,s2cq146,b,float64,what are the reasons for not using the internet,s2cq146,stata
+sec_02c_ict,s2cq147,s2cq147,b,float64,what are the reasons for not using the internet,s2cq147,stata
+sec_02c_ict,s2cq148,s2cq148,b,float64,what are the reasons for not using the internet,s2cq148,stata
+sec_02c_ict,s2cq149,s2cq149,b,float64,what are the reasons for not using the internet,s2cq149,stata
+sec_02c_ict,s2cq1410,s2cq1410,b,float64,what are the reasons for not using the internet,s2cq1410,stata
+sec_02c_ict,s2cq15,s2cq15,b,int8,do you currently have bank account or digital account,s2cq15,stata
+sec_02c_ict,hhcode,hhcode,d,float64,,,stata
+sec_02c_ict,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_03a_diarrhoea,prcode,prcode,l,int32,,,stata
+sec_03a_diarrhoea,hhno,hhno,h,int16,,,stata
+sec_03a_diarrhoea,idc,idc,b,int8,,,stata
+sec_03a_diarrhoea,province,province,b,int8,,province,stata
+sec_03a_diarrhoea,region,region,b,int8,,region,stata
+sec_03a_diarrhoea,quater,quarter,b,int8,,,stata
+sec_03a_diarrhoea,s3aq01,s3aq01,b,int8,has this child had  diarrhoea during the last 15 days,s3aq01,stata
+sec_03a_diarrhoea,s3aq02,s3aq02,b,float64,how many days did child have diarrhoea?,,stata
+sec_03a_diarrhoea,s3aq03,s3aq03,b,float64,on the average how many loose motions did the child pass per day during last 15 ,,stata
+sec_03a_diarrhoea,s3aq04,s3aq04,b,float64,is the child still sick?,s3aq04,stata
+sec_03a_diarrhoea,s3aq05,s3aq05,b,float64,was anyone consulted for the diarrhoea ,s3aq05,stata
+sec_03a_diarrhoea,s3aq06,s3aq06,b,float64,whom did you consult first?,s3aq06,stata
+sec_03a_diarrhoea,s3aq06ot,s3aq06ot,5,str,,,stata
+sec_03a_diarrhoea,s3aq07,s3aq07,b,float64,why did you go to private facility first?,s3aq07,stata
+sec_03a_diarrhoea,s3aq07ot,s3aq07ot,5,str,,,stata
+sec_03a_diarrhoea,s3aq08,s3aq08,b,float64,why did not you go to a govt. facility first?,s3aq08,stata
+sec_03a_diarrhoea,s3aq08ot,s3aq08ot,5,str,,,stata
+sec_03a_diarrhoea,s3aq09,s3aq09,b,float64,how far did you have to travel (both ways) for this consultation?,s3aq09,stata
+sec_03a_diarrhoea,s3aq10,s3aq10,b,float64,have you consulted someone else?,s3aq10,stata
+sec_03a_diarrhoea,s3aq11,s3aq11,b,float64,to whom you have consulted?,s3aq11,stata
+sec_03a_diarrhoea,s3aq11ot,s3aq11ot,5,str,,,stata
+sec_03a_diarrhoea,s3aq12,s3aq12,b,float64,did you give the child ors/ort?,s3aq12,stata
+sec_03a_diarrhoea,s3aq13,s3aq13,b,float64,where did you obtain the ors /ort for the first time?,s3aq13,stata
+sec_03a_diarrhoea,s3aq13ot,s3aq13ot,5,str,,,stata
+sec_03a_diarrhoea,s3aq14,s3aq14,b,float64,how many glass of water did you use to prepare one packet of ors?,,stata
+sec_03a_diarrhoea,s3aq15,s3aq15,b,float64,what type of water did you use to prepare ors?,s3aq15,stata
+sec_03a_diarrhoea,s3aq16,s3aq16,b,float64,did you breast feed your child during diarrhoea?,s3aq16,stata
+sec_03a_diarrhoea,s3aq17l,s3aq17l,b,float64,do you feed the child following diet during diarrhoea_liquid?,s3aq17l,stata
+sec_03a_diarrhoea,s3aq17s,s3aq17s,b,float64,do you feed the child following diet during diarrhoea_water?,s3aq17s,stata
+sec_03a_diarrhoea,s3aq17w,s3aq17w,b,float64,do you feed the child following diet during diarrhoea_solid?,s3aq17w,stata
+sec_03a_diarrhoea,hhcode,hhcode,d,float64,,,stata
+sec_03a_diarrhoea,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_03b_immunisation,prcode,prcode,l,int32,,,stata
+sec_03b_immunisation,hhno,hhno,h,int16,,,stata
+sec_03b_immunisation,idc,idc,b,int8,,,stata
+sec_03b_immunisation,province,province,b,int8,,province,stata
+sec_03b_immunisation,region,region,b,int8,,region,stata
+sec_03b_immunisation,quater,quarter,b,int8,,,stata
+sec_03b_immunisation,s3bq01a,s3bq01a,b,float64,what is the age of the child?_day,,stata
+sec_03b_immunisation,s3bq01b,s3bq01b,b,int8,what is the age of the child?_day?_months,,stata
+sec_03b_immunisation,s3bq02,s3bq02,b,float64,has the child ever been immunized?,s3bq02,stata
+sec_03b_immunisation,s3bq03,s3bq03,b,float64,do you have an immunization card for the child?,s3bq03,stata
+sec_03b_immunisation,s3bq04a,s3bq04a,b,float64,record the immunization events from the health card or the help of respondent_bc,s3bq04a,stata
+sec_03b_immunisation,s3bq04b1,s3bq04b1,b,float64,penta1,s3bq04b1,stata
+sec_03b_immunisation,s3bq04b2,s3bq04b2,b,float64,penta2,s3bq04b2,stata
+sec_03b_immunisation,s3bq04b3,s3bq04b3,b,float64,penta3,s3bq04b3,stata
+sec_03b_immunisation,s3bq04c1,s3bq04c1,b,float64,pneu1,s3bq04c1,stata
+sec_03b_immunisation,s3bq04c2,s3bq04c2,b,float64,pneu2,s3bq04c2,stata
+sec_03b_immunisation,s3bq04c3,s3bq04c3,b,float64,pneu3,s3bq04c3,stata
+sec_03b_immunisation,s3bq04d0,s3bq04d0,b,float64,polio0,s3bq04d0,stata
+sec_03b_immunisation,s3bq04d1,s3bq04d1,b,float64,polio1,s3bq04d1,stata
+sec_03b_immunisation,s3bq04d2,s3bq04d2,b,float64,polio2,s3bq04d2,stata
+sec_03b_immunisation,s3bq04d3,s3bq04d3,b,float64,polio3,s3bq04d3,stata
+sec_03b_immunisation,s3bq04e1,s3bq04e1,b,float64,rota1,s3bq04e1,stata
+sec_03b_immunisation,s3bq04e2,s3bq04e2,b,float64,rota2,s3bq04e2,stata
+sec_03b_immunisation,s3bq04f1,s3bq04f1,b,float64,ipv-1,s3bq04f1,stata
+sec_03b_immunisation,s3bq04f2,s3bq04f2,b,float64,ipv-2,s3bq04f2,stata
+sec_03b_immunisation,s3bq04g,s3bq04g,b,float64,typhoid,s3bq04g,stata
+sec_03b_immunisation,s3bq04h1,s3bq04h1,b,float64,measles1,s3bq04h1,stata
+sec_03b_immunisation,s3bq04h2,s3bq04h2,b,float64,measles2,s3bq04h2,stata
+sec_03b_immunisation,s3bq051,s3bq051,b,float64,where / whom and on what date the most recent immunization was given?,s3bq051,stata
+sec_03b_immunisation,s3bq051ot,s3bq051ot,5,str,,,stata
+sec_03b_immunisation,s3bq052a,s3bq052a,b,float64,days,,stata
+sec_03b_immunisation,s3bq052b,s3bq052b,b,float64,months,,stata
+sec_03b_immunisation,s3bq052c,s3bq052c,h,float64,year,,stata
+sec_03b_immunisation,s3bq06,s3bq06,b,float64,"how many days after birth, did the child get first injection of bcg?",s3bq06,stata
+sec_03b_immunisation,s3bq071,s3bq071,b,float64,did the child suffer from any of the following disease inspite of immunization? ,,stata
+sec_03b_immunisation,s3bq072,s3bq072,b,float64,pertusis,,stata
+sec_03b_immunisation,s3bq073,s3bq073,b,float64,measles,,stata
+sec_03b_immunisation,s3bq074,s3bq074,b,float64,tetanus,,stata
+sec_03b_immunisation,s3bq075,s3bq075,b,float64,tuberculosis ,,stata
+sec_03b_immunisation,s3bq076,s3bq076,b,float64,diphtheria,,stata
+sec_03b_immunisation,s3bq077,s3bq077,b,float64,rotavirus ,,stata
+sec_03b_immunisation,s3bq078,s3bq078,b,float64,typhoid ,,stata
+sec_03b_immunisation,s3bq079,s3bq079,b,float64, no ,,stata
+sec_03b_immunisation,s3bq08,s3bq08,b,float64,how far did you travel (round trip) to get immunization?,s3bq08,stata
+sec_03b_immunisation,s3bq09,s3bq09,h,float64,how much did you pay for it?,,stata
+sec_03b_immunisation,s3bq10,s3bq10,b,float64,why was the child not immunized,s3bq10,stata
+sec_03b_immunisation,s3bq10ot,s3bq10ot,5,str,,,stata
+sec_03b_immunisation,s3bq11,s3bq11,b,int8,id- code of the respondent,,stata
+sec_03b_immunisation,hhcode,hhcode,d,float64,,,stata
+sec_03b_immunisation,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_03c_malaria,prcode,prcode,l,int32,,,stata
+sec_03c_malaria,hhno,hhno,h,int16,,,stata
+sec_03c_malaria,idc,idc,b,int8,,,stata
+sec_03c_malaria,province,province,b,int8,,province,stata
+sec_03c_malaria,region,region,b,int8,,region,stata
+sec_03c_malaria,quater,quarter,b,int8,,,stata
+sec_03c_malaria,s3cq01,s3cq01,b,int8,did ?... suffered from malaria/ dengue in the last year?,s3cq01,stata
+sec_03c_malaria,s3cq02,s3cq02,b,float64,how many days did.. had malaria/ dengue?,,stata
+sec_03c_malaria,s3cq03,s3cq03,b,float64,did . seek treatment for malaria/ dengue?,s3cq03,stata
+sec_03c_malaria,s3cq04,s3cq04,b,float64,when . treated for malaria/ dengue?,s3cq04,stata
+sec_03c_malaria,s3cq051,s3cq051,b,float64,did  know what are the most common symptoms of malaria/ dengue?_ fever,,stata
+sec_03c_malaria,s3cq052,s3cq052,b,float64,did  know what are the most common symptoms of malaria/ dengue?_headache,,stata
+sec_03c_malaria,s3cq053,s3cq053,b,float64,did  know what are the most common symptoms of malaria/ dengue?_nausea ,,stata
+sec_03c_malaria,s3cq054,s3cq054,b,float64,did  know what are the most common symptoms of malaria/ dengue?_vomiting,,stata
+sec_03c_malaria,s3cq055,s3cq055,b,float64,did  know what are the most common symptoms of malaria/ dengue?_diarrhoea,,stata
+sec_03c_malaria,s3cq056,s3cq056,b,float64,did  know what are the most common symptoms of malaria/ dengue?_shivering ,,stata
+sec_03c_malaria,s3cq057,s3cq057,b,float64,did  know what are the most common symptoms of malaria/ dengue?_ fever on altern,,stata
+sec_03c_malaria,s3cq058,s3cq058,b,float64,"did  know what are the most common symptoms of malaria/ dengue?_muscle, joint, e",,stata
+sec_03c_malaria,s3cq059,s3cq059,b,float64,did  know what are the most common symptoms of malaria/ dengue?_all of the above,,stata
+sec_03c_malaria,s3cq0510,s3cq0510,b,float64,,,stata
+sec_03c_malaria,s3cq06,s3cq06,b,int8,did ??. tested for having hepatitis in the past year?,s3cq06,stata
+sec_03c_malaria,s3cq07,s3cq07,b,float64,did ??. diagnosed as having hepatitis b or c in the past year?,s3cq07,stata
+sec_03c_malaria,s3cq08,s3cq08,b,int8,had ?.. did any precautionary measures to avoid getting hepatitis b or c?,s3cq08,stata
+sec_03c_malaria,s3cq091,s3cq091,b,float64,what precautionary measures? ?.. did?_ safe sex ,,stata
+sec_03c_malaria,s3cq092,s3cq092,b,float64,safe blood transfer ,,stata
+sec_03c_malaria,s3cq093,s3cq093,b,float64,disposable syringe ,,stata
+sec_03c_malaria,s3cq094,s3cq094,b,float64, avoid contaminated food/water ,,stata
+sec_03c_malaria,s3cq095,s3cq095,b,float64,avoid contact with infected person ,,stata
+sec_03c_malaria,s3cq096,s3cq096,b,float64,avoid shaving at barbers ,,stata
+sec_03c_malaria,s3cq097,s3cq097,b,float64,use screened/tested blood ,,stata
+sec_03c_malaria,s3cq098,s3cq098,b,float64,clean medical/dental instruments ,,stata
+sec_03c_malaria,s3cq099,s3cq099,b,float64, vaccination ,,stata
+sec_03c_malaria,s3cq0910,s3cq0910,b,float64,don?t know ,,stata
+sec_03c_malaria,s3cq0911,s3cq0911,b,float64,other (specify??) ,,stata
+sec_03c_malaria,s3cq0911ot,s3cq0911ot,5,str,,,stata
+sec_03c_malaria,s3cq10,s3cq10,b,int8,did ever diagnosed as having tb in the past years?,s3cq10,stata
+sec_03c_malaria,s3cq11,s3cq11,b,float64,did suffered from tb again in the last year?,s3cq11,stata
+sec_03c_malaria,s3cq121,s3cq121,b,float64,did know how does tb spread from one person to another_through air?,,stata
+sec_03c_malaria,s3cq122,s3cq122,b,float64,did know how does tb spread from one person to another_by sharing utensils,,stata
+sec_03c_malaria,s3cq123,s3cq123,b,float64,did know how does tb spread from one person to another_toching a person with tb,,stata
+sec_03c_malaria,s3cq124,s3cq124,b,float64,did know how does tb spread from one person to another_though sharing food?,,stata
+sec_03c_malaria,s3cq125,s3cq125,b,float64,did know how does tb spread from one person to another_through sexual contact,,stata
+sec_03c_malaria,s3cq126,s3cq126,b,float64,did know how does tb spread from one person to another_through mosquito bites,,stata
+sec_03c_malaria,s3cq127,s3cq127,b,float64,did know how does tb spread from one person to another_other,,stata
+sec_03c_malaria,s3cq127ot,s3cq127ot,5,str,,,stata
+sec_03c_malaria,s3cq128,s3cq128,b,float64,did know how does tb spread from one person to another_specify,,stata
+sec_03c_malaria,s3cq13,s3cq13,b,float64,did know that tb can be cured?,s3cq13,stata
+sec_03c_malaria,hhcode,hhcode,d,float64,,,stata
+sec_03c_malaria,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_04a_pregnancyhistory,prcode,prcode,l,int32,,,stata
+sec_04a_pregnancyhistory,hhno,hhno,h,int16,,,stata
+sec_04a_pregnancyhistory,province,province,b,int8,,province,stata
+sec_04a_pregnancyhistory,region,region,b,int8,,region,stata
+sec_04a_pregnancyhistory,quarter,quarter,b,int8,,,stata
+sec_04a_pregnancyhistory,idc,idc,b,int8,,,stata
+sec_04a_pregnancyhistory,s4aq00,s4aq00,b,int8,is .... at home?,s4aq00,stata
+sec_04a_pregnancyhistory,s4aq01,s4aq01,b,float64,are you currently married?,s4aq01,stata
+sec_04a_pregnancyhistory,s4aq02,s4aq02,b,float64,have you ever been married?,s4aq02,stata
+sec_04a_pregnancyhistory,s4aq03,s4aq03,b,float64,are you pregnant now?,s4aq03,stata
+sec_04a_pregnancyhistory,s4aq04,s4aq04,b,float64,at what age did you get married for the first time?,,stata
+sec_04a_pregnancyhistory,s4aq05,s4aq05,b,float64,have you ever given birth to a live child ?,s4aq05,stata
+sec_04a_pregnancyhistory,s4aq061,s4aq061,b,float64,how many boys have you given birth to including any that who later died?,,stata
+sec_04a_pregnancyhistory,s4aq062,s4aq062,b,float64,how many girls have you given birth to including any that who later died?,,stata
+sec_04a_pregnancyhistory,s4aq063,s4aq063,b,float64,how many total children have you given birth to including any that who later die,,stata
+sec_04a_pregnancyhistory,s4aq071,s4aq071,b,float64,of these how many boys are presently living with you?,,stata
+sec_04a_pregnancyhistory,s4aq072,s4aq072,b,float64,of these how many girls are presently living with you?,,stata
+sec_04a_pregnancyhistory,s4aq073,s4aq073,b,float64,of these how many boys are presently living with someone else?,,stata
+sec_04a_pregnancyhistory,s4aq074,s4aq074,b,float64,of these how many girls are presently living with someone else ?,,stata
+sec_04a_pregnancyhistory,s4aq08,s4aq08,b,float64,"have you given birth to any children who were born alive but later died,even if ",s4aq08,stata
+sec_04a_pregnancyhistory,s4aq091,s4aq091,b,float64,how many of the boys died?,,stata
+sec_04a_pregnancyhistory,s4aq092,s4aq092,b,float64,how many of the girls died?,,stata
+sec_04a_pregnancyhistory,s4aq10,s4aq10,b,float64,"have you ever had any misscarriages/abortions? if yes, how many in total?",,stata
+sec_04a_pregnancyhistory,s4aq11,s4aq11,b,float64,have you ever had any still births?how many in total?,,stata
+sec_04a_pregnancyhistory,hhcode,hhcode,d,float64,,,stata
+sec_04a_pregnancyhistory,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_04b_maternityhistory,prcode,prcode,l,int32,,,stata
+sec_04b_maternityhistory,hhno,hhno,h,int16,,,stata
+sec_04b_maternityhistory,idc,idc,b,int8,,,stata
+sec_04b_maternityhistory,province,province,b,int8,,province,stata
+sec_04b_maternityhistory,region,region,b,int8,,region,stata
+sec_04b_maternityhistory,quarter,quarter,b,int8,,,stata
+sec_04b_maternityhistory,ino,ino,b,int8,,,stata
+sec_04b_maternityhistory,s4bq00,s4bq00,b,int8,is .... at home?,s4bq00,stata
+sec_04b_maternityhistory,s4bq03,s4bq03,b,float64,what is the gender of the child?,s4bq03,stata
+sec_04b_maternityhistory,s4bq041,s4bq041,b,float64,in which month was the child born?,,stata
+sec_04b_maternityhistory,s4bq042,s4bq042,h,float64,in which year was the child born?,,stata
+sec_04b_maternityhistory,s4bq05,s4bq05,b,float64,is the child alive?,s4bq05,stata
+sec_04b_maternityhistory,s4bq061,s4bq061,b,float64,"for the child who died, ask for how many years was he alive?",,stata
+sec_04b_maternityhistory,s4bq062,s4bq062,b,float64,"for the child who died, ask for how many months was he alive?",,stata
+sec_04b_maternityhistory,s4bq063,s4bq063,b,float64,"for the child who died, ask for how many days was he alive?",,stata
+sec_04b_maternityhistory,s4bq07,s4bq07,b,float64, about alive children. does the child live with you?,s4bq07,stata
+sec_04b_maternityhistory,s4bq08,s4bq08,b,float64,"give id code of child from roster, if the child died write 98, and if child is n",,stata
+sec_04b_maternityhistory,hhcode,hhcode,d,float64,,,stata
+sec_04b_maternityhistory,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_04c_familyplanning,prcode,prcode,l,int32,,,stata
+sec_04c_familyplanning,hhno,hhno,h,int16,,,stata
+sec_04c_familyplanning,idc,idc,b,int8,,,stata
+sec_04c_familyplanning,province,province,b,int8,,province,stata
+sec_04c_familyplanning,region,region,b,int8,,region,stata
+sec_04c_familyplanning,quater,quarter,b,int8,,,stata
+sec_04c_familyplanning,s4cq00,s4cq00,b,int8,is .... at home?,s4cq00,stata
+sec_04c_familyplanning,s4cq1a,s4cq1a,b,float64,have you ever heard of .... method?,s4cq1a,stata
+sec_04c_familyplanning,s4cq1b,s4cq1b,b,float64,have you ever heard of .... method?,s4cq1b,stata
+sec_04c_familyplanning,s4cq1c,s4cq1c,b,float64,have you ever heard of .... method?,s4cq1c,stata
+sec_04c_familyplanning,s4cq1d,s4cq1d,b,float64,have you ever heard of .... method?,s4cq1d,stata
+sec_04c_familyplanning,s4cq1e,s4cq1e,b,float64,have you ever heard of .... method?,s4cq1e,stata
+sec_04c_familyplanning,s4cq1f,s4cq1f,b,float64,have you ever heard of .... method?,s4cq1f,stata
+sec_04c_familyplanning,s4cq1g,s4cq1g,b,float64,have you ever heard of .... method?,s4cq1g,stata
+sec_04c_familyplanning,s4cq1h,s4cq1h,b,float64,have you ever heard of .... method?,s4cq1h,stata
+sec_04c_familyplanning,s4cq1i,s4cq1i,b,float64,have you ever heard of .... method?,s4cq1i,stata
+sec_04c_familyplanning,s4cq1j,s4cq1j,b,float64,have you ever heard of .... method?,s4cq1j,stata
+sec_04c_familyplanning,s4cq2a,s4cq2a,b,float64,have you ever used .... method?,s4cq2a,stata
+sec_04c_familyplanning,s4cq2b,s4cq2b,b,float64,have you ever used .... method?,s4cq2b,stata
+sec_04c_familyplanning,s4cq2c,s4cq2c,b,float64,have you ever used .... method?,s4cq2c,stata
+sec_04c_familyplanning,s4cq2d,s4cq2d,b,float64,have you ever used .... method?,s4cq2d,stata
+sec_04c_familyplanning,s4cq2e,s4cq2e,b,float64,have you ever used .... method?,s4cq2e,stata
+sec_04c_familyplanning,s4cq2f,s4cq2f,b,float64,have you ever used .... method?,s4cq2f,stata
+sec_04c_familyplanning,s4cq2g,s4cq2g,b,float64,have you ever used .... method?,s4cq2g,stata
+sec_04c_familyplanning,s4cq2h,s4cq2h,b,float64,have you ever used .... method?,s4cq2h,stata
+sec_04c_familyplanning,s4cq2i,s4cq2i,b,float64,have you ever used .... method?,s4cq2i,stata
+sec_04c_familyplanning,s4cq2j,s4cq2j,b,float64,have you ever used .... method?,s4cq2j,stata
+sec_04c_familyplanning,s4cq3a,s4cq3a,b,float64,are you currently using .... method?,s4cq3a,stata
+sec_04c_familyplanning,s4cq3b,s4cq3b,b,float64,are you currently using .... method?,s4cq3b,stata
+sec_04c_familyplanning,s4cq3c,s4cq3c,b,float64,are you currently using .... method?,s4cq3c,stata
+sec_04c_familyplanning,s4cq3d,s4cq3d,b,float64,are you currently using .... method?,s4cq3d,stata
+sec_04c_familyplanning,s4cq3e,s4cq3e,b,float64,are you currently using .... method?,s4cq3e,stata
+sec_04c_familyplanning,s4cq3f,s4cq3f,b,float64,are you currently using .... method?,s4cq3f,stata
+sec_04c_familyplanning,s4cq3g,s4cq3g,b,float64,are you currently using .... method?,s4cq3g,stata
+sec_04c_familyplanning,s4cq3h,s4cq3h,b,float64,are you currently using .... method?,s4cq3h,stata
+sec_04c_familyplanning,s4cq3i,s4cq3i,b,float64,are you currently using .... method?,s4cq3i,stata
+sec_04c_familyplanning,s4cq3j,s4cq3j,b,float64,are you currently using .... method?,s4cq3j,stata
+sec_04c_familyplanning,s4cq04,s4cq04,b,float64,why are you not using any method to prevent pregnancy?,,stata
+sec_04c_familyplanning,s4cq04oth,s4cq04oth,h,float64,,,stata
+sec_04c_familyplanning,s4cq05,s4cq05,b,float64,"from where do you normally obtain the method, you are using now?",,stata
+sec_04c_familyplanning,s4cq05oth,s4cq05oth,b,float64,,,stata
+sec_04c_familyplanning,s4cq06,s4cq06,b,float64,how far did you travel in total (both ways) to this family planning sources?,,stata
+sec_04c_familyplanning,s4cq07,s4cq07,b,float64,are you satisfied with this method?,s4cq07,stata
+sec_04c_familyplanning,s4cq08,s4cq08,b,float64,why are you not satisfied with this method?,,stata
+sec_04c_familyplanning,s4cq08oth,s4cq08oth,b,float64,,,stata
+sec_04c_familyplanning,s4cq09,s4cq09,b,float64,are the family planning services you use satisfactory?,s4cq09,stata
+sec_04c_familyplanning,s4cq10,s4cq10,b,float64,why are you not satisfied?,,stata
+sec_04c_familyplanning,s4cq10oth,s4cq10oth,b,float64,,,stata
+sec_04c_familyplanning,s4cq11,s4cq11,b,float64,(for non-users of modern methods only) do you know any place to obtain family pl,s4cq11,stata
+sec_04c_familyplanning,hhcode,hhcode,d,float64,,,stata
+sec_04c_familyplanning,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_04d_pre_post_natal,prcode,prcode,l,int32,,,stata
+sec_04d_pre_post_natal,hhno,hhno,h,int16,,,stata
+sec_04d_pre_post_natal,idc,idc,b,int8,,,stata
+sec_04d_pre_post_natal,province,province,b,int8,,province,stata
+sec_04d_pre_post_natal,region,region,b,int8,,region,stata
+sec_04d_pre_post_natal,quater,quarter,b,int8,,,stata
+sec_04d_pre_post_natal,s4dq00,s4dq00,b,float64,is present at home,s4dq00,stata
+sec_04d_pre_post_natal,s4dq01,s4dq01,b,float64,have you given birth to a child during the past 3 years?,s4dq01,stata
+sec_04d_pre_post_natal,s4dq021,s4dq021,b,float64,"while you were pregnant with your last child, did you have any prenatal consulta",s4dq021,stata
+sec_04d_pre_post_natal,s4dq022,s4dq022,b,float64,"while you were pregnant with your last child, did you have any prenatal consulta",,stata
+sec_04d_pre_post_natal,s4dq03,s4dq03,b,float64,where did you normally receive this care?,s4dq03,stata
+sec_04d_pre_post_natal,s4dq03ot,s4dq03ot,5,str,,,stata
+sec_04d_pre_post_natal,s4dq04,s4dq04,b,float64,at what month of pregnancy did you go for your first consultation?,,stata
+sec_04d_pre_post_natal,s4dq05,s4dq05,b,float64,during this pregnancy were you given tetanus toxoid (tt) injections?,s4dq05,stata
+sec_04d_pre_post_natal,s4dq06,s4dq06,b,float64,how many injections were given?,,stata
+sec_04d_pre_post_natal,s4dq07,s4dq07,b,float64,"at any time before this pregnancy, did you receive any tetanus injections?",s4dq07,stata
+sec_04d_pre_post_natal,s4dq08,s4dq08,b,float64,how many?,,stata
+sec_04d_pre_post_natal,s4dq09,s4dq09,b,float64,where did you give birth?,s4dq09,stata
+sec_04d_pre_post_natal,s4dq09ot,s4dq09ot,5,str,,,stata
+sec_04d_pre_post_natal,s4dq10,s4dq10,b,float64,who assisted you with this delivery?,s4dq10,stata
+sec_04d_pre_post_natal,s4dq10ot,s4dq10ot,5,str,,,stata
+sec_04d_pre_post_natal,s4dq111,s4dq111,b,float64,"after the birth, did you receive a post-natal check up within 6 weeks of deliver",s4dq111,stata
+sec_04d_pre_post_natal,s4dq112,s4dq112,b,float64,"after the birth, did you receive a post-natal check up within 6 weeks of deliver",,stata
+sec_04d_pre_post_natal,s4dq12,s4dq12,b,float64,where did you receive this check up?,s4dq12,stata
+sec_04d_pre_post_natal,s4dq12ot,s4dq12ot,5,str,,,stata
+sec_04d_pre_post_natal,s4dq13,s4dq13,b,float64,did you breast feed your last child during first 4 months?,s4dq13,stata
+sec_04d_pre_post_natal,s4dq14,s4dq14,b,float64,at what age did you start feeding your child semi-solid foods?,s4dq14,stata
+sec_04d_pre_post_natal,hhcode,hhcode,d,float64,,,stata
+sec_04d_pre_post_natal,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_04e_decisionmaking,prcode,prcode,l,int32,,,stata
+sec_04e_decisionmaking,hhno,hhno,h,int16,,,stata
+sec_04e_decisionmaking,province,province,b,int8,,province,stata
+sec_04e_decisionmaking,region,region,b,int8,,region,stata
+sec_04e_decisionmaking,quarter,quarter,b,int8,,,stata
+sec_04e_decisionmaking,idc,idc,b,int8,,,stata
+sec_04e_decisionmaking,s4eq00,s4eq00,b,int8,is...at home?,s4eq00,stata
+sec_04e_decisionmaking,s4eq01,s4eq01,b,float64,who in your household decides whether you can start or continue to get education,s4eq01,stata
+sec_04e_decisionmaking,s4eq02,s4eq02,b,float64,who in your household decides whether you can seek or continue to remain in paid,s4eq02,stata
+sec_04e_decisionmaking,s4eq03,s4eq03,b,float64,why are you not actively seeking paid work?,s4eq03,stata
+sec_04e_decisionmaking,s4eq03_oth,s4eq03_oth,h,float64,,,stata
+sec_04e_decisionmaking,s4eq04,s4eq04,b,float64,who in your household decides when and where you should be married?,s4eq04,stata
+sec_04e_decisionmaking,s4eq05,s4eq05,b,float64,who in your family decides whether you can use birth control methods?,s4eq05,stata
+sec_04e_decisionmaking,s4eq06,s4eq06,b,float64,who in your family decides whether you should have more children?,s4eq06,stata
+sec_04e_decisionmaking,s4eq071,s4eq071,b,float64,who in your household usually makes decisions about the purchase of food?,s4eq071,stata
+sec_04e_decisionmaking,s4eq072,s4eq072,b,float64,who in your household usually makes decisions about the purchase of clothing and,s4eq072,stata
+sec_04e_decisionmaking,s4eq073,s4eq073,b,float64,who in your household usually makes decisions about the purchase of medical trea,s4eq073,stata
+sec_04e_decisionmaking,s4eq074,s4eq074,b,float64,who in your household usually makes decisions about recreation and travel,s4eq074,stata
+sec_04e_decisionmaking,hhcode,hhcode,d,float64,,,stata
+sec_04e_decisionmaking,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_05m1_housingchar,prcode,prcode,l,int32,,,stata
+sec_05m1_housingchar,hhno,hhno,h,int16,,,stata
+sec_05m1_housingchar,province,province,b,int8,,,stata
+sec_05m1_housingchar,region,region,b,int8,,,stata
+sec_05m1_housingchar,quarter,quarter,b,int8,,,stata
+sec_05m1_housingchar,s5m1q01,s5m1q01,b,int8,what is your present occupancy status?,s5m1q01,stata
+sec_05m1_housingchar,s5m1q02,s5m1q02,b,int8,gender of owner,s5m1q02,stata
+sec_05m1_housingchar,s5m1q03,s5m1q03,b,int8,what is the dwelling type?,s5m1q03,stata
+sec_05m1_housingchar,s5m1q03ot,s5m1q03ot,5,str,,,stata
+sec_05m1_housingchar,s5m1q04,s5m1q04,b,int8,how many rooms are there in this residential building?,,stata
+sec_05m1_housingchar,s5m1q05,s5m1q05,b,int8,which main material is used for floor? ,s5m1q05,stata
+sec_05m1_housingchar,s5m1q05ot,s5m1q05ot,5,str,,,stata
+sec_05m1_housingchar,s5m1q06,s5m1q06,b,int8,which main material is used for roof?,s5m1q06,stata
+sec_05m1_housingchar,s5m1q06ot,s5m1q06ot,5,str,,,stata
+sec_05m1_housingchar,s5m1q07,s5m1q07,b,int8,which main material is used for walls? ,s5m1q07,stata
+sec_05m1_housingchar,s5m1q07ot,s5m1q07ot,5,str,,,stata
+sec_05m1_housingchar,s5m1q08,s5m1q08,b,int8,what is the main fuel used for cooking?,s5m1q08,stata
+sec_05m1_housingchar,s5m1q08ot,s5m1q08ot,5,str,,,stata
+sec_05m1_housingchar,s5m1q09,s5m1q09,b,int8,what is the main fuel used for heating?,s5m1q09,stata
+sec_05m1_housingchar,s5m1q09ot,s5m1q09ot,5,str,,,stata
+sec_05m1_housingchar,s5m1q10,s5m1q10,b,int8,what is main fuel used for lighting?,s5m1q10,stata
+sec_05m1_housingchar,s5m1q10ot,s5m1q10ot,5,str,,,stata
+sec_05m1_housingchar,s5m1q111a,s5m1q111a,b,int8,does this household have internet facility? yes=1 and no=2,s5m1q111a,stata
+sec_05m1_housingchar,s5m1q111b,s5m1q111b,b,float64,number of internet connections,,stata
+sec_05m1_housingchar,s5m1q112a,s5m1q112a,b,int8,does this household have mobile phone (simple) facility? yes=1 and no=2,s5m1q112a,stata
+sec_05m1_housingchar,s5m1q112b,s5m1q112b,b,float64,number/quantity?,,stata
+sec_05m1_housingchar,s5m1q113a,s5m1q113a,b,int8, does this household have smart phone facility?,s5m1q113a,stata
+sec_05m1_housingchar,s5m1q113b,s5m1q113b,b,float64,number/quantity?,,stata
+sec_05m1_housingchar,s5m1q114a,s5m1q114a,b,int8,  does this household have landline/wireless phone facility? yes=1 and no=2,,stata
+sec_05m1_housingchar,s5m1q114b,s5m1q114b,b,float64,number/quantity?,,stata
+sec_05m1_housingchar,s5m1q115a,s5m1q115a,b,int8,  does this household have computer desktopsfacility? yes=1 and no=2,s5m1q115a,stata
+sec_05m1_housingchar,s5m1q115b,s5m1q115b,b,float64,number/quantity?,,stata
+sec_05m1_housingchar,s5m1q116a,s5m1q116a,b,int8,  does this household have laptop/notebook facility? yes=1 and no=2,,stata
+sec_05m1_housingchar,s5m1q116b,s5m1q116b,b,float64,number/quantity?,,stata
+sec_05m1_housingchar,s5m1q117a,s5m1q117a,b,int8,  does this household have tablet/i-pad facility? yes=1 and no=2,,stata
+sec_05m1_housingchar,s5m1q117b,s5m1q117b,b,float64,number/quantity?,,stata
+sec_05m1_housingchar,s5m1q118a,s5m1q118a,b,int8,  does this household have radio? yes=1 and no=2,s5m1q118a,stata
+sec_05m1_housingchar,s5m1q118b,s5m1q118b,b,float64,number/quantity?,,stata
+sec_05m1_housingchar,s5m1q119a,s5m1q119a,b,int8,  does this household have television? yes=1 and no=2,s5m1q119a,stata
+sec_05m1_housingchar,s5m1q119b,s5m1q119b,b,float64,number/quantity,,stata
+sec_05m1_housingchar,s5m1q11b1,s5m1q11b1,b,float64,cable tv(catv),,stata
+sec_05m1_housingchar,s5m1q11b2,s5m1q11b2,b,float64,direct-to-home (dth) satellite services,,stata
+sec_05m1_housingchar,s5m1q11b3,s5m1q11b3,b,float64,internet-protocoltv (iptv),,stata
+sec_05m1_housingchar,s5m1q11b4,s5m1q11b4,b,float64,dogital terrestrial tv(dtt),,stata
+sec_05m1_housingchar,s5m1q121a,s5m1q121a,b,float64, what type/s of internet services are used for internet access at home cable/wir,,stata
+sec_05m1_housingchar,s5m1q121b,s5m1q121b,b,float64,no of connections,,stata
+sec_05m1_housingchar,s5m1q122a,s5m1q122a,b,float64,what type/s of internet services are used for internet access at home wireless p,,stata
+sec_05m1_housingchar,s5m1q122b,s5m1q122b,b,float64,no of connections,,stata
+sec_05m1_housingchar,s5m1q123a,s5m1q123a,b,float64," what type/s of internet services are used for internet access at home, mobile c",s5m1q123a,stata
+sec_05m1_housingchar,s5m1q123b,s5m1q123b,b,float64,no of connections,,stata
+sec_05m1_housingchar,s5m1q131,s5m1q131,b,float64,do not need the internet ,,stata
+sec_05m1_housingchar,s5m1q132,s5m1q132,b,float64,have access to the internet elsewhere,,stata
+sec_05m1_housingchar,s5m1q133,s5m1q133,b,float64,cost of the equipment is too high ,,stata
+sec_05m1_housingchar,s5m1q134,s5m1q134,b,float64,cost of the service is too high ,,stata
+sec_05m1_housingchar,s5m1q135,s5m1q135,b,float64, privacy or security concerns ,,stata
+sec_05m1_housingchar,s5m1q136,s5m1q136,b,float64,internet service is not available in the area ,,stata
+sec_05m1_housingchar,s5m1q137,s5m1q137,b,float64, internet service is available but it does not correspond to household needs (e.,,stata
+sec_05m1_housingchar,s5m1q138,s5m1q138,b,float64,cultural reasons (e.g. exposure to harmful content),,stata
+sec_05m1_housingchar,s5m1q139,s5m1q139,b,float64, no electricity in the household ,,stata
+sec_05m1_housingchar,s5m1q1310,s5m1q1310,b,float64,"other reason, specify ",,stata
+sec_05m1_housingchar,s5m1q1310t,s5m1q1310t,5,str,,,stata
+sec_05m1_housingchar,s5m1q14,s5m1q14,b,int8,during the last 30 days has this household been visited by lady health visitor (,s5m1q14,stata
+sec_05m1_housingchar,s5m1q15a,s5m1q15a,b,int8,is there all-season road near your house?,s5m1q15a,stata
+sec_05m1_housingchar,s5m1q15b,s5m1q15b,b,float64,if yes in 15a then how far it is in km? ,s5m1q15b,stata
+sec_05m1_housingchar,s5m1q161a,s5m1q161a,b,float64, bus/van/ suzuki etc,s5m1q161a,stata
+sec_05m1_housingchar,s5m1q161b,s5m1q161b,b,float64,distance in kms,s5m1q161b,stata
+sec_05m1_housingchar,s5m1q161c,s5m1q161c,b,float64,can you have  access public transport by walk?,,stata
+sec_05m1_housingchar,s5m1q162a,s5m1q162a,b,float64, metro/ orange line ,,stata
+sec_05m1_housingchar,s5m1q162b,s5m1q162b,b,float64,distance in kms,s5m1q162b,stata
+sec_05m1_housingchar,s5m1q162c,s5m1q162c,b,float64,can you have  access public transport by walk?,,stata
+sec_05m1_housingchar,s5m1q163a,s5m1q163a,b,float64,train (inter city ),,stata
+sec_05m1_housingchar,s5m1q163b,s5m1q163b,b,float64,distance in kms,s5m1q163b,stata
+sec_05m1_housingchar,s5m1q163c,s5m1q163c,b,float64,can you have  access public transport by walk?,,stata
+sec_05m1_housingchar,hhcode,hhcode,d,float64,,,stata
+sec_05m1_housingchar,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_05m2_watersanitation,prcode,prcode,l,int32,,,stata
+sec_05m2_watersanitation,hhno,hhno,h,int16,,,stata
+sec_05m2_watersanitation,province,province,b,int8,,province,stata
+sec_05m2_watersanitation,region,region,b,int8,,region,stata
+sec_05m2_watersanitation,quater,quarter,b,int8,,,stata
+sec_05m2_watersanitation,s5m2q01,s5m2q01,b,int8,what is the main source of drinking water for the household?,s5m2q01,stata
+sec_05m2_watersanitation,s5m2q01ot,s5m2q01ot,5,str,,,stata
+sec_05m2_watersanitation,s5m2q02,s5m2q02,b,float64,who installed the water delivery system?,s5m2q02,stata
+sec_05m2_watersanitation,s5m2q03,s5m2q03,b,float64,on average how much time spent on a round trip to fetch the drinking water?,s5m2q03,stata
+sec_05m2_watersanitation,s5m2q04,s5m2q04,b,float64,do you do something to make water safer to drink?,s5m2q04,stata
+sec_05m2_watersanitation,s5m2q05,s5m2q05,b,float64,what you actually do to make water safer to drink? ,s5m2q05,stata
+sec_05m2_watersanitation,s5m2q05ot,s5m2q05ot,5,str,,,stata
+sec_05m2_watersanitation,s5m2q06,s5m2q06,b,float64,is sufficient water available for drinking when needed?,s5m2q06,stata
+sec_05m2_watersanitation,s5m2q07,s5m2q07,b,int8,do you normally pay for water used by your dwelling? ,s5m2q07,stata
+sec_05m2_watersanitation,s5m2q08,s5m2q08,l,float64,how much do you normally pay monthly for water (rs.)?,,stata
+sec_05m2_watersanitation,s5m2q09,s5m2q09,b,int8,are you willing to pay for an improved water supply system?,s5m2q09,stata
+sec_05m2_watersanitation,s5m2q10,s5m2q10,b,int8,what type of toilet is used by your household?,s5m2q10,stata
+sec_05m2_watersanitation,s5m2q10ot,s5m2q10ot,5,str,,,stata
+sec_05m2_watersanitation,s5m2q11,s5m2q11,b,float64,where do the household members go for their defecation?,s5m2q11,stata
+sec_05m2_watersanitation,s5m2q12,s5m2q12,b,float64,have your septic tank or pit latrine ever been emptied? ,s5m2q12,stata
+sec_05m2_watersanitation,s5m2q13,s5m2q13,b,float64,"the last time it was emptied, where were the contents emptied to? ",s5m2q13,stata
+sec_05m2_watersanitation,s5m2q13ot,s5m2q13ot,5,str,,,stata
+sec_05m2_watersanitation,s5m2q14,s5m2q14,b,float64,do you share this toilet facility with others who are not members of your househ,s5m2q14,stata
+sec_05m2_watersanitation,s5m2q15,s5m2q15,b,float64,is your house connected with drainage / sewerage system?,s5m2q15,stata
+sec_05m2_watersanitation,s5m2q16,s5m2q16,b,int8,what is the main source of water used for the cooking etc .by household?,s5m2q16,stata
+sec_05m2_watersanitation,s5m2q16ot,s5m2q16ot,h,float64,,,stata
+sec_05m2_watersanitation,s5m2q17a,s5m2q17a,b,int8,do you have following facilities in your dwelling? ,s5m2q17a,stata
+sec_05m2_watersanitation,s5m2q17b,s5m2q17b,b,int8,do you have following facilities in your dwelling?,s5m2q17b,stata
+sec_05m2_watersanitation,s5m2q18,s5m2q18,b,int8,do you use soap or hand-wash for hand washing before and after meal or using toi,s5m2q18,stata
+sec_05m2_watersanitation,hhcode,hhcode,d,float64,,,stata
+sec_05m2_watersanitation,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_05m3_wastemanagment,prcode,prcode,l,int32,,,stata
+sec_05m3_wastemanagment,hhno,hhno,h,int16,,,stata
+sec_05m3_wastemanagment,province,province,b,int8,,province,stata
+sec_05m3_wastemanagment,region,region,b,int8,,region,stata
+sec_05m3_wastemanagment,quater,quarter,b,int8,,,stata
+sec_05m3_wastemanagment,s5m3q01,s5m3q01,b,int8,how your household waste been collected or disposed of?,s5m3q01,stata
+sec_05m3_wastemanagment,s5m3q01ot,s5m3q01ot,5,str,,,stata
+sec_05m3_wastemanagment,s5m3q02,s5m3q02,b,int8, on average how much time spend on a round trip to the nearest public bin/collec,s5m3q02,stata
+sec_05m3_wastemanagment,s5m3q03,s5m3q03,b,float64,if there are public bins or collection point how often are the nearest public bi,s5m3q03,stata
+sec_05m3_wastemanagment,s5m3q03ot,s5m3q03ot,5,str,,,stata
+sec_05m3_wastemanagment,s5m3q04,s5m3q04,h,float64, how much do you pay for waste collection and disposal services if nothing note ,,stata
+sec_05m3_wastemanagment,hhcode,hhcode,,,derived by pipeline: prcode*1000+hhno (int64),,derived_by_pipeline
+sec_05m3_wastemanagment,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_05m4_fies,prcode,prcode,l,int32,p-code,,stata
+sec_05m4_fies,hhno,hhno,h,int16,,,stata
+sec_05m4_fies,region,region,b,int8,,region,stata
+sec_05m4_fies,quater,quarter,b,int8,,,stata
+sec_05m4_fies,province,province,b,int8,,province,stata
+sec_05m4_fies,q1,q1,b,int8,you or others in yours household worried about not having enough food to eat bec,q1,stata
+sec_05m4_fies,q2,q2,b,int8,"still thinking about the last 12 months, was there a time when you or others in ",q2,stata
+sec_05m4_fies,q3,q3,b,int8,was there a time when you or others in your household ate only a few kinds of fo,q3,stata
+sec_05m4_fies,q4,q4,b,int8,was there a time when you or others in your household had to skip a meal because,q4,stata
+sec_05m4_fies,q5,q5,b,int8,"still thinking about the last 12 months, was there a time when you or others in ",q5,stata
+sec_05m4_fies,q6,q6,b,int8,was there a time when your household ran out of food because of a lack of money ,q6,stata
+sec_05m4_fies,q7,q7,b,int8,was there a time when you or others in your household were hungry but did not ea,q7,stata
+sec_05m4_fies,q8,q8,b,int8,was there a time when you or others in your household went without eating for a ,q8,stata
+sec_05m4_fies,hhcode,hhcode,d,float64,,,stata
+sec_05m4_fies,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_05m4_fies,q1__sentinel,q1__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m4_fies,q2__sentinel,q2__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m4_fies,q3__sentinel,q3__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m4_fies,q4__sentinel,q4__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m4_fies,q5__sentinel,q5__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m4_fies,q6__sentinel,q6__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m4_fies,q7__sentinel,q7__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m4_fies,q8__sentinel,q8__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_10a_agrisheet,prcode,prcode,l,int32,,,stata
+sec_10a_agrisheet,hhno,hhno,h,int16,,,stata
+sec_10a_agrisheet,province,province,b,int8,,province,stata
+sec_10a_agrisheet,region,region,b,int8,,region,stata
+sec_10a_agrisheet,quater,quarter,b,int8,,,stata
+sec_10a_agrisheet,idc,idc,b,int8,,,stata
+sec_10a_agrisheet,occu_type,occu_type,b,float64,,,stata
+sec_10a_agrisheet,code,code,h,int16,crop,code,stata
+sec_10a_agrisheet,s10c1,s10c1,d,float64,unit,,stata
+sec_10a_agrisheet,s10c2,s10c2,d,float64,quantity,,stata
+sec_10a_agrisheet,s10c3,s10c3,d,float64,total value of the total production,,stata
+sec_10a_agrisheet,s10c4,s10c4,d,float64,value of total production given to landlord in rupees,,stata
+sec_10a_agrisheet,s10c5,s10c5,l,float64,value kept by the household in rupees,,stata
+sec_10a_agrisheet,hhcode,hhcode,d,float64,,,stata
+sec_10a_agrisheet,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_10b_livestock,prcode,prcode,l,int32,,,stata
+sec_10b_livestock,hhno,hhno,h,int16,,,stata
+sec_10b_livestock,province,province,b,int8,,province,stata
+sec_10b_livestock,region,region,b,int8,,region,stata
+sec_10b_livestock,quater,quarter,b,int8,,,stata
+sec_10b_livestock,idc,idc,b,int8,,,stata
+sec_10b_livestock,occu_type,occu_type,b,float64,,,stata
+sec_10b_livestock,lstock,lstock,b,float64,,lstock,stata
+sec_10b_livestock,code,code,h,int16,,code,stata
+sec_10b_livestock,ntp,ntp,b,float64,,,stata
+sec_10b_livestock,s10c1,s10c1,l,float64,,,stata
+sec_10b_livestock,s10c2,s10c2,l,float64,,,stata
+sec_10b_livestock,s10c3,s10c3,l,float64,,,stata
+sec_10b_livestock,s10c4,s10c4,l,float64,,,stata
+sec_10b_livestock,s10c5,s10c5,l,float64,,,stata
+sec_10b_livestock,s10c6,s10c6,l,float64,,,stata
+sec_10b_livestock,hhcode,hhcode,d,float64,,,stata
+sec_10b_livestock,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_11ab_nonagri,prcode,prcode,l,int32,,,stata
+sec_11ab_nonagri,province,province,b,int8,,province,stata
+sec_11ab_nonagri,region,region,b,int8,,region,stata
+sec_11ab_nonagri,hhno,hhno,h,int16,,,stata
+sec_11ab_nonagri,idc,idc,b,int8,,,stata
+sec_11ab_nonagri,occu_type,occu_type,b,float64,,,stata
+sec_11ab_nonagri,sheetno,sheetno,b,int8,,,stata
+sec_11ab_nonagri,ind_code,ind_code,h,float64,,ind_code,stata
+sec_11ab_nonagri,code,code,h,int16,,code,stata
+sec_11ab_nonagri,s11a,s11a,l,float64,,,stata
+sec_11ab_nonagri,s11b,s11b,l,float64,,,stata
+sec_11ab_nonagri,s11c,s11c,l,float64,,,stata
+sec_11ab_nonagri,s11d,s11d,l,float64,,,stata
+sec_11ab_nonagri,hhcode,hhcode,d,float64,,,stata
+sec_11ab_nonagri,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_1b_emp_income,prcode,prcode,l,int32,,,stata
+sec_1b_emp_income,province,province,b,int8,,province,stata
+sec_1b_emp_income,region,region,b,int8,,region,stata
+sec_1b_emp_income,quater,quarter,b,int8,,,stata
+sec_1b_emp_income,hhno,hhno,h,int16,,,stata
+sec_1b_emp_income,idc,idc,b,int8,,,stata
+sec_1b_emp_income,s1bq01,s1bq01,b,int8,"do you have a paid job, unpaid work for family gain, business, establishment (ag",s1bq01,stata
+sec_1b_emp_income,s1bq02,s1bq02,b,float64,what is the employment status of?,s1bq02,stata
+sec_1b_emp_income,s1bq03,s1bq03,h,float64,what was the nature of work (occupation) that  did?,,stata
+sec_1b_emp_income,s1bq04,s1bq04,h,float64,"what was the nature of work done by the enterprise, office, institution where ",,stata
+sec_1b_emp_income,s1bq05,s1bq05,b,float64,can ....report his/ her income on monthly or annual basis?,s1bq05,stata
+sec_1b_emp_income,s1bq06,s1bq06,l,float64,"how much. earned in cash, during the last month?",,stata
+sec_1b_emp_income,s1bq07,s1bq07,b,float64,how many months..worked during the last year?,,stata
+sec_1b_emp_income,s1bq08,s1bq08,l,float64,"how much. earned in cash, during the last year?",,stata
+sec_1b_emp_income,s1bq09,s1bq09,b,float64,if ______ have 2nd occupation,s1bq09,stata
+sec_1b_emp_income,s1bq91,s1bq91,b,float64,,s1bq91,stata
+sec_1b_emp_income,s1bq10,s1bq10,l,float64,"how much . earned in cash from this 2nd occupation, during the last year?",,stata
+sec_1b_emp_income,s1bq11,s1bq11,l,float64,"how much . earned in cash from other jobs/ works, during the last year?",,stata
+sec_1b_emp_income,s1bq12,s1bq12,l,float64,how much earned or obtained by selling the kind received for wages & salaries ,,stata
+sec_1b_emp_income,s1bq13,s1bq13,l,float64,"how much earned in cash, from pension and other benefits during the last year?",,stata
+sec_1b_emp_income,s1bq14,s1bq14,b,int8,"did _________ use digital plat form (like uber, careem, daraz, tiktok, twitter, ",s1bq14,stata
+sec_1b_emp_income,s1bq151,s1bq151,b,float64,which of the following digital platform you are using?,s1bq151,stata
+sec_1b_emp_income,s1bq152,s1bq152,b,float64,which of the following digital platform you are using?,s1bq152,stata
+sec_1b_emp_income,s1bq153,s1bq153,b,float64,which of the following digital platform you are using?,s1bq153,stata
+sec_1b_emp_income,s1bq154,s1bq154,b,float64,which of the following digital platform you are using?,s1bq154,stata
+sec_1b_emp_income,s1bq155,s1bq155,b,float64,which of the following digital platform you are using?,s1bq155,stata
+sec_1b_emp_income,s1bq156,s1bq156,b,float64,which of the following digital platform you are using?,s1bq156,stata
+sec_1b_emp_income,s1bq157,s1bq157,b,float64,which of the following digital platform you are using?,s1bq157,stata
+sec_1b_emp_income,s1bq158,s1bq158,b,float64,which of the following digital platform you are using?,s1bq158,stata
+sec_1b_emp_income,s1bq159,s1bq159,b,float64,which of the following digital platform you are using?,s1bq159,stata
+sec_1b_emp_income,s1bq1510,s1bq1510,b,float64,which of the following digital platform you are using?,s1bq1510,stata
+sec_1b_emp_income,s1bq1511,s1bq1511,b,float64,which of the following digital platform you are using?,s1bq1511,stata
+sec_1b_emp_income,s1bq1512,s1bq1512,b,float64,which of the following digital platform you are using?,s1bq1512,stata
+sec_1b_emp_income,s1bq16,s1bq16,l,float64,how much on average ________________ earn in last year from digital plat form,,stata
+sec_1b_emp_income,hhcode,hhcode,d,float64,,,stata
+sec_1b_emp_income,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_2ab_education,prcode,prcode,l,int32,,,stata
+sec_2ab_education,hhno,hhno,h,int16,,,stata
+sec_2ab_education,idc,idc,b,int8,,,stata
+sec_2ab_education,province,province,b,int8,,province,stata
+sec_2ab_education,region,region,b,int8,,region,stata
+sec_2ab_education,s2aq01,s2aq01,b,float64,canread simple statement in any language with full under-standing,s2aq01,stata
+sec_2ab_education,s2aq02,s2aq02,b,float64,can write simple statement in any language with full understanding?,s2aq02,stata
+sec_2ab_education,s2aq03,s2aq03,b,float64,"can solve simple math (plus, minus) sums?",s2aq03,stata
+sec_2ab_education,s2bq01,s2bq01,b,int8,"educational background: never attended, attended in the past, or currently atten",s2bq01,stata
+sec_2ab_education,s2bq02,s2bq02,b,float64,why didnt the person ever attend school/institution?,s2bq02,stata
+sec_2ab_education,s2bq03,s2bq03,b,float64,what type of school/institution was last attended?,s2bq03,stata
+sec_2ab_education,s2bq04,s2bq04,b,float64,why did the person enroll in this school/institution?,s2bq04,stata
+sec_2ab_education,s2bq05,s2bq05,b,float64,what was the highest grade completed at the last school/institution?,s2bq05,stata
+sec_2ab_education,s2bq06,s2bq06,b,float64,why did the person leave school/institution?,s2bq06,stata
+sec_2ab_education,s2bq07,s2bq07,b,float64,what type of school/institution is the person currently attending?,s2bq07,stata
+sec_2ab_education,s2bq08,s2bq08,b,float64,why did the person enroll in the current school/institution?,s2bq08,stata
+sec_2ab_education,s2bq09,s2bq09,b,float64,at what age did the person start school/institution?,,stata
+sec_2ab_education,s2bq10,s2bq10,b,float64,which grade is the person currently attending?,s2bq10,stata
+sec_2ab_education,s2bq11,s2bq11,b,float64,how far (round trip) is the institution from home?,,stata
+sec_2ab_education,hhcode,hhcode,d,float64,,,stata
+sec_2ab_education,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_6a_consum_exp,prcode,prcode,l,int32,,,stata
+sec_6a_consum_exp,hhno,hhno,h,int16,,,stata
+sec_6a_consum_exp,province,province,b,int8,,province,stata
+sec_6a_consum_exp,region,region,b,int8,,region,stata
+sec_6a_consum_exp,quater,quarter,b,int8,,,stata
+sec_6a_consum_exp,itc,itc,l,int32,,itc,stata
+sec_6a_consum_exp,pp,pp,b,float64,,,stata
+sec_6a_consum_exp,unit,unit,h,float64,,,stata
+sec_6a_consum_exp,q1,q1,d,float64,,,stata
+sec_6a_consum_exp,v1,v1,l,float64,,,stata
+sec_6a_consum_exp,q2,q2,f,float32,,,stata
+sec_6a_consum_exp,v2,v2,l,float64,,,stata
+sec_6a_consum_exp,q3,q3,f,float32,,,stata
+sec_6a_consum_exp,v3,v3,l,float64,,,stata
+sec_6a_consum_exp,q4,q4,f,float32,,,stata
+sec_6a_consum_exp,v4,v4,l,float64,,,stata
+sec_6a_consum_exp,hhcode,hhcode,d,float64,,,stata
+sec_6a_consum_exp,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_7,prcode,prcode,l,int32,,,stata
+sec_7,hhno,hhno,h,int16,,,stata
+sec_7,province,province,b,int8,,province,stata
+sec_7,region,region,b,int8,,region,stata
+sec_7,quater,quarter,b,int8,,,stata
+sec_7,itc,itc,h,int16,,itc,stata
+sec_7,s7m_a,s7m_a,b,float64,,,stata
+sec_7,s7m_b,s7m_b,h,float64,,,stata
+sec_7,s7m_c,s7m_c,l,float64,,,stata
+sec_7,hhcode,hhcode,d,float64,,,stata
+sec_7,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_8a,prcode,prcode,l,int32,,,stata
+sec_8a,hhno,hhno,h,int16,,,stata
+sec_8a,province,province,b,int8,,province,stata
+sec_8a,region,region,b,int8,,region,stata
+sec_8a,quater,quarter,b,int8,,,stata
+sec_8a,code,code,h,int16,,code,stata
+sec_8a,c02,c02,l,float64,,,stata
+sec_8a,hhcode,hhcode,d,float64,,,stata
+sec_8a,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_9a,prcode,prcode,l,int32,,,stata
+sec_9a,hhno,hhno,h,int16,,,stata
+sec_9a,province,province,b,int8,,province,stata
+sec_9a,region,region,b,int8,,region,stata
+sec_9a,quater,quarter,b,int8,,,stata
+sec_9a,code,code,h,int16,,code,stata
+sec_9a,s9aq01,s9aq01,b,float64,did any of the hh members owns or had owned during the last 1 year any of the fo,s9aq01,stata
+sec_9a,s9aq02a,s9aq02a,b,float64,is all or part of this property owned now? ,s9aq02a,stata
+sec_9a,s9aq02b,s9aq02b,d,float64,acres how much ,,stata
+sec_9a,s9aq03a,s9aq03a,l,float64,"what was the value of the property during the last 1 year, which was? if sold",,stata
+sec_9a,s9aq03b,s9aq03b,l,float64,"what was the value of the property during the last 1 year, which was? if  receiv",,stata
+sec_9a,s9aq03c,s9aq03c,l,float64,"what was the value of the property during the last 1 year, which was? if purchas",,stata
+sec_9a,s9aq03d,s9aq03d,l,float64,"what was the value of the property during the last 1 year, which was? if  given",,stata
+sec_9a,s9aq04,s9aq04,l,float64,"if rented out, what was the total net rent received, in cash / kind, during the ",,stata
+sec_9a,s9aq05,s9aq05,l,float64,"what was the value of major improvements, renovation and new construction made d",,stata
+sec_9a,s9aq06,s9aq06,l,float64,if you wanted to sell how much do you expect to receive (rs)?,,stata
+sec_9a,code_901,code_901,b,int8,,,stata
+sec_9a,code_902,code_902,b,int8,,,stata
+sec_9a,code_903,code_903,b,int8,,,stata
+sec_9a,code_904,code_904,b,int8,,,stata
+sec_9a,code_910,code_910,b,int8,,,stata
+sec_9a,code_3a,code_3a,l,int32,,,stata
+sec_9a,code_3b,code_3b,l,int32,,,stata
+sec_9a,code_3c,code_3c,l,int32,,,stata
+sec_9a,code_3d,code_3d,l,int32,,,stata
+sec_9a,code_04,code_04,l,int32,,,stata
+sec_9a,code_05,code_05,l,int32,,,stata
+sec_9a,code_06,code_06,l,int32,,,stata
+sec_9a,code_910_3a,code_910_3a,l,int32,,,stata
+sec_9a,code_910_3b,code_910_3b,l,int32,,,stata
+sec_9a,code_910_3c,code_910_3c,l,int32,,,stata
+sec_9a,code_910_3d,code_910_3d,l,int32,,,stata
+sec_9a,code_910_04,code_910_04,l,int32,,,stata
+sec_9a,code_910_05,code_910_05,l,int32,,,stata
+sec_9a,code_910_06,code_910_06,l,int32,,,stata
+sec_9a,hhcode,hhcode,d,float64,,,stata
+sec_9a,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_9b,prcode,prcode,l,int32,,,stata
+sec_9b,hhno,hhno,h,int16,,,stata
+sec_9b,province,province,b,int8,,province,stata
+sec_9b,region,region,b,int8,,region,stata
+sec_9b,quater,quarter,b,int8,,,stata
+sec_9b,code,code,h,int16,,code,stata
+sec_9b,c02,c02,l,float64,,c02,stata
+sec_9b,hhcode,hhcode,d,float64,,,stata
+sec_9b,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+section_info,prcode,prcode,l,int32,,,stata
+section_info,hhno,hhno,h,int16,,,stata
+section_info,province,province,b,int8,,province,stata
+section_info,region,region,b,int8,,region,stata
+section_info,fstatus,fstatus,b,int8,,fstatus,stata
+section_info,enum_month,enum_month,b,int8,,,stata
+section_info,enum_day,enum_day,b,int8,,,stata
+section_info,enum_year,enum_year,h,int16,,,stata
+section_info,hhcode,hhcode,d,float64,,,stata
+section_info,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline

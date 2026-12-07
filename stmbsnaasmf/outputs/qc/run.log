@@ -1,0 +1,27 @@
+2026-12-07 08:29:34,566 INFO found 26 .dta files under C:\STM\GU Tech\0 Masters\Fall 2026\Foundations Of Data Science\0 PSLM Dataset\Stata data
+2026-12-07 08:29:34,566 INFO processing weight.dta
+2026-12-07 08:29:34,604 INFO processing plist_roster.dta
+2026-12-07 08:29:35,239 INFO processing sec_02c_ict.dta
+2026-12-07 08:29:41,003 INFO processing Sec_03a_diarrhoea.dta
+2026-12-07 08:29:41,288 INFO processing Sec_03b_immunisation.dta
+2026-12-07 08:29:41,728 INFO processing sec_03c_malaria.dta
+2026-12-07 08:29:44,543 INFO processing Sec_04a_pregnancyhistory.dta
+2026-12-07 08:29:44,923 INFO processing sec_04b_maternityhistory.dta
+2026-12-07 08:29:45,341 INFO processing sec_04c_familyplanning.dta
+2026-12-07 08:29:45,835 INFO processing Sec_04d_pre_post_natal.dta
+2026-12-07 08:29:46,177 INFO processing Sec_04e_decisionmaking.dta
+2026-12-07 08:29:46,451 INFO processing sec_05m1_housingchar.dta
+2026-12-07 08:29:47,172 INFO processing sec_05m2_watersanitation.dta
+2026-12-07 08:29:47,470 INFO processing sec_05m3_wastemanagment.dta
+2026-12-07 08:29:47,601 INFO processing sec_05m4_fies.dta
+2026-12-07 08:29:47,737 INFO processing sec_10a_agrisheet.dta
+2026-12-07 08:29:48,391 INFO processing sec_10b_livestock.dta
+2026-12-07 08:29:48,705 INFO processing sec_11ab_nonagri.dta
+2026-12-07 08:29:49,249 INFO processing sec_1b_emp_income.dta
+2026-12-07 08:29:50,728 INFO processing sec_2ab_education.dta
+2026-12-07 08:29:51,923 INFO processing sec_6a_consum_exp.dta
+2026-12-07 08:29:55,037 INFO processing sec_7.dta
+2026-12-07 08:29:55,835 INFO processing sec_8a.dta
+2026-12-07 08:29:56,819 INFO processing sec_9a.dta
+2026-12-07 08:29:57,848 INFO processing sec_9b.dta
+2026-12-07 08:29:59,150 INFO processing section_info.dta
