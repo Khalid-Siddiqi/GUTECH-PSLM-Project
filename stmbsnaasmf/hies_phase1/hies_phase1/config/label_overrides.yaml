@@ -1,0 +1,14 @@
+# ---------------------------------------------------------------------------------------------
+# DOCUMENTED VALUE-LABEL OVERRIDES (codebook only; the numeric data are never changed).
+# Source: project README section 9 item 13 (the CSV exports correct the same two errors).
+# Columns are raw column names; `file` is the lower-cased file stem.
+# ---------------------------------------------------------------------------------------------
+overrides:
+  - file: sec_04e_decisionmaking
+    columns: [region]
+    labels: {1: rural, 2: urban}
+    source: "README 9.13: Stata labels are reversed (1='urban', 2='rural'); values follow 1=rural, 2=urban (prcode confirms)"
+  - file: sec_05m4_fies
+    columns: [q1, q2, q3, q4, q5, q6, q7, q8]
+    labels: {98: "don't know", 99: "refused"}
+    source: "README 9.13: Stata labels say 98=refused, 99=don't know; questionnaire says 98=don't know, 99=refused. q6-q8 carry no 98/99 labels at all."

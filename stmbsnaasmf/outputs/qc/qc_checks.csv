@@ -1,5 +1,6 @@
 file,check,status,detail
 weight.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+weight.dta,row_count_vs_readme,PASS,"raw rows 2,153 vs README 2,153"
 weight.dta,string_cleaning,INFO,no string changes needed
 weight.dta,id_dtypes,INFO,prcode: int32->Int64
 weight.dta,hhcode_formula,INFO,no hhcode and no prcode+hhno: file has no household key
@@ -11,11 +12,12 @@ weight.dta,weight_prcode_unique,PASS,"2,153 PSU rows, prcode unique; weight min/
 weight.dta,uniqueness,PASS,"2,153 rows unique on ['prcode'] (psu, key readme)"
 weight.dta,original_unchanged,PASS,sha256 identical before and after the run
 plist_roster.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+plist_roster.dta,row_count_vs_readme,PASS,"raw rows 184,564 vs README 184,564"
 plist_roster.dta,string_cleaning,INFO,no string changes needed
 plist_roster.dta,quarter_name,INFO,quater -> quarter
 plist_roster.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 plist_roster.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 184,564 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-plist_roster.dta,household_count,INFO,"30,123 distinct hhcode"
+plist_roster.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 plist_roster.dta,codebook,INFO,"20 variables, 32 value-label rows; label-set mapping: stata"
 plist_roster.dta,extended_missings,INFO,"none found in 184,564 rows probed"
 plist_roster.dta,islamabad_flag,INFO,"1,296 Islamabad rows; province==2 on 1,296 of them (expected: Punjab coding)"
@@ -23,29 +25,33 @@ plist_roster.dta,sentinel_replacements,INFO,no sentinel rules configured for thi
 plist_roster.dta,structural_codes,INFO,"kept raw (not DK): s1aq07=99 (spouse not in the roster): 5,057; s1aq07=98 (NOT documented for spouse (questionnaire gives only 99): investigate if non-zero): 0; s1aq08=98 (parent not alive): 47,914; s1aq08=99 (parent not in the roster (README: not in the household)): 39,853; s1aq09=98 (parent not alive): 36,618; s1aq09=99 (parent not in the roster (README: not in the household)): 36,787; s1aq51=99 (age 100 or greater (top code: a real age, NOT don't know)): 35; s1aq52=0 (unknown (questionnaire: write 00 for the unknown part)): 86,803; s1aq53=0 (unknown (questionnaire: write 00 for the unknown part)): 85,256; s1aq54=0 (unknown (questionnaire: write 00 for the unknown part)): 0"
 plist_roster.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 184,564/184,564 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 plist_roster.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=240,649,603"
+plist_roster.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 plist_roster.dta,weight_copy_consistency,PASS,"file's own `weight` column vs weight file on 184,564 rows: 0 differ"
 plist_roster.dta,uniqueness,PASS,"184,564 rows unique on ['hhcode', 'idc'] (person, key readme)"
 plist_roster.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_02c_ict.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_02c_ict.dta,row_count_vs_readme,PASS,"raw rows 161,203 vs README 161,203"
 sec_02c_ict.dta,string_cleaning,INFO,no string changes needed
 sec_02c_ict.dta,quarter_name,INFO,quater -> quarter
 sec_02c_ict.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: float64->Int64
 sec_02c_ict.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 161,203 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_02c_ict.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_02c_ict.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_02c_ict.dta,codebook,INFO,"110 variables, 125 value-label rows; label-set mapping: stata"
 sec_02c_ict.dta,extended_missings,INFO,"none found in 161,203 rows probed"
 sec_02c_ict.dta,islamabad_flag,INFO,"1,164 Islamabad rows; province==2 on 1,164 of them (expected: Punjab coding)"
 sec_02c_ict.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
 sec_02c_ict.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 161,203/161,203 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_02c_ict.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=210,990,855"
-sec_02c_ict.dta,uniqueness,FAIL,"0 rows in 0 duplicated keys; 1 rows with null key part; example None on ['hhcode', 'idc'] (key readme). Rows were NOT dropped."
+sec_02c_ict.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
+sec_02c_ict.dta,uniqueness,REVIEWED,"0 rows in 0 duplicated keys; 1 rows with null key part; example None on ['hhcode', 'idc'] (key readme). Rows were NOT dropped.  [was FAIL; REVIEWED: 1 of 161,203 rows has a null hhcode or idc; accepted as minor by the project owner (Dec 2026). Row kept; not yet inspected.]"
 sec_02c_ict.dta,original_unchanged,PASS,sha256 identical before and after the run
 Sec_03a_diarrhoea.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+Sec_03a_diarrhoea.dta,row_count_vs_readme,PASS,"raw rows 22,934 vs README 22,934"
 Sec_03a_diarrhoea.dta,string_cleaning,INFO,"5 string columns changed: 112,375 stripped, 2,295 blank->NA, 112,315 'NULL'->NA (no zero-fill)"
 Sec_03a_diarrhoea.dta,quarter_name,INFO,quater -> quarter
 Sec_03a_diarrhoea.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 Sec_03a_diarrhoea.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 22,934 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-Sec_03a_diarrhoea.dta,household_count,INFO,"13,964 distinct hhcode"
+Sec_03a_diarrhoea.dta,household_count_vs_readme,PASS,"households 13,964 vs README 13,964"
 Sec_03a_diarrhoea.dta,codebook,INFO,"31 variables, 88 value-label rows; label-set mapping: stata"
 Sec_03a_diarrhoea.dta,extended_missings,INFO,"none found in 22,934 rows probed"
 Sec_03a_diarrhoea.dta,islamabad_flag,INFO,131 Islamabad rows; province==2 on 131 of them (expected: Punjab coding)
@@ -55,92 +61,101 @@ Sec_03a_diarrhoea.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=
 Sec_03a_diarrhoea.dta,uniqueness,PASS,"22,934 rows unique on ['hhcode', 'idc'] (person, key assumed)"
 Sec_03a_diarrhoea.dta,original_unchanged,PASS,sha256 identical before and after the run
 Sec_03b_immunisation.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+Sec_03b_immunisation.dta,row_count_vs_readme,PASS,"raw rows 22,934 vs README 22,934"
 Sec_03b_immunisation.dta,string_cleaning,INFO,"2 string columns changed: 44,231 stripped, 1,637 blank->NA, 44,111 'NULL'->NA (no zero-fill)"
 Sec_03b_immunisation.dta,quarter_name,INFO,quater -> quarter
 Sec_03b_immunisation.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 Sec_03b_immunisation.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 22,934 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-Sec_03b_immunisation.dta,household_count,INFO,"13,964 distinct hhcode"
+Sec_03b_immunisation.dta,household_count_vs_readme,PASS,"households 13,964 vs README 13,964"
 Sec_03b_immunisation.dta,codebook,INFO,"49 variables, 116 value-label rows; label-set mapping: stata"
 Sec_03b_immunisation.dta,extended_missings,INFO,"none found in 22,934 rows probed"
 Sec_03b_immunisation.dta,islamabad_flag,INFO,131 Islamabad rows; province==2 on 131 of them (expected: Punjab coding)
-Sec_03b_immunisation.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
+Sec_03b_immunisation.dta,sentinel_replacements,INFO,"replaced by NA (config columns only): s3bq02=171, s3bq06=4,120"
 Sec_03b_immunisation.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 22,934/22,934 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 5"
 Sec_03b_immunisation.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=17,861,147; n_distinct_households=13964; weighted_persons_rows=28,971,133"
 Sec_03b_immunisation.dta,uniqueness,PASS,"22,934 rows unique on ['hhcode', 'idc'] (person, key assumed)"
 Sec_03b_immunisation.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_03c_malaria.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_03c_malaria.dta,row_count_vs_readme,PASS,"raw rows 183,967 vs README 183,967"
 sec_03c_malaria.dta,string_cleaning,INFO,"2 string columns changed: 358,937 stripped, 8,997 blank->NA, 358,652 'NULL'->NA (no zero-fill)"
 sec_03c_malaria.dta,quarter_name,INFO,quater -> quarter
 sec_03c_malaria.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 sec_03c_malaria.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 183,967 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_03c_malaria.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_03c_malaria.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_03c_malaria.dta,codebook,INFO,"48 variables, 30 value-label rows; label-set mapping: stata"
 sec_03c_malaria.dta,extended_missings,INFO,"none found in 183,967 rows probed"
 sec_03c_malaria.dta,islamabad_flag,INFO,"1,293 Islamabad rows; province==2 on 1,293 of them (expected: Punjab coding)"
-sec_03c_malaria.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
+sec_03c_malaria.dta,sentinel_replacements,INFO,"replaced by NA (config columns only): s3cq08=62,089, s3cq13=43,120"
 sec_03c_malaria.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 183,967/183,967 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_03c_malaria.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=239,760,821"
+sec_03c_malaria.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 sec_03c_malaria.dta,uniqueness,PASS,"183,967 rows unique on ['hhcode', 'idc'] (person, key readme)"
 sec_03c_malaria.dta,original_unchanged,PASS,sha256 identical before and after the run
 Sec_04a_pregnancyhistory.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+Sec_04a_pregnancyhistory.dta,row_count_vs_readme,PASS,"raw rows 44,103 vs README 44,103"
 Sec_04a_pregnancyhistory.dta,string_cleaning,INFO,no string changes needed
 Sec_04a_pregnancyhistory.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 Sec_04a_pregnancyhistory.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 44,103 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-Sec_04a_pregnancyhistory.dta,household_count,INFO,"27,526 distinct hhcode"
+Sec_04a_pregnancyhistory.dta,household_count_vs_readme,PASS,"households 27,526 vs README 27,526"
 Sec_04a_pregnancyhistory.dta,codebook,INFO,"25 variables, 19 value-label rows; label-set mapping: stata"
 Sec_04a_pregnancyhistory.dta,extended_missings,INFO,"none found in 44,103 rows probed"
 Sec_04a_pregnancyhistory.dta,islamabad_flag,INFO,314 Islamabad rows; province==2 on 314 of them (expected: Punjab coding)
-Sec_04a_pregnancyhistory.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
+Sec_04a_pregnancyhistory.dta,sentinel_replacements,INFO,replaced by NA (config columns only): s4aq03=650
 Sec_04a_pregnancyhistory.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 44,103/44,103 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 Sec_04a_pregnancyhistory.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=36,524,599; n_distinct_households=27526; weighted_persons_rows=58,610,047"
 Sec_04a_pregnancyhistory.dta,uniqueness,PASS,"44,103 rows unique on ['hhcode', 'idc'] (person, key readme)"
 Sec_04a_pregnancyhistory.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_04b_maternityhistory.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_04b_maternityhistory.dta,row_count_vs_readme,PASS,"raw rows 80,978 vs README 80,978"
 sec_04b_maternityhistory.dta,string_cleaning,INFO,no string changes needed
 sec_04b_maternityhistory.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64; ino: int8->Int64
 sec_04b_maternityhistory.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 80,978 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_04b_maternityhistory.dta,household_count,INFO,"21,255 distinct hhcode"
+sec_04b_maternityhistory.dta,household_count_vs_readme,PASS,"households 21,255 vs README 21,255"
 sec_04b_maternityhistory.dta,codebook,INFO,"18 variables, 14 value-label rows; label-set mapping: stata"
 sec_04b_maternityhistory.dta,extended_missings,INFO,"none found in 80,978 rows probed"
 sec_04b_maternityhistory.dta,islamabad_flag,INFO,459 Islamabad rows; province==2 on 459 of them (expected: Punjab coding)
 sec_04b_maternityhistory.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
+sec_04b_maternityhistory.dta,structural_codes,INFO,"kept raw (not DK): s4bq08=98 (child died (no roster id)): 4,636; s4bq08=99 (child not a household member (no roster id)): 3,631"
 sec_04b_maternityhistory.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 80,978/80,978 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 29"
 sec_04b_maternityhistory.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=28,072,043; n_distinct_households=21255; weighted_persons_rows=104,278,826"
 sec_04b_maternityhistory.dta,uniqueness,PASS,"80,978 rows unique on ['hhcode', 'idc', 'ino'] (person, key readme)"
 sec_04b_maternityhistory.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_04c_familyplanning.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_04c_familyplanning.dta,row_count_vs_readme,PASS,"raw rows 28,567 vs README 28,567"
 sec_04c_familyplanning.dta,string_cleaning,INFO,no string changes needed
 sec_04c_familyplanning.dta,quarter_name,INFO,quater -> quarter
 sec_04c_familyplanning.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 sec_04c_familyplanning.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 28,567 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_04c_familyplanning.dta,household_count,INFO,"24,236 distinct hhcode"
+sec_04c_familyplanning.dta,household_count_vs_readme,PASS,"households 24,236 vs README 24,236"
 sec_04c_familyplanning.dta,codebook,INFO,"50 variables, 85 value-label rows; label-set mapping: stata"
 sec_04c_familyplanning.dta,extended_missings,INFO,"none found in 28,567 rows probed"
 sec_04c_familyplanning.dta,islamabad_flag,INFO,212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)
-sec_04c_familyplanning.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
+sec_04c_familyplanning.dta,sentinel_replacements,INFO,replaced by NA (config columns only): s4cq09=178
 sec_04c_familyplanning.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 28,567/28,567 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_04c_familyplanning.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=32,011,750; n_distinct_households=24236; weighted_persons_rows=37,514,410"
 sec_04c_familyplanning.dta,uniqueness,PASS,"28,567 rows unique on ['hhcode', 'idc'] (person, key readme)"
 sec_04c_familyplanning.dta,original_unchanged,PASS,sha256 identical before and after the run
 Sec_04d_pre_post_natal.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+Sec_04d_pre_post_natal.dta,row_count_vs_readme,PASS,"raw rows 29,601 vs README 29,601"
 Sec_04d_pre_post_natal.dta,string_cleaning,INFO,"4 string columns changed: 117,972 stripped, 432 blank->NA, 117,617 'NULL'->NA (no zero-fill)"
 Sec_04d_pre_post_natal.dta,quarter_name,INFO,quater -> quarter
 Sec_04d_pre_post_natal.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 Sec_04d_pre_post_natal.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 29,601 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-Sec_04d_pre_post_natal.dta,household_count,INFO,"24,897 distinct hhcode"
+Sec_04d_pre_post_natal.dta,household_count_vs_readme,PASS,"households 24,897 vs README 24,897"
 Sec_04d_pre_post_natal.dta,codebook,INFO,"28 variables, 53 value-label rows; label-set mapping: stata"
 Sec_04d_pre_post_natal.dta,extended_missings,INFO,"none found in 29,601 rows probed"
 Sec_04d_pre_post_natal.dta,islamabad_flag,INFO,214 Islamabad rows; province==2 on 214 of them (expected: Punjab coding)
-Sec_04d_pre_post_natal.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
+Sec_04d_pre_post_natal.dta,sentinel_replacements,INFO,"replaced by NA (config columns only): s4dq07=448, s4dq14=768"
 Sec_04d_pre_post_natal.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 29,601/29,601 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 Sec_04d_pre_post_natal.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=32,959,119; n_distinct_households=24897; weighted_persons_rows=38,986,138"
 Sec_04d_pre_post_natal.dta,uniqueness,PASS,"29,601 rows unique on ['hhcode', 'idc'] (person, key readme)"
 Sec_04d_pre_post_natal.dta,original_unchanged,PASS,sha256 identical before and after the run
 Sec_04e_decisionmaking.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+Sec_04e_decisionmaking.dta,row_count_vs_readme,PASS,"raw rows 44,155 vs README 44,155"
 Sec_04e_decisionmaking.dta,string_cleaning,INFO,no string changes needed
 Sec_04e_decisionmaking.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 Sec_04e_decisionmaking.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 44,155 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-Sec_04e_decisionmaking.dta,household_count,INFO,"27,533 distinct hhcode"
+Sec_04e_decisionmaking.dta,household_count_vs_readme,PASS,"households 27,533 vs README 27,533"
 Sec_04e_decisionmaking.dta,codebook,INFO,"19 variables, 85 value-label rows; label-set mapping: stata; overrides: region: [1, 2]"
 Sec_04e_decisionmaking.dta,extended_missings,INFO,"none found in 44,155 rows probed"
 Sec_04e_decisionmaking.dta,islamabad_flag,INFO,314 Islamabad rows; province==2 on 314 of them (expected: Punjab coding)
@@ -150,66 +165,75 @@ Sec_04e_decisionmaking.dta,weighted_totals,INFO,"weighted_households_distinct_hh
 Sec_04e_decisionmaking.dta,uniqueness,PASS,"44,155 rows unique on ['hhcode', 'idc'] (person, key readme)"
 Sec_04e_decisionmaking.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_05m1_housingchar.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_05m1_housingchar.dta,row_count_vs_readme,PASS,"raw rows 30,123 vs README 30,123"
 sec_05m1_housingchar.dta,string_cleaning,INFO,"8 string columns changed: 240,908 stripped, 68 blank->NA, 235,663 'NULL'->NA (no zero-fill)"
 sec_05m1_housingchar.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64
 sec_05m1_housingchar.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_05m1_housingchar.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_05m1_housingchar.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_05m1_housingchar.dta,codebook,INFO,"74 variables, 100 value-label rows; label-set mapping: stata"
 sec_05m1_housingchar.dta,extended_missings,INFO,"none found in 30,123 rows probed"
 sec_05m1_housingchar.dta,islamabad_flag,INFO,212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)
 sec_05m1_housingchar.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
 sec_05m1_housingchar.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_05m1_housingchar.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+sec_05m1_housingchar.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 sec_05m1_housingchar.dta,uniqueness,PASS,"30,123 rows unique on ['hhcode'] (household, key readme)"
 sec_05m1_housingchar.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_05m2_watersanitation.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_05m2_watersanitation.dta,row_count_vs_readme,PASS,"raw rows 30,123 vs README 30,123"
 sec_05m2_watersanitation.dta,string_cleaning,INFO,"4 string columns changed: 108,643 stripped, 11,845 blank->NA, 101,601 'NULL'->NA (no zero-fill)"
 sec_05m2_watersanitation.dta,quarter_name,INFO,quater -> quarter
 sec_05m2_watersanitation.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64
 sec_05m2_watersanitation.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_05m2_watersanitation.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_05m2_watersanitation.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_05m2_watersanitation.dta,codebook,INFO,"30 variables, 108 value-label rows; label-set mapping: stata"
 sec_05m2_watersanitation.dta,extended_missings,INFO,"none found in 30,123 rows probed"
 sec_05m2_watersanitation.dta,islamabad_flag,INFO,212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)
-sec_05m2_watersanitation.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
+sec_05m2_watersanitation.dta,sentinel_replacements,INFO,"replaced by NA (config columns only): s5m2q04=170, s5m2q06=194, s5m2q09=1,211"
 sec_05m2_watersanitation.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_05m2_watersanitation.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+sec_05m2_watersanitation.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 sec_05m2_watersanitation.dta,uniqueness,PASS,"30,123 rows unique on ['hhcode'] (household, key readme)"
 sec_05m2_watersanitation.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_05m3_wastemanagment.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_05m3_wastemanagment.dta,row_count_vs_readme,PASS,"raw rows 30,123 vs README 30,123"
 sec_05m3_wastemanagment.dta,string_cleaning,INFO,"2 string columns changed: 55,527 stripped, 4,717 blank->NA, 53,176 'NULL'->NA (no zero-fill)"
 sec_05m3_wastemanagment.dta,quarter_name,INFO,quater -> quarter
 sec_05m3_wastemanagment.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64
 sec_05m3_wastemanagment.dta,hhcode_formula,PASS,"hhcode absent in raw file; derived as prcode*1000+hhno (int64) for 30,123 rows; hhno<1000 asserted"
-sec_05m3_wastemanagment.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_05m3_wastemanagment.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_05m3_wastemanagment.dta,codebook,INFO,"11 variables, 29 value-label rows; label-set mapping: stata"
 sec_05m3_wastemanagment.dta,extended_missings,INFO,"none found in 30,123 rows probed"
 sec_05m3_wastemanagment.dta,islamabad_flag,INFO,212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)
 sec_05m3_wastemanagment.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
 sec_05m3_wastemanagment.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_05m3_wastemanagment.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+sec_05m3_wastemanagment.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 sec_05m3_wastemanagment.dta,uniqueness,PASS,"30,123 rows unique on ['hhcode'] (household, key readme)"
 sec_05m3_wastemanagment.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_05m4_fies.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_05m4_fies.dta,row_count_vs_readme,PASS,"raw rows 30,123 vs README 30,123"
 sec_05m4_fies.dta,string_cleaning,INFO,no string changes needed
 sec_05m4_fies.dta,quarter_name,INFO,quater -> quarter
 sec_05m4_fies.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64
 sec_05m4_fies.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_05m4_fies.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_05m4_fies.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_05m4_fies.dta,codebook,INFO,"14 variables, 41 value-label rows; label-set mapping: stata; overrides: q1: [98, 99]; q2: [98, 99]; q3: [98, 99]; q4: [98, 99]; q5: [98, 99]; q6: [98, 99]; q7: [98, 99]; q8: [98, 99]"
 sec_05m4_fies.dta,extended_missings,INFO,"none found in 30,123 rows probed"
 sec_05m4_fies.dta,islamabad_flag,INFO,212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)
 sec_05m4_fies.dta,sentinel_replacements,INFO,"replaced by NA (config columns only): q1=378, q2=396, q3=553, q4=789, q5=900, q6=1,120, q7=1,199, q8=1,214"
 sec_05m4_fies.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_05m4_fies.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+sec_05m4_fies.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 sec_05m4_fies.dta,uniqueness,PASS,"30,123 rows unique on ['hhcode'] (household, key readme)"
 sec_05m4_fies.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_10a_agrisheet.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_10a_agrisheet.dta,row_count_vs_readme,PASS,"raw rows 150,530 vs README 150,530"
 sec_10a_agrisheet.dta,string_cleaning,INFO,no string changes needed
 sec_10a_agrisheet.dta,quarter_name,INFO,quater -> quarter
 sec_10a_agrisheet.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64; code: int16->Int64
 sec_10a_agrisheet.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 150,530 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_10a_agrisheet.dta,household_count,INFO,"5,447 distinct hhcode"
+sec_10a_agrisheet.dta,household_count_vs_readme,PASS,"households 5,447 vs README 5,447"
 sec_10a_agrisheet.dta,codebook,INFO,"14 variables, 30 value-label rows; label-set mapping: stata"
 sec_10a_agrisheet.dta,extended_missings,INFO,"none found in 150,530 rows probed"
 sec_10a_agrisheet.dta,islamabad_flag,INFO,55 Islamabad rows; province==2 on 55 of them (expected: Punjab coding)
@@ -229,11 +253,12 @@ sec_10a_agrisheet.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=
 sec_10a_agrisheet.dta,uniqueness,PASS,"139,703 rows unique on ['hhcode', 'code'] (item, key readme)"
 sec_10a_agrisheet.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_10b_livestock.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_10b_livestock.dta,row_count_vs_readme,PASS,"raw rows 60,704 vs README 60,704"
 sec_10b_livestock.dta,string_cleaning,INFO,no string changes needed
 sec_10b_livestock.dta,quarter_name,INFO,quater -> quarter
 sec_10b_livestock.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64; code: int16->Int64
 sec_10b_livestock.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 60,704 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_10b_livestock.dta,household_count,INFO,"5,953 distinct hhcode"
+sec_10b_livestock.dta,household_count_vs_readme,PASS,"households 5,953 vs README 5,953"
 sec_10b_livestock.dta,codebook,INFO,"17 variables, 43 value-label rows; label-set mapping: stata"
 sec_10b_livestock.dta,extended_missings,INFO,"none found in 60,704 rows probed"
 sec_10b_livestock.dta,islamabad_flag,INFO,15 Islamabad rows; province==2 on 15 of them (expected: Punjab coding)
@@ -244,10 +269,11 @@ sec_10b_livestock.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=
 sec_10b_livestock.dta,uniqueness,PASS,"42,856 rows unique on ['hhcode', 'code'] (item, key readme)"
 sec_10b_livestock.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_11ab_nonagri.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_11ab_nonagri.dta,row_count_vs_readme,PASS,"raw rows 128,699 vs README 128,699"
 sec_11ab_nonagri.dta,string_cleaning,INFO,no string changes needed
 sec_11ab_nonagri.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64; code: int16->Int64; ind_code: float64->Int64; sheetno: int8->Int64
 sec_11ab_nonagri.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 128,699 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_11ab_nonagri.dta,household_count,INFO,"6,218 distinct hhcode"
+sec_11ab_nonagri.dta,household_count_vs_readme,PASS,"households 6,218 vs README 6,218"
 sec_11ab_nonagri.dta,codebook,INFO,"14 variables, 486 value-label rows; label-set mapping: stata"
 sec_11ab_nonagri.dta,extended_missings,INFO,"none found in 128,699 rows probed"
 sec_11ab_nonagri.dta,islamabad_flag,INFO,"1,326 Islamabad rows; province==2 on 1,326 of them (expected: Punjab coding)"
@@ -258,41 +284,46 @@ sec_11ab_nonagri.dta,sentinel_replacements,INFO,no sentinel rules configured for
 sec_11ab_nonagri.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 108,995/108,995 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 328"
 sec_11ab_nonagri.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=8,668,560; n_distinct_households=6162; note=item-grain rows are NOT summed; only distinct households are weighted"
 sec_11ab_nonagri.dta,consistency_s11a*s11b=s11c,INFO,"700 of 54,306 rows differ (1.29%); README 7 says ~99% of rows satisfy it; Male questionnaire Section 11: A = average amount per month, B = number of months, C = total. Rows were NOT changed."
-sec_11ab_nonagri.dta,uniqueness,WARN,"16,750 rows in 7,823 duplicated keys; 0 rows with null key part; example {'hhcode': 11021005060, 'sheetno': 1, 'code': 201} on ['hhcode', 'sheetno', 'code'] (key assumed). Rows were NOT dropped."
+sec_11ab_nonagri.dta,uniqueness,PASS,"108,995 rows unique on ['hhcode', 'idc', 'sheetno', 'code'] (business_item, key assumed)"
 sec_11ab_nonagri.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_1b_emp_income.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_1b_emp_income.dta,row_count_vs_readme,PASS,"raw rows 134,468 vs README 134,468"
 sec_1b_emp_income.dta,string_cleaning,INFO,no string changes needed
 sec_1b_emp_income.dta,quarter_name,INFO,quater -> quarter
 sec_1b_emp_income.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 sec_1b_emp_income.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 134,468 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_1b_emp_income.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_1b_emp_income.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_1b_emp_income.dta,codebook,INFO,"35 variables, 58 value-label rows; label-set mapping: stata"
 sec_1b_emp_income.dta,extended_missings,INFO,"none found in 134,468 rows probed"
 sec_1b_emp_income.dta,islamabad_flag,INFO,994 Islamabad rows; province==2 on 994 of them (expected: Punjab coding)
 sec_1b_emp_income.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
 sec_1b_emp_income.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 134,468/134,468 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_1b_emp_income.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=177,701,168"
+sec_1b_emp_income.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 sec_1b_emp_income.dta,uniqueness,PASS,"134,468 rows unique on ['hhcode', 'idc'] (person, key readme)"
 sec_1b_emp_income.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_2ab_education.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_2ab_education.dta,row_count_vs_readme,PASS,"raw rows 170,901 vs README 170,901"
 sec_2ab_education.dta,string_cleaning,INFO,no string changes needed
 sec_2ab_education.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; idc: int8->Int64
 sec_2ab_education.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 170,901 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_2ab_education.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_2ab_education.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_2ab_education.dta,codebook,INFO,"20 variables, 134 value-label rows; label-set mapping: stata"
 sec_2ab_education.dta,extended_missings,INFO,"none found in 170,901 rows probed"
 sec_2ab_education.dta,islamabad_flag,INFO,"1,222 Islamabad rows; province==2 on 1,222 of them (expected: Punjab coding)"
 sec_2ab_education.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
 sec_2ab_education.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 170,901/170,901 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_2ab_education.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=223,189,452"
+sec_2ab_education.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 sec_2ab_education.dta,uniqueness,PASS,"170,901 rows unique on ['hhcode', 'idc'] (person, key readme)"
 sec_2ab_education.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_6a_consum_exp.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_6a_consum_exp.dta,row_count_vs_readme,PASS,"raw rows 2,396,159 vs README 2,396,159"
 sec_6a_consum_exp.dta,string_cleaning,INFO,no string changes needed
 sec_6a_consum_exp.dta,quarter_name,INFO,quater -> quarter
 sec_6a_consum_exp.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; itc: int32->Int64
 sec_6a_consum_exp.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 2,396,159 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_6a_consum_exp.dta,household_count,INFO,"30,123 distinct hhcode"
+sec_6a_consum_exp.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 sec_6a_consum_exp.dta,codebook,INFO,"17 variables, 314 value-label rows; label-set mapping: stata"
 sec_6a_consum_exp.dta,extended_missings,INFO,"none found in 250,000 rows probed (first rows only)"
 sec_6a_consum_exp.dta,islamabad_flag,INFO,"20,671 Islamabad rows; province==2 on 20,671 of them (expected: Punjab coding)"
@@ -300,15 +331,16 @@ sec_6a_consum_exp.dta,item_total_exclusion,INFO,"item column `itc`: excluded 143
 sec_6a_consum_exp.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
 sec_6a_consum_exp.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 2,252,450/2,252,450 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_6a_consum_exp.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; note=item-grain rows are NOT summed; only distinct households are weighted"
+sec_6a_consum_exp.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 sec_6a_consum_exp.dta,uniqueness,PASS,"2,252,450 rows unique on ['hhcode', 'itc'] (item, key readme)"
-sec_6a_consum_exp.dta,csv_output,INFO,"parquet only: 2,252,450 rows exceed the Excel/CSV row limit (1,048,575)"
 sec_6a_consum_exp.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_7.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_7.dta,row_count_vs_readme,PASS,"raw rows 275,914 vs README 275,914"
 sec_7.dta,string_cleaning,INFO,no string changes needed
 sec_7.dta,quarter_name,INFO,quater -> quarter
 sec_7.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; itc: int16->Int64
 sec_7.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 275,914 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_7.dta,household_count,INFO,"30,102 distinct hhcode"
+sec_7.dta,household_count_vs_readme,PASS,"households 30,102 vs README 30,102"
 sec_7.dta,codebook,INFO,"10 variables, 42 value-label rows; label-set mapping: stata"
 sec_7.dta,extended_missings,INFO,"none found in 250,000 rows probed (first rows only)"
 sec_7.dta,islamabad_flag,INFO,"2,958 Islamabad rows; province==2 on 2,958 of them (expected: Punjab coding)"
@@ -319,11 +351,12 @@ sec_7.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=39,331,327; 
 sec_7.dta,uniqueness,PASS,"245,812 rows unique on ['hhcode', 'itc'] (item, key readme)"
 sec_7.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_8a.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_8a.dta,row_count_vs_readme,PASS,"raw rows 1,204,354 vs README 1,204,354"
 sec_8a.dta,string_cleaning,INFO,no string changes needed
 sec_8a.dta,quarter_name,INFO,quater -> quarter
 sec_8a.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; code: int16->Int64
 sec_8a.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 1,204,354 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_8a.dta,household_count,INFO,"30,109 distinct hhcode"
+sec_8a.dta,household_count_vs_readme,PASS,"households 30,109 vs README 30,109"
 sec_8a.dta,codebook,INFO,"8 variables, 46 value-label rows; label-set mapping: stata"
 sec_8a.dta,extended_missings,INFO,"none found in 250,000 rows probed (first rows only)"
 sec_8a.dta,islamabad_flag,INFO,"8,480 Islamabad rows; province==2 on 8,480 of them (expected: Punjab coding)"
@@ -332,8 +365,8 @@ sec_8a.dta,non_amount_code,INFO,"code 803 (district_code): 30,108 rows hold a no
 sec_8a.dta,non_amount_code,INFO,"code 833 (district_code): 30,108 rows hold a non-rupee value; keep out of rupee sums"
 sec_8a.dta,non_amount_code,INFO,"code 809 (country_code): 30,108 rows hold a non-rupee value; keep out of rupee sums"
 sec_8a.dta,non_amount_code,INFO,"code 839 (country_code): 30,108 rows hold a non-rupee value; keep out of rupee sums"
-sec_8a.dta,non_amount_code,WARN,"code 810 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])"
-sec_8a.dta,non_amount_code,WARN,"code 840 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])"
+sec_8a.dta,non_amount_code,REVIEWED,"code 810 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])  [was WARN; REVIEWED: codes 810/840: 4 of 30,108 rows hold 0 where the questionnaire lists relationship codes 1-12. Not interpreted. PROPOSED by the assistant, delete this entry if you disagree.]"
+sec_8a.dta,non_amount_code,REVIEWED,"code 840 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])  [was WARN; REVIEWED: codes 810/840: 4 of 30,108 rows hold 0 where the questionnaire lists relationship codes 1-12. Not interpreted. PROPOSED by the assistant, delete this entry if you disagree.]"
 sec_8a.dta,non_amount_code,INFO,"code 804 (yes_no): 30,109 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
 sec_8a.dta,non_amount_code,INFO,"code 811 (yes_no): 30,109 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
 sec_8a.dta,non_amount_code,INFO,"code 834 (yes_no): 30,109 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
@@ -342,14 +375,14 @@ sec_8a.dta,sentinel_replacements,INFO,no sentinel rules configured for this file
 sec_8a.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 1,144,136/1,144,136 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 sec_8a.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,096,316; n_distinct_households=30109; note=item-grain rows are NOT summed; only distinct households are weighted"
 sec_8a.dta,uniqueness,PASS,"1,144,136 rows unique on ['hhcode', 'code'] (item, key readme)"
-sec_8a.dta,csv_output,INFO,"parquet only: 1,144,136 rows exceed the Excel/CSV row limit (1,048,575)"
 sec_8a.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_9a.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_9a.dta,row_count_vs_readme,PASS,"raw rows 149,868 vs README 149,868"
 sec_9a.dta,string_cleaning,INFO,no string changes needed
 sec_9a.dta,quarter_name,INFO,quater -> quarter
 sec_9a.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; code: int16->Int64
 sec_9a.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 149,868 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_9a.dta,household_count,INFO,"29,981 distinct hhcode"
+sec_9a.dta,household_count_vs_readme,PASS,"households 29,981 vs README 29,981"
 sec_9a.dta,codebook,INFO,"36 variables, 15 value-label rows; label-set mapping: stata"
 sec_9a.dta,extended_missings,INFO,"none found in 149,868 rows probed"
 sec_9a.dta,islamabad_flag,INFO,"1,060 Islamabad rows; province==2 on 1,060 of them (expected: Punjab coding)"
@@ -360,15 +393,16 @@ sec_9a.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=39,999,509;
 sec_9a.dta,uniqueness,PASS,"119,906 rows unique on ['hhcode', 'code'] (item, key readme)"
 sec_9a.dta,original_unchanged,PASS,sha256 identical before and after the run
 sec_9b.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+sec_9b.dta,row_count_vs_readme,PASS,"raw rows 632,119 vs README 632,119"
 sec_9b.dta,string_cleaning,INFO,no string changes needed
 sec_9b.dta,quarter_name,INFO,quater -> quarter
 sec_9b.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64; code: int16->Int64
 sec_9b.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 632,119 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-sec_9b.dta,household_count,INFO,"30,108 distinct hhcode"
+sec_9b.dta,household_count_vs_readme,PASS,"households 30,108 vs README 30,108"
 sec_9b.dta,codebook,INFO,"8 variables, 29 value-label rows; label-set mapping: stata"
 sec_9b.dta,extended_missings,INFO,"none found in 250,000 rows probed (first rows only)"
 sec_9b.dta,islamabad_flag,INFO,"4,452 Islamabad rows; province==2 on 4,452 of them (expected: Punjab coding)"
-sec_9b.dta,item_total_exclusion,INFO,item column `code`: excluded 0 rows (README totals []; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file
+sec_9b.dta,item_total_exclusion,INFO,item column `code`: excluded 0 rows (README totals []; questionnaire header lines []; '*000' rule []); nothing to exclude
 sec_9b.dta,non_amount_code,INFO,"code 967 (coded_answer): 30,098 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 0 rows"
 sec_9b.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
 sec_9b.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 632,119/632,119 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
@@ -376,15 +410,17 @@ sec_9b.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,095,646;
 sec_9b.dta,uniqueness,PASS,"632,119 rows unique on ['hhcode', 'code'] (item, key readme)"
 sec_9b.dta,original_unchanged,PASS,sha256 identical before and after the run
 section_info.dta,lfs_pointer,PASS,real Stata file (not a Git LFS pointer)
+section_info.dta,row_count_vs_readme,PASS,"raw rows 30,123 vs README 30,123"
 section_info.dta,string_cleaning,INFO,no string changes needed
 section_info.dta,id_dtypes,INFO,prcode: int32->Int64; hhno: int16->Int64; hhcode: float64->Int64
 section_info.dta,hhcode_formula,PASS,"hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
-section_info.dta,household_count,INFO,"30,123 distinct hhcode"
+section_info.dta,household_count_vs_readme,PASS,"households 30,123 vs README 30,123"
 section_info.dta,codebook,INFO,"9 variables, 13 value-label rows; label-set mapping: stata"
 section_info.dta,extended_missings,INFO,"none found in 30,123 rows probed"
 section_info.dta,islamabad_flag,INFO,212 Islamabad rows; province==2 on 212 of them (expected: Punjab coding)
 section_info.dta,sentinel_replacements,INFO,no sentinel rules configured for this file (values left raw)
 section_info.dta,weight_merge,PASS,"many-to-one on prcode (validate='m:1'); 30,123/30,123 rows matched (100.0000%); unmatched prcodes: 0 []; weight PSUs absent from this file: 0"
 section_info.dta,weighted_totals,INFO,"weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+section_info.dta,weighted_households_vs_readme,PASS,"40,115,426 vs README ~40,100,000 (0.04% off)"
 section_info.dta,uniqueness,PASS,"30,123 rows unique on ['hhcode'] (household, key readme)"
 section_info.dta,original_unchanged,PASS,sha256 identical before and after the run

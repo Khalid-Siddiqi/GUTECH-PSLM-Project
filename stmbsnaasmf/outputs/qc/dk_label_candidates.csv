@@ -1,29 +1,29 @@
 file,column,code,label_raw,label_effective,label_source,configured_as
-sec_02c_ict,s2cq147,7,dont know what internet is,dont know what internet is,stata,NOT configured (review)
-sec_03a_diarrhoea,s3aq09,6,don?t know ,don?t know ,stata,NOT configured (review)
-sec_03b_immunisation,s3bq02,3,dk,dk,stata,NOT configured (review)
-sec_03b_immunisation,s3bq051,10,don?t know,don?t know,stata,NOT configured (review)
-sec_03b_immunisation,s3bq06,99,dk,dk,stata,NOT configured (review)
-sec_03b_immunisation,s3bq08,6,don?t know,don?t know,stata,NOT configured (review)
-sec_03b_immunisation,s3bq10,4,don?t know about vaccination at all ,don?t know about vaccination at all ,stata,NOT configured (review)
-sec_03b_immunisation,s3bq10,5,don?t know the place where vaccination is available ,don?t know the place where vaccination is available ,stata,NOT configured (review)
-sec_03b_immunisation,s3bq10,6,don?t know about date of vaccination ,don?t know about date of vaccination ,stata,NOT configured (review)
-sec_03c_malaria,s3cq08,3,dk,dk,stata,NOT configured (review)
-sec_03c_malaria,s3cq13,3,dk,dk,stata,NOT configured (review)
-sec_04a_pregnancyhistory,s4aq03,3,dk,dk,stata,NOT configured (review)
-sec_04c_familyplanning,s4cq09,3,don't know,don't know,stata,NOT configured (review)
-sec_04d_pre_post_natal,s4dq07,3,dk,dk,stata,NOT configured (review)
-sec_04d_pre_post_natal,s4dq14,99,d.k,d.k,stata,NOT configured (review)
-sec_04e_decisionmaking,s4eq03,7,don't know whether there exists an opportunity,don't know whether there exists an opportunity,stata,NOT configured (review)
-sec_05m1_housingchar,s5m1q02,4,dont know,dont know,stata,NOT configured (review)
-sec_05m2_watersanitation,s5m2q02,5,don't know,don't know,stata,NOT configured (review)
-sec_05m2_watersanitation,s5m2q04,3,don't know,don't know,stata,NOT configured (review)
-sec_05m2_watersanitation,s5m2q05,7,don't know,don't know,stata,NOT configured (review)
-sec_05m2_watersanitation,s5m2q06,3,don't know,don't know,stata,NOT configured (review)
-sec_05m2_watersanitation,s5m2q09,3,don't know,don't know,stata,NOT configured (review)
-sec_05m2_watersanitation,s5m2q12,6,dont know,dont know,stata,NOT configured (review)
-sec_05m2_watersanitation,s5m2q13,3,dont know where .by service provider,dont know where .by service provider,stata,NOT configured (review)
-sec_05m3_wastemanagment,s5m3q03,5,don't know,don't know,stata,NOT configured (review)
+sec_02c_ict,s2cq147,7,dont know what internet is,dont know what internet is,stata,decided: substantive_reason
+sec_03a_diarrhoea,s3aq09,6,don?t know ,don?t know ,stata,decided: keep_raw_category
+sec_03b_immunisation,s3bq02,3,dk,dk,stata,sentinel_rule
+sec_03b_immunisation,s3bq051,10,don?t know,don?t know,stata,decided: keep_raw_category
+sec_03b_immunisation,s3bq06,99,dk,dk,stata,sentinel_rule
+sec_03b_immunisation,s3bq08,6,don?t know,don?t know,stata,decided: keep_raw_category
+sec_03b_immunisation,s3bq10,4,don?t know about vaccination at all ,don?t know about vaccination at all ,stata,decided: substantive_reason
+sec_03b_immunisation,s3bq10,5,don?t know the place where vaccination is available ,don?t know the place where vaccination is available ,stata,decided: substantive_reason
+sec_03b_immunisation,s3bq10,6,don?t know about date of vaccination ,don?t know about date of vaccination ,stata,decided: substantive_reason
+sec_03c_malaria,s3cq08,3,dk,dk,stata,sentinel_rule
+sec_03c_malaria,s3cq13,3,dk,dk,stata,sentinel_rule
+sec_04a_pregnancyhistory,s4aq03,3,dk,dk,stata,sentinel_rule
+sec_04c_familyplanning,s4cq09,3,don't know,don't know,stata,sentinel_rule
+sec_04d_pre_post_natal,s4dq07,3,dk,dk,stata,sentinel_rule
+sec_04d_pre_post_natal,s4dq14,99,d.k,d.k,stata,sentinel_rule
+sec_04e_decisionmaking,s4eq03,7,don't know whether there exists an opportunity,don't know whether there exists an opportunity,stata,decided: substantive_reason
+sec_05m1_housingchar,s5m1q02,4,dont know,dont know,stata,decided: keep_raw_category
+sec_05m2_watersanitation,s5m2q02,5,don't know,don't know,stata,decided: keep_raw_category
+sec_05m2_watersanitation,s5m2q04,3,don't know,don't know,stata,sentinel_rule
+sec_05m2_watersanitation,s5m2q05,7,don't know,don't know,stata,decided: keep_raw_category
+sec_05m2_watersanitation,s5m2q06,3,don't know,don't know,stata,sentinel_rule
+sec_05m2_watersanitation,s5m2q09,3,don't know,don't know,stata,sentinel_rule
+sec_05m2_watersanitation,s5m2q12,6,dont know,dont know,stata,decided: keep_raw_category
+sec_05m2_watersanitation,s5m2q13,3,dont know where .by service provider,dont know where .by service provider,stata,decided: keep_raw_category
+sec_05m3_wastemanagment,s5m3q03,5,don't know,don't know,stata,decided: keep_raw_category
 sec_05m4_fies,q1,98,refused,don't know,override,sentinel_rule
 sec_05m4_fies,q1,99,dont know,refused,override,sentinel_rule
 sec_05m4_fies,q2,98,,don't know,override_added,sentinel_rule
@@ -40,7 +40,6 @@ sec_05m4_fies,q7,98,refused,don't know,override,sentinel_rule
 sec_05m4_fies,q7,99,dont know,refused,override,sentinel_rule
 sec_05m4_fies,q8,98,refused,don't know,override,sentinel_rule
 sec_05m4_fies,q8,99,dont know,refused,override,sentinel_rule
-sec_1b_emp_income,s1bq14,4,dont know about digital plat forms5. no,dont know about digital plat forms5. no,stata,NOT configured (review)
-sec_6a_consum_exp,itc,44201,charges for refuse/waste collection,charges for refuse/waste collection,stata,NOT configured (review)
-section_info,fstatus,2,partially refused,partially refused,stata,NOT configured (review)
-section_info,fstatus,3,refusal,refusal,stata,NOT configured (review)
+sec_1b_emp_income,s1bq14,4,dont know about digital plat forms5. no,dont know about digital plat forms5. no,stata,decided: substantive_reason
+section_info,fstatus,2,partially refused,partially refused,stata,decided: not_a_dk
+section_info,fstatus,3,refusal,refusal,stata,decided: not_a_dk

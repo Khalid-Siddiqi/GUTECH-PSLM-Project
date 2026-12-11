@@ -1,0 +1,41 @@
+# ---------------------------------------------------------------------------------------------
+# FILE GRAIN + README EXPECTATIONS (seeded from README section 6 and sections 4-5).
+#
+#   grain       household | person | psu | item | business_item
+#   key         columns that should be unique per row; the token ITEM is replaced by the item
+#               column resolved from item_totals.yaml
+#   key_source  readme  = stated in the README
+#               assumed = README does not spell the key out; uniqueness failures are WARN not FAIL
+#   rows        raw row count the README reports (BEFORE item-total exclusion)
+#   households  distinct households the README reports
+#
+# Expectation checks run only when a README is found (or --force-expectations is given). A drift
+# is a WARN, not a failure: your drop may legitimately differ from the one the README describes.
+# ---------------------------------------------------------------------------------------------
+files:
+  section_info:            {grain: household, key: [hhcode], key_source: readme, rows: 30123, households: 30123}
+  weight:                  {grain: psu, key: [prcode], key_source: readme, rows: 2153}
+  plist_roster:            {grain: person, key: [hhcode, idc], key_source: readme, rows: 184564, households: 30123}
+  sec_1b_emp_income:       {grain: person, key: [hhcode, idc], key_source: readme, rows: 134468, households: 30123}
+  sec_2ab_education:       {grain: person, key: [hhcode, idc], key_source: readme, rows: 170901, households: 30123}
+  sec_02c_ict:             {grain: person, key: [hhcode, idc], key_source: readme, rows: 161203, households: 30123}
+  sec_03a_diarrhoea:       {grain: person, key: [hhcode, idc], key_source: assumed, rows: 22934, households: 13964}
+  sec_03b_immunisation:    {grain: person, key: [hhcode, idc], key_source: assumed, rows: 22934, households: 13964}
+  sec_03c_malaria:         {grain: person, key: [hhcode, idc], key_source: readme, rows: 183967, households: 30123}
+  sec_04a_pregnancyhistory: {grain: person, key: [hhcode, idc], key_source: readme, rows: 44103, households: 27526}
+  sec_04b_maternityhistory: {grain: person, key: [hhcode, idc, ino], key_source: readme, rows: 80978, households: 21255}
+  sec_04c_familyplanning:  {grain: person, key: [hhcode, idc], key_source: readme, rows: 28567, households: 24236}
+  sec_04d_pre_post_natal:  {grain: person, key: [hhcode, idc], key_source: readme, rows: 29601, households: 24897}
+  sec_04e_decisionmaking:  {grain: person, key: [hhcode, idc], key_source: readme, rows: 44155, households: 27533}
+  sec_05m1_housingchar:    {grain: household, key: [hhcode], key_source: readme, rows: 30123, households: 30123}
+  sec_05m2_watersanitation: {grain: household, key: [hhcode], key_source: readme, rows: 30123, households: 30123}
+  sec_05m3_wastemanagment: {grain: household, key: [hhcode], key_source: readme, rows: 30123, households: 30123}
+  sec_05m4_fies:           {grain: household, key: [hhcode], key_source: readme, rows: 30123, households: 30123}
+  sec_6a_consum_exp:       {grain: item, key: [hhcode, ITEM], key_source: readme, rows: 2396159, households: 30123}
+  sec_7:                   {grain: item, key: [hhcode, ITEM], key_source: readme, rows: 275914, households: 30102}
+  sec_8a:                  {grain: item, key: [hhcode, ITEM], key_source: readme, rows: 1204354, households: 30109}
+  sec_9a:                  {grain: item, key: [hhcode, ITEM], key_source: readme, rows: 149868, households: 29981}
+  sec_9b:                  {grain: item, key: [hhcode, ITEM], key_source: readme, rows: 632119, households: 30108, item_column: [code, itc]}
+  sec_10a_agrisheet:       {grain: item, key: [hhcode, ITEM], key_source: readme, rows: 150530, households: 5447}
+  sec_10b_livestock:       {grain: item, key: [hhcode, ITEM], key_source: readme, rows: 60704, households: 5953}
+  sec_11ab_nonagri:        {grain: business_item, key: [hhcode, idc, sheetno, ITEM], key_source: assumed, rows: 128699, households: 6218}

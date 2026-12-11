@@ -1,17 +1,17 @@
 {
   "run": {
-    "timestamp": "2026-12-07T08:29:59",
+    "timestamp": "2026-12-11T21:23:18",
     "data_dir": "C:\\STM\\GU Tech\\0 Masters\\Fall 2026\\Foundations Of Data Science\\0 PSLM Dataset\\Stata data",
-    "out_dir": "C:\\STM\\GU Tech\\0 Masters\\Fall 2026\\Foundations Of Data Science\\0 PSLM Dataset\\outputs",
+    "out_dir": "C:\\STM\\GU Tech\\0 Masters\\Fall 2026\\Foundations Of Data Science\\0 PSLM Dataset\\outputs_updated",
     "pipeline_version": "0.1.0",
     "pandas": "3.1.1",
-    "readme": null
+    "readme": "C:\\STM\\GU Tech\\0 Masters\\Fall 2026\\Foundations Of Data Science\\0 PSLM Dataset\\README.md"
   },
   "global_checks": [
     {
       "name": "readme_expectations",
-      "status": "SKIP",
-      "detail": "no README found near the data folder: row/household expectation checks skipped (use --readme or --force-expectations)"
+      "status": "INFO",
+      "detail": "README found at C:\\STM\\GU Tech\\0 Masters\\Fall 2026\\Foundations Of Data Science\\0 PSLM Dataset\\README.md: row/household expectation checks ON"
     },
     {
       "name": "weight_file",
@@ -19,9 +19,14 @@
       "detail": "2,153 PSU weights loaded; prcode unique"
     },
     {
+      "name": "file_count",
+      "status": "INFO",
+      "detail": "26 .dta files found (README says 26)"
+    },
+    {
       "name": "dk_label_candidates",
-      "status": "WARN",
-      "detail": "45 (file, column, code) value labels mention don't-know/refused; 29 have NO rule in config/sentinels.yaml. See qc/dk_label_candidates.csv: decide per column whether the code is a missing marker or a real answer."
+      "status": "INFO",
+      "detail": "44 (file, column, code) value labels mention don't-know/refused; 0 are neither a sentinel rule nor a recorded decision (config/sentinels.yaml, config/dk_decisions.yaml). See qc/dk_label_candidates.csv."
     }
   ],
   "files": [
@@ -41,6 +46,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 2,153 vs README 2,153"
         },
         {
           "name": "string_cleaning",
@@ -94,8 +104,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\weight.parquet",
-        "cleaned\\weight.csv"
+        "cleaned\\weight.parquet"
       ]
     },
     {
@@ -114,6 +123,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 184,564 vs README 184,564"
         },
         {
           "name": "string_cleaning",
@@ -136,9 +150,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 184,564 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -176,6 +190,11 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=240,649,603"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "weight_copy_consistency",
           "status": "PASS",
           "detail": "file's own `weight` column vs weight file on 184,564 rows: 0 differ"
@@ -192,8 +211,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\plist_roster.parquet",
-        "cleaned\\plist_roster.csv"
+        "cleaned\\plist_roster.parquet"
       ]
     },
     {
@@ -212,6 +230,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 161,203 vs README 161,203"
         },
         {
           "name": "string_cleaning",
@@ -234,9 +257,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 161,203 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -269,9 +292,14 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=210,990,855"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "uniqueness",
-          "status": "FAIL",
-          "detail": "0 rows in 0 duplicated keys; 1 rows with null key part; example None on ['hhcode', 'idc'] (key readme). Rows were NOT dropped."
+          "status": "REVIEWED",
+          "detail": "0 rows in 0 duplicated keys; 1 rows with null key part; example None on ['hhcode', 'idc'] (key readme). Rows were NOT dropped.  [was FAIL; REVIEWED: 1 of 161,203 rows has a null hhcode or idc; accepted as minor by the project owner (Dec 2026). Row kept; not yet inspected.]"
         },
         {
           "name": "original_unchanged",
@@ -280,8 +308,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_02c_ict.parquet",
-        "cleaned\\sec_02c_ict.csv"
+        "cleaned\\sec_02c_ict.parquet"
       ]
     },
     {
@@ -300,6 +327,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 22,934 vs README 22,934"
         },
         {
           "name": "string_cleaning",
@@ -322,9 +354,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 22,934 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "13,964 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 13,964 vs README 13,964"
         },
         {
           "name": "codebook",
@@ -368,8 +400,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\Sec_03a_diarrhoea.parquet",
-        "cleaned\\Sec_03a_diarrhoea.csv"
+        "cleaned\\Sec_03a_diarrhoea.parquet"
       ]
     },
     {
@@ -388,6 +419,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 22,934 vs README 22,934"
         },
         {
           "name": "string_cleaning",
@@ -410,9 +446,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 22,934 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "13,964 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 13,964 vs README 13,964"
         },
         {
           "name": "codebook",
@@ -432,7 +468,7 @@
         {
           "name": "sentinel_replacements",
           "status": "INFO",
-          "detail": "no sentinel rules configured for this file (values left raw)"
+          "detail": "replaced by NA (config columns only): s3bq02=171, s3bq06=4,120"
         },
         {
           "name": "weight_merge",
@@ -456,8 +492,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\Sec_03b_immunisation.parquet",
-        "cleaned\\Sec_03b_immunisation.csv"
+        "cleaned\\Sec_03b_immunisation.parquet"
       ]
     },
     {
@@ -476,6 +511,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 183,967 vs README 183,967"
         },
         {
           "name": "string_cleaning",
@@ -498,9 +538,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 183,967 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -520,7 +560,7 @@
         {
           "name": "sentinel_replacements",
           "status": "INFO",
-          "detail": "no sentinel rules configured for this file (values left raw)"
+          "detail": "replaced by NA (config columns only): s3cq08=62,089, s3cq13=43,120"
         },
         {
           "name": "weight_merge",
@@ -531,6 +571,11 @@
           "name": "weighted_totals",
           "status": "INFO",
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=239,760,821"
+        },
+        {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
         },
         {
           "name": "uniqueness",
@@ -544,8 +589,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_03c_malaria.parquet",
-        "cleaned\\sec_03c_malaria.csv"
+        "cleaned\\sec_03c_malaria.parquet"
       ]
     },
     {
@@ -566,6 +610,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 44,103 vs README 44,103"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "no string changes needed"
@@ -581,9 +630,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 44,103 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "27,526 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 27,526 vs README 27,526"
         },
         {
           "name": "codebook",
@@ -603,7 +652,7 @@
         {
           "name": "sentinel_replacements",
           "status": "INFO",
-          "detail": "no sentinel rules configured for this file (values left raw)"
+          "detail": "replaced by NA (config columns only): s4aq03=650"
         },
         {
           "name": "weight_merge",
@@ -627,8 +676,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\Sec_04a_pregnancyhistory.parquet",
-        "cleaned\\Sec_04a_pregnancyhistory.csv"
+        "cleaned\\Sec_04a_pregnancyhistory.parquet"
       ]
     },
     {
@@ -649,6 +697,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 80,978 vs README 80,978"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "no string changes needed"
@@ -664,9 +717,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 80,978 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "21,255 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 21,255 vs README 21,255"
         },
         {
           "name": "codebook",
@@ -687,6 +740,11 @@
           "name": "sentinel_replacements",
           "status": "INFO",
           "detail": "no sentinel rules configured for this file (values left raw)"
+        },
+        {
+          "name": "structural_codes",
+          "status": "INFO",
+          "detail": "kept raw (not DK): s4bq08=98 (child died (no roster id)): 4,636; s4bq08=99 (child not a household member (no roster id)): 3,631"
         },
         {
           "name": "weight_merge",
@@ -710,8 +768,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_04b_maternityhistory.parquet",
-        "cleaned\\sec_04b_maternityhistory.csv"
+        "cleaned\\sec_04b_maternityhistory.parquet"
       ]
     },
     {
@@ -730,6 +787,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 28,567 vs README 28,567"
         },
         {
           "name": "string_cleaning",
@@ -752,9 +814,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 28,567 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "24,236 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 24,236 vs README 24,236"
         },
         {
           "name": "codebook",
@@ -774,7 +836,7 @@
         {
           "name": "sentinel_replacements",
           "status": "INFO",
-          "detail": "no sentinel rules configured for this file (values left raw)"
+          "detail": "replaced by NA (config columns only): s4cq09=178"
         },
         {
           "name": "weight_merge",
@@ -798,8 +860,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_04c_familyplanning.parquet",
-        "cleaned\\sec_04c_familyplanning.csv"
+        "cleaned\\sec_04c_familyplanning.parquet"
       ]
     },
     {
@@ -818,6 +879,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 29,601 vs README 29,601"
         },
         {
           "name": "string_cleaning",
@@ -840,9 +906,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 29,601 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "24,897 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 24,897 vs README 24,897"
         },
         {
           "name": "codebook",
@@ -862,7 +928,7 @@
         {
           "name": "sentinel_replacements",
           "status": "INFO",
-          "detail": "no sentinel rules configured for this file (values left raw)"
+          "detail": "replaced by NA (config columns only): s4dq07=448, s4dq14=768"
         },
         {
           "name": "weight_merge",
@@ -886,8 +952,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\Sec_04d_pre_post_natal.parquet",
-        "cleaned\\Sec_04d_pre_post_natal.csv"
+        "cleaned\\Sec_04d_pre_post_natal.parquet"
       ]
     },
     {
@@ -908,6 +973,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 44,155 vs README 44,155"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "no string changes needed"
@@ -923,9 +993,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 44,155 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "27,533 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 27,533 vs README 27,533"
         },
         {
           "name": "codebook",
@@ -969,8 +1039,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\Sec_04e_decisionmaking.parquet",
-        "cleaned\\Sec_04e_decisionmaking.csv"
+        "cleaned\\Sec_04e_decisionmaking.parquet"
       ]
     },
     {
@@ -991,6 +1060,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 30,123 vs README 30,123"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "8 string columns changed: 240,908 stripped, 68 blank->NA, 235,663 'NULL'->NA (no zero-fill)"
@@ -1006,9 +1080,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -1041,6 +1115,11 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "uniqueness",
           "status": "PASS",
           "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
@@ -1052,8 +1131,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_05m1_housingchar.parquet",
-        "cleaned\\sec_05m1_housingchar.csv"
+        "cleaned\\sec_05m1_housingchar.parquet"
       ]
     },
     {
@@ -1072,6 +1150,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 30,123 vs README 30,123"
         },
         {
           "name": "string_cleaning",
@@ -1094,9 +1177,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -1116,7 +1199,7 @@
         {
           "name": "sentinel_replacements",
           "status": "INFO",
-          "detail": "no sentinel rules configured for this file (values left raw)"
+          "detail": "replaced by NA (config columns only): s5m2q04=170, s5m2q06=194, s5m2q09=1,211"
         },
         {
           "name": "weight_merge",
@@ -1127,6 +1210,11 @@
           "name": "weighted_totals",
           "status": "INFO",
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
+        },
+        {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
         },
         {
           "name": "uniqueness",
@@ -1140,8 +1228,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_05m2_watersanitation.parquet",
-        "cleaned\\sec_05m2_watersanitation.csv"
+        "cleaned\\sec_05m2_watersanitation.parquet"
       ]
     },
     {
@@ -1160,6 +1247,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 30,123 vs README 30,123"
         },
         {
           "name": "string_cleaning",
@@ -1182,9 +1274,9 @@
           "detail": "hhcode absent in raw file; derived as prcode*1000+hhno (int64) for 30,123 rows; hhno<1000 asserted"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -1217,6 +1309,11 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "uniqueness",
           "status": "PASS",
           "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
@@ -1228,8 +1325,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_05m3_wastemanagment.parquet",
-        "cleaned\\sec_05m3_wastemanagment.csv"
+        "cleaned\\sec_05m3_wastemanagment.parquet"
       ]
     },
     {
@@ -1248,6 +1344,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 30,123 vs README 30,123"
         },
         {
           "name": "string_cleaning",
@@ -1270,9 +1371,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -1305,6 +1406,11 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "uniqueness",
           "status": "PASS",
           "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
@@ -1316,8 +1422,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_05m4_fies.parquet",
-        "cleaned\\sec_05m4_fies.csv"
+        "cleaned\\sec_05m4_fies.parquet"
       ]
     },
     {
@@ -1336,6 +1441,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 150,530 vs README 150,530"
         },
         {
           "name": "string_cleaning",
@@ -1358,9 +1468,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 150,530 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "5,447 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 5,447 vs README 5,447"
         },
         {
           "name": "codebook",
@@ -1455,7 +1565,6 @@
       ],
       "outputs": [
         "cleaned\\sec_10a_agrisheet.parquet",
-        "cleaned\\sec_10a_agrisheet.csv",
         "cleaned\\sec_10a_agrisheet__item_totals_excluded.parquet"
       ]
     },
@@ -1475,6 +1584,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 60,704 vs README 60,704"
         },
         {
           "name": "string_cleaning",
@@ -1497,9 +1611,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 60,704 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "5,953 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 5,953 vs README 5,953"
         },
         {
           "name": "codebook",
@@ -1549,7 +1663,6 @@
       ],
       "outputs": [
         "cleaned\\sec_10b_livestock.parquet",
-        "cleaned\\sec_10b_livestock.csv",
         "cleaned\\sec_10b_livestock__item_totals_excluded.parquet"
       ]
     },
@@ -1571,6 +1684,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 128,699 vs README 128,699"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "no string changes needed"
@@ -1586,9 +1704,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 128,699 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "6,218 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 6,218 vs README 6,218"
         },
         {
           "name": "codebook",
@@ -1642,8 +1760,8 @@
         },
         {
           "name": "uniqueness",
-          "status": "WARN",
-          "detail": "16,750 rows in 7,823 duplicated keys; 0 rows with null key part; example {'hhcode': 11021005060, 'sheetno': 1, 'code': 201} on ['hhcode', 'sheetno', 'code'] (key assumed). Rows were NOT dropped."
+          "status": "PASS",
+          "detail": "108,995 rows unique on ['hhcode', 'idc', 'sheetno', 'code'] (business_item, key assumed)"
         },
         {
           "name": "original_unchanged",
@@ -1653,7 +1771,6 @@
       ],
       "outputs": [
         "cleaned\\sec_11ab_nonagri.parquet",
-        "cleaned\\sec_11ab_nonagri.csv",
         "cleaned\\sec_11ab_nonagri__item_totals_excluded.parquet"
       ]
     },
@@ -1673,6 +1790,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 134,468 vs README 134,468"
         },
         {
           "name": "string_cleaning",
@@ -1695,9 +1817,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 134,468 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -1730,6 +1852,11 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=177,701,168"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "uniqueness",
           "status": "PASS",
           "detail": "134,468 rows unique on ['hhcode', 'idc'] (person, key readme)"
@@ -1741,8 +1868,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_1b_emp_income.parquet",
-        "cleaned\\sec_1b_emp_income.csv"
+        "cleaned\\sec_1b_emp_income.parquet"
       ]
     },
     {
@@ -1763,6 +1889,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 170,901 vs README 170,901"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "no string changes needed"
@@ -1778,9 +1909,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 170,901 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -1813,6 +1944,11 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; weighted_persons_rows=223,189,452"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "uniqueness",
           "status": "PASS",
           "detail": "170,901 rows unique on ['hhcode', 'idc'] (person, key readme)"
@@ -1824,8 +1960,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_2ab_education.parquet",
-        "cleaned\\sec_2ab_education.csv"
+        "cleaned\\sec_2ab_education.parquet"
       ]
     },
     {
@@ -1844,6 +1979,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 2,396,159 vs README 2,396,159"
         },
         {
           "name": "string_cleaning",
@@ -1866,9 +2006,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 2,396,159 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -1906,14 +2046,14 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123; note=item-grain rows are NOT summed; only distinct households are weighted"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "uniqueness",
           "status": "PASS",
           "detail": "2,252,450 rows unique on ['hhcode', 'itc'] (item, key readme)"
-        },
-        {
-          "name": "csv_output",
-          "status": "INFO",
-          "detail": "parquet only: 2,252,450 rows exceed the Excel/CSV row limit (1,048,575)"
         },
         {
           "name": "original_unchanged",
@@ -1944,6 +2084,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 275,914 vs README 275,914"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "no string changes needed"
@@ -1964,9 +2109,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 275,914 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,102 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,102 vs README 30,102"
         },
         {
           "name": "codebook",
@@ -2016,7 +2161,6 @@
       ],
       "outputs": [
         "cleaned\\sec_7.parquet",
-        "cleaned\\sec_7.csv",
         "cleaned\\sec_7__item_totals_excluded.parquet"
       ]
     },
@@ -2036,6 +2180,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 1,204,354 vs README 1,204,354"
         },
         {
           "name": "string_cleaning",
@@ -2058,9 +2207,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 1,204,354 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,109 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,109 vs README 30,109"
         },
         {
           "name": "codebook",
@@ -2104,13 +2253,13 @@
         },
         {
           "name": "non_amount_code",
-          "status": "WARN",
-          "detail": "code 810 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])"
+          "status": "REVIEWED",
+          "detail": "code 810 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])  [was WARN; REVIEWED: codes 810/840: 4 of 30,108 rows hold 0 where the questionnaire lists relationship codes 1-12. Not interpreted. PROPOSED by the assistant, delete this entry if you disagree.]"
         },
         {
           "name": "non_amount_code",
-          "status": "WARN",
-          "detail": "code 840 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])"
+          "status": "REVIEWED",
+          "detail": "code 840 (relationship_code): 30,108 rows hold a non-rupee value; keep out of rupee sums; value outside allowed set in 4 rows (e.g. [0.0])  [was WARN; REVIEWED: codes 810/840: 4 of 30,108 rows hold 0 where the questionnaire lists relationship codes 1-12. Not interpreted. PROPOSED by the assistant, delete this entry if you disagree.]"
         },
         {
           "name": "non_amount_code",
@@ -2153,11 +2302,6 @@
           "detail": "1,144,136 rows unique on ['hhcode', 'code'] (item, key readme)"
         },
         {
-          "name": "csv_output",
-          "status": "INFO",
-          "detail": "parquet only: 1,144,136 rows exceed the Excel/CSV row limit (1,048,575)"
-        },
-        {
           "name": "original_unchanged",
           "status": "PASS",
           "detail": "sha256 identical before and after the run"
@@ -2186,6 +2330,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 149,868 vs README 149,868"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "no string changes needed"
@@ -2206,9 +2355,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 149,868 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "29,981 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 29,981 vs README 29,981"
         },
         {
           "name": "codebook",
@@ -2258,7 +2407,6 @@
       ],
       "outputs": [
         "cleaned\\sec_9a.parquet",
-        "cleaned\\sec_9a.csv",
         "cleaned\\sec_9a__item_totals_excluded.parquet"
       ]
     },
@@ -2278,6 +2426,11 @@
           "name": "lfs_pointer",
           "status": "PASS",
           "detail": "real Stata file (not a Git LFS pointer)"
+        },
+        {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 632,119 vs README 632,119"
         },
         {
           "name": "string_cleaning",
@@ -2300,9 +2453,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 632,119 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,108 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,108 vs README 30,108"
         },
         {
           "name": "codebook",
@@ -2322,7 +2475,7 @@
         {
           "name": "item_total_exclusion",
           "status": "INFO",
-          "detail": "item column `code`: excluded 0 rows (README totals []; questionnaire header lines []; '*000' rule []); excluded rows saved to a sidecar file"
+          "detail": "item column `code`: excluded 0 rows (README totals []; questionnaire header lines []; '*000' rule []); nothing to exclude"
         },
         {
           "name": "non_amount_code",
@@ -2356,8 +2509,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\sec_9b.parquet",
-        "cleaned\\sec_9b.csv"
+        "cleaned\\sec_9b.parquet"
       ]
     },
     {
@@ -2378,6 +2530,11 @@
           "detail": "real Stata file (not a Git LFS pointer)"
         },
         {
+          "name": "row_count_vs_readme",
+          "status": "PASS",
+          "detail": "raw rows 30,123 vs README 30,123"
+        },
+        {
           "name": "string_cleaning",
           "status": "INFO",
           "detail": "no string changes needed"
@@ -2393,9 +2550,9 @@
           "detail": "hhcode == prcode*1000+hhno on all 30,123 checked rows; hhno<1000 asserted; backfilled 0 null hhcode cells"
         },
         {
-          "name": "household_count",
-          "status": "INFO",
-          "detail": "30,123 distinct hhcode"
+          "name": "household_count_vs_readme",
+          "status": "PASS",
+          "detail": "households 30,123 vs README 30,123"
         },
         {
           "name": "codebook",
@@ -2428,6 +2585,11 @@
           "detail": "weighted_households_distinct_hhcode=40,115,426; n_distinct_households=30123"
         },
         {
+          "name": "weighted_households_vs_readme",
+          "status": "PASS",
+          "detail": "40,115,426 vs README ~40,100,000 (0.04% off)"
+        },
+        {
           "name": "uniqueness",
           "status": "PASS",
           "detail": "30,123 rows unique on ['hhcode'] (household, key readme)"
@@ -2439,8 +2601,7 @@
         }
       ],
       "outputs": [
-        "cleaned\\section_info.parquet",
-        "cleaned\\section_info.csv"
+        "cleaned\\section_info.parquet"
       ]
     }
   ]

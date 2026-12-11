@@ -1,0 +1,35 @@
+# General pipeline settings. Edit freely; every key is optional (defaults live in src/config.py).
+
+# Columns that identify households / persons. Float-stored values are cast to nullable Int64.
+# A non-integer-valued entry in any of these is a hard error for that file (never silently rounded).
+id_columns: [prcode, hhno, hhcode, idc]
+
+# Structural keys of item / maternity / business files. Cast to Int64 when integer-valued;
+# if a column is not integer-valued it is left raw and a note is logged (no failure).
+secondary_integer_columns: [ino, itc, code, ind_code, sheetno]
+
+# 'quater' (sic) and 'quarter' both occur in the drop; the cleaned outputs use this name.
+quarter_canonical: quarter
+
+# Adds a derived boolean column `is_islamabad` (first digit of integer prcode == 6).
+add_islamabad_flag: true
+
+# For every sentinel->NA replacement, also add `<col>__sentinel` holding the original code
+# (so "98 = don't know" vs "99 = refused" is not lost). Set false to omit.
+sentinel_audit_columns: true
+
+# CSV copies are written only when rows <= this limit (Excel's row limit minus the header row).
+csv_row_limit: 1048575
+
+# Files treated as the weight file (matched on lower-cased file stem) and the weight column name.
+weight_file_stems: [weight]
+weight_column: weight
+
+# Stata extended-missing probe (.a-.z): read this many rows per file (null = all rows).
+extended_missing_probe_rows: 250000
+
+# Weighted-household total check (README section 8.4: ~40.1 million). Applies only to files whose
+# README household count equals full coverage and only when README expectations are active.
+weighted_households_total_approx: 40100000
+weighted_households_tolerance: 0.01
+full_coverage_households: 30123

@@ -9,3 +9,5 @@ plist_roster,s1aq51,99,"age 100 or greater (top code: a real age, NOT don't know
 plist_roster,s1aq52,0,unknown (questionnaire: write 00 for the unknown part),86803,ok
 plist_roster,s1aq53,0,unknown (questionnaire: write 00 for the unknown part),85256,ok
 plist_roster,s1aq54,0,unknown (questionnaire: write 00 for the unknown part),0,ok
+sec_04b_maternityhistory,s4bq08,98,child died (no roster id),4636,ok
+sec_04b_maternityhistory,s4bq08,99,child not a household member (no roster id),3631,ok

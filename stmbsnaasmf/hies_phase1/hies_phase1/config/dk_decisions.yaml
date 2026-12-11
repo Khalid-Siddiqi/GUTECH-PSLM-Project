@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------------------------------------
+# DECISIONS about don't-know-looking value labels that are NOT turned into missing.
+# Source: the file's own value labels (codebook_values.csv from the first real run) + questionnaires.
+# They are listed so qc/dk_label_candidates.csv shows "decided: ..." instead of "NOT configured (review)".
+# Reverse any decision by moving the (file, column, code) into config/sentinels.yaml.
+#
+#   keep_raw_category    "don't know" is ONE OPTION in a list of categories (who installed it? how far? ...).
+#                        Kept as its own category; recode to missing in Phase 2 if the analysis needs it.
+#   substantive_reason   the label states a real reason / answer ("don't know what internet is"): information.
+#   not_a_dk             not a respondent answer at all (e.g. interview outcome).
+# ---------------------------------------------------------------------------------------------
+decisions:
+  - {file: sec_03a_diarrhoea, column: s3aq09, codes: [6], decision: keep_raw_category, note: "distance bands 1-5, 6 = don't know"}
+  - {file: sec_03b_immunisation, column: s3bq051, codes: [10], decision: keep_raw_category, note: "place of last vaccination"}
+  - {file: sec_03b_immunisation, column: s3bq08, codes: [6], decision: keep_raw_category, note: "distance bands, 6 = don't know"}
+  - {file: sec_05m1_housingchar, column: s5m1q02, codes: [4], decision: keep_raw_category, note: "owner gender: male/female/jointly/dont know"}
+  - {file: sec_05m2_watersanitation, column: s5m2q02, codes: [5], decision: keep_raw_category, note: "who installed the water system"}
+  - {file: sec_05m2_watersanitation, column: s5m2q05, codes: [7], decision: keep_raw_category, note: "what is done to make water safer"}
+  - {file: sec_05m2_watersanitation, column: s5m2q12, codes: [6], decision: keep_raw_category, note: "septic tank emptying history"}
+  - {file: sec_05m2_watersanitation, column: s5m2q13, codes: [3], decision: keep_raw_category, note: "where contents were emptied: 'dont know where, by service provider'"}
+  - {file: sec_05m3_wastemanagment, column: s5m3q03, codes: [5], decision: keep_raw_category, note: "how often public bins are emptied"}
+  - {file: sec_02c_ict, column: s2cq147, codes: [7], decision: substantive_reason, note: "reason for not using the internet"}
+  - {file: sec_03b_immunisation, column: s3bq10, codes: [4, 5, 6], decision: substantive_reason, note: "reasons child was not immunized"}
+  - {file: sec_04e_decisionmaking, column: s4eq03, codes: [7], decision: substantive_reason, note: "reason for not seeking paid work"}
+  - {file: sec_1b_emp_income, column: s1bq14, codes: [4], decision: substantive_reason, note: "dont know about digital platforms: a real answer"}
+  - {file: section_info, column: fstatus, codes: [2, 3], decision: not_a_dk, note: "interview outcome: partially refused / refusal"}

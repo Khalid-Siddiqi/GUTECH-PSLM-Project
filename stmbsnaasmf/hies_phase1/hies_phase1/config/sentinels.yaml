@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------------------------
+# SENTINEL -> MISSING RULES  (scoped to an explicit (file, column) pair; never global)
+#
+#   file     lower-cased .dta file stem (e.g. sec_05m4_fies for sec_05m4_fies.dta)
+#   columns  explicit list of column names as they appear in the raw file
+#   codes    numeric codes that mean "don't know / refused / etc." in THESE columns only
+#
+# 98 / 99 mean different things in different columns (age, amounts, item codes, parent ids...).
+# Do NOT add a rule unless the questionnaire / README documents the code for that column.
+# Rules are only added where a document or the file's own value labels say the code is "don't know".
+# Every replacement keeps the original code in a `<col>__sentinel` column, so each rule is reversible.
+# DK codes NOT listed here are decided in config/dk_decisions.yaml (kept raw, with a reason).
+# Duplicate (file, column) pairs across rules are rejected at load time.
+# ---------------------------------------------------------------------------------------------
+sentinels:
+  - file: sec_05m4_fies
+    columns: [q1, q2, q3, q4, q5, q6, q7, q8]
+    codes: [98, 99]
+    label: "FIES yes/no items: 1=yes, 2=no, 98=don't know, 99=refused (questionnaire; README 4.5, 9.7, 9.13)"
+
+  # --- Added after the first real run (Dec 2026). EVIDENCE: the Stata value labels of these columns are
+  # "1=yes, 2=no, 3=dk" (a yes/no question with a DK option), or the field is a number where 99 is labelled "dk"
+  # (s3bq06 days since birth; s4dq14 months; 0 = "not yet" is a real value and is NOT touched).
+  # Caveat: a few of these may hide a few real answers (e.g. an actual 99 days); the audit column lets you undo that.
+  - file: sec_03b_immunisation
+    columns: [s3bq02]
+    codes: [3]
+    label: "has the child ever been immunized? 1=yes 2=no 3=dk"
+  - file: sec_03b_immunisation
+    columns: [s3bq06]
+    codes: [99]
+    label: "days after birth to first BCG: 99=dk"
+  - file: sec_03c_malaria
+    columns: [s3cq08, s3cq13]
+    codes: [3]
+    label: "hepatitis precautions / knows TB can be cured: 1=yes 2=no 3=dk"
+  - file: sec_04a_pregnancyhistory
+    columns: [s4aq03]
+    codes: [3]
+    label: "are you pregnant now? 1=yes 2=no 3=dk"
+  - file: sec_04c_familyplanning
+    columns: [s4cq09]
+    codes: [3]
+    label: "are the family planning services satisfactory? 1=yes 2=no 3=don't know"
+  - file: sec_04d_pre_post_natal
+    columns: [s4dq07]
+    codes: [3]
+    label: "tetanus injections before this pregnancy? 1=yes 2=no 3=dk"
+  - file: sec_04d_pre_post_natal
+    columns: [s4dq14]
+    codes: [99]
+    label: "age (months) started semi-solid foods: 0=not yet (real value, kept), 99=d.k"
+  - file: sec_05m2_watersanitation
+    columns: [s5m2q04, s5m2q06, s5m2q09]
+    codes: [3]
+    label: "yes/no questions on water safety, sufficiency, willingness to pay: 1=yes 2=no 3=don't know"
+
+# ---------------------------------------------------------------------------------------------
+# STRUCTURAL CODES  (documented, NOT replaced; counted in QC only: qc/structural_codes_counts.csv)
+# These carry information, so they are NOT "don't know" and stay raw. Source: roster page of the
+# Male/Female questionnaires (Section 1, columns 5, 7, 8, 9) + README 4.4.
+# ---------------------------------------------------------------------------------------------
+structural_codes:
+  - file: plist_roster
+    columns: [s1aq07]          # Q7 ID code of spouse: "if not in the roster write code 99" (98 is NOT documented here)
+    codes:
+      99: "spouse not in the roster"
+      98: "NOT documented for spouse (questionnaire gives only 99): investigate if non-zero"
+  - file: plist_roster
+    columns: [s1aq08, s1aq09]  # Q8/Q9 ID code of father / mother
+    codes:
+      98: "parent not alive"
+      99: "parent not in the roster (README: not in the household)"
+  - file: sec_04b_maternityhistory
+    columns: [s4bq08]          # "give id code of child from roster; if the child died write 98, if not a member of HH 99"
+    codes:
+      98: "child died (no roster id)"
+      99: "child not a household member (no roster id)"
+  - file: plist_roster
+    columns: [s1aq51]          # Q5 age in completed years: "write 99 for age 100 or greater"
+    codes:
+      99: "age 100 or greater (top code: a real age, NOT don't know)"
+  - file: plist_roster
+    columns: [s1aq52, s1aq53, s1aq54]   # day / month / year of birth: "write 00 ... whichever is not known"
+    codes:
+      0: "unknown (questionnaire: write 00 for the unknown part)"

@@ -1,4 +1,15 @@
 file,column,code,n_replaced,status,label
+sec_03b_immunisation,s3bq02,3,171,ok,has the child ever been immunized? 1=yes 2=no 3=dk
+sec_03b_immunisation,s3bq06,99,4120,ok,days after birth to first BCG: 99=dk
+sec_03c_malaria,s3cq08,3,62089,ok,hepatitis precautions / knows TB can be cured: 1=yes 2=no 3=dk
+sec_03c_malaria,s3cq13,3,43120,ok,hepatitis precautions / knows TB can be cured: 1=yes 2=no 3=dk
+sec_04a_pregnancyhistory,s4aq03,3,650,ok,are you pregnant now? 1=yes 2=no 3=dk
+sec_04c_familyplanning,s4cq09,3,178,ok,are the family planning services satisfactory? 1=yes 2=no 3=don't know
+sec_04d_pre_post_natal,s4dq07,3,448,ok,tetanus injections before this pregnancy? 1=yes 2=no 3=dk
+sec_04d_pre_post_natal,s4dq14,99,768,ok,"age (months) started semi-solid foods: 0=not yet (real value, kept), 99=d.k"
+sec_05m2_watersanitation,s5m2q04,3,170,ok,"yes/no questions on water safety, sufficiency, willingness to pay: 1=yes 2=no 3=don't know"
+sec_05m2_watersanitation,s5m2q06,3,194,ok,"yes/no questions on water safety, sufficiency, willingness to pay: 1=yes 2=no 3=don't know"
+sec_05m2_watersanitation,s5m2q09,3,1211,ok,"yes/no questions on water safety, sufficiency, willingness to pay: 1=yes 2=no 3=don't know"
 sec_05m4_fies,q1,98,105,ok,"FIES yes/no items: 1=yes, 2=no, 98=don't know, 99=refused (questionnaire; README 4.5, 9.7, 9.13)"
 sec_05m4_fies,q1,99,273,ok,"FIES yes/no items: 1=yes, 2=no, 98=don't know, 99=refused (questionnaire; README 4.5, 9.7, 9.13)"
 sec_05m4_fies,q2,98,122,ok,"FIES yes/no items: 1=yes, 2=no, 98=don't know, 99=refused (questionnaire; README 4.5, 9.7, 9.13)"

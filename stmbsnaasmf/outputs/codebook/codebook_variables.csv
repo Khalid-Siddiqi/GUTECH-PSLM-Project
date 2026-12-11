@@ -216,6 +216,8 @@ sec_03b_immunisation,s3bq10ot,s3bq10ot,5,str,,,stata
 sec_03b_immunisation,s3bq11,s3bq11,b,int8,id- code of the respondent,,stata
 sec_03b_immunisation,hhcode,hhcode,d,float64,,,stata
 sec_03b_immunisation,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_03b_immunisation,s3bq02__sentinel,s3bq02__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_03b_immunisation,s3bq06__sentinel,s3bq06__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
 sec_03c_malaria,prcode,prcode,l,int32,,,stata
 sec_03c_malaria,hhno,hhno,h,int16,,,stata
 sec_03c_malaria,idc,idc,b,int8,,,stata
@@ -265,6 +267,8 @@ sec_03c_malaria,s3cq128,s3cq128,b,float64,did know how does tb spread from one p
 sec_03c_malaria,s3cq13,s3cq13,b,float64,did know that tb can be cured?,s3cq13,stata
 sec_03c_malaria,hhcode,hhcode,d,float64,,,stata
 sec_03c_malaria,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_03c_malaria,s3cq08__sentinel,s3cq08__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_03c_malaria,s3cq13__sentinel,s3cq13__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
 sec_04a_pregnancyhistory,prcode,prcode,l,int32,,,stata
 sec_04a_pregnancyhistory,hhno,hhno,h,int16,,,stata
 sec_04a_pregnancyhistory,province,province,b,int8,,province,stata
@@ -291,6 +295,7 @@ sec_04a_pregnancyhistory,s4aq10,s4aq10,b,float64,"have you ever had any misscarr
 sec_04a_pregnancyhistory,s4aq11,s4aq11,b,float64,have you ever had any still births?how many in total?,,stata
 sec_04a_pregnancyhistory,hhcode,hhcode,d,float64,,,stata
 sec_04a_pregnancyhistory,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_04a_pregnancyhistory,s4aq03__sentinel,s4aq03__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
 sec_04b_maternityhistory,prcode,prcode,l,int32,,,stata
 sec_04b_maternityhistory,hhno,hhno,h,int16,,,stata
 sec_04b_maternityhistory,idc,idc,b,int8,,,stata
@@ -361,6 +366,7 @@ sec_04c_familyplanning,s4cq10oth,s4cq10oth,b,float64,,,stata
 sec_04c_familyplanning,s4cq11,s4cq11,b,float64,(for non-users of modern methods only) do you know any place to obtain family pl,s4cq11,stata
 sec_04c_familyplanning,hhcode,hhcode,d,float64,,,stata
 sec_04c_familyplanning,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_04c_familyplanning,s4cq09__sentinel,s4cq09__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
 sec_04d_pre_post_natal,prcode,prcode,l,int32,,,stata
 sec_04d_pre_post_natal,hhno,hhno,h,int16,,,stata
 sec_04d_pre_post_natal,idc,idc,b,int8,,,stata
@@ -390,6 +396,8 @@ sec_04d_pre_post_natal,s4dq13,s4dq13,b,float64,did you breast feed your last chi
 sec_04d_pre_post_natal,s4dq14,s4dq14,b,float64,at what age did you start feeding your child semi-solid foods?,s4dq14,stata
 sec_04d_pre_post_natal,hhcode,hhcode,d,float64,,,stata
 sec_04d_pre_post_natal,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_04d_pre_post_natal,s4dq07__sentinel,s4dq07__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_04d_pre_post_natal,s4dq14__sentinel,s4dq14__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
 sec_04e_decisionmaking,prcode,prcode,l,int32,,,stata
 sec_04e_decisionmaking,hhno,hhno,h,int16,,,stata
 sec_04e_decisionmaking,province,province,b,int8,,province,stata
@@ -516,6 +524,9 @@ sec_05m2_watersanitation,s5m2q17b,s5m2q17b,b,int8,do you have following faciliti
 sec_05m2_watersanitation,s5m2q18,s5m2q18,b,int8,do you use soap or hand-wash for hand washing before and after meal or using toi,s5m2q18,stata
 sec_05m2_watersanitation,hhcode,hhcode,d,float64,,,stata
 sec_05m2_watersanitation,is_islamabad,is_islamabad,,,derived by pipeline: first digit of integer prcode == 6,,derived_by_pipeline
+sec_05m2_watersanitation,s5m2q04__sentinel,s5m2q04__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m2_watersanitation,s5m2q06__sentinel,s5m2q06__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
+sec_05m2_watersanitation,s5m2q09__sentinel,s5m2q09__sentinel,,,derived by pipeline: original sentinel code where the value was set to NA,,derived_by_pipeline
 sec_05m3_wastemanagment,prcode,prcode,l,int32,,,stata
 sec_05m3_wastemanagment,hhno,hhno,h,int16,,,stata
 sec_05m3_wastemanagment,province,province,b,int8,,province,stata
