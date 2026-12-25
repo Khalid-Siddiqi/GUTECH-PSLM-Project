@@ -276,7 +276,7 @@ put("gbcAccSd", np.std(accs, ddof=1), "{:.2f}"); put("gbcKappaSd", np.std(kaps, 
 # ================================================================== 2. market sizing: shares, not labels
 # national shares: classify-and-count (CC) against probability averaging (PA)
 tex = [r"\begin{tabular}{@{}lrrrrr@{}}", r"\toprule",
-       r"& & \multicolumn{2}{c}{Gradient boosting} & \multicolumn{2}{c}{OLS proxy means test} \\",
+       r"& & \multicolumn{2}{c}{Gradient boosting} & \multicolumn{2}{c}{OLS PMT} \\",
        r"\cmidrule(lr){3-4}\cmidrule(l){5-6}", r"Segment & Survey & CC & PA & CC & PA \\", r"\midrule"]
 for k in K:
     true = share(CLS == k)

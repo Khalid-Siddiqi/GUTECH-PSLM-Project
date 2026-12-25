@@ -1,9 +1,9 @@
-# Experiment 9: the hierarchy of durable goods ownership (journal paper)
+# Experiment 9: the hierarchy of durable goods ownership
 
 **Paper:** [`paper/main.pdf`](paper/main.pdf), *The Hierarchy of Durable Goods Ownership in Pakistan: A Mokken Scale Analysis of HIES 2024-25*, by Khalid Khurshid Siddiqui (sole author).
-- Journal manuscript: single column, author-year references, 13 pages.
+- Format: ICLBM proceedings style like the GCMIB paper (IEEE two-column conference layout, numbered references), 7 pages. The single-column journal version (author-year references) is kept as `paper/main_journal.tex` / `main_journal.pdf`.
 - 28 references, each checked against Crossref or the issuing body.
-- Possible journals: *Journal of Consumer Behaviour*, *International Journal of Consumer Studies*, *Journal of Consumer Marketing*. Change the class and reference style to the journal's template before submitting.
+- Possible journals: *Journal of Consumer Behaviour*, *International Journal of Consumer Studies*, *Journal of Consumer Marketing*. For a journal, start from `main_journal.tex`.
 
 **Unit:** the household. Every share and every scaling coefficient is weighted by the household weight. **Money:** 2023 PPP dollars, $1 = Rs 67.96.
 

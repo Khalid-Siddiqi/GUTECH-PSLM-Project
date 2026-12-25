@@ -1,36 +1,34 @@
 % Identifying consumption-based household segments without consumption data (HIES 2024-25).
-% Journal manuscript (single column, author-year references). Adapt the class and the reference style to the target
-% journal's template before submission.
+% Format: ICLBM proceedings style (IEEE two-column conference layout, numbered references), as for the GCMIB paper in
+% ../../7_gcmib_paper. The single-column journal version is kept as main_journal.tex.
 %
 % Build:  pdflatex main && bibtex main && pdflatex main && pdflatex main
 % Every number comes from numbers.tex and the tab_*.tex files written by ../analysis.py. Do not type numbers by hand.
 
-\documentclass[11pt,a4paper]{article}
-\usepackage[margin=2.5cm]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage{mathptmx}
-\usepackage{graphicx,booktabs,amsmath,setspace,caption}
-\usepackage[round,authoryear]{natbib}
+\documentclass[conference,a4paper,10pt]{IEEEtran}
+\usepackage{cite}
+\usepackage{graphicx,booktabs,amsmath}
 \usepackage[hidelinks]{hyperref}
 \usepackage{url}
 \graphicspath{{../figures/}}
-\captionsetup{font=small,labelfont=bf}
-\setstretch{1.15}
-\bibliographystyle{apalike}
+\renewcommand{\IEEEkeywordsname}{Keywords}
 
 \input{numbers}
 \newcommand{\V}[1]{\csname n@#1\endcsname}   % a number computed by analysis.py
 
-\title{\textbf{Identifying Consumption-Based Household Segments without Consumption Data:\\Machine Learning, Proxy
-Means Tests and Market Sizing in Pakistan}}
-\author{Khalid Khurshid Siddiqui\thanks{Al-Ghazali University, Karachi, Pakistan. E-mail: khalid.siddiqui@agu.edu.pk}}
-\date{}
-
 \begin{document}
+
+\title{IDENTIFYING CONSUMPTION-BASED HOUSEHOLD SEGMENTS WITHOUT CONSUMPTION DATA: MACHINE LEARNING, PROXY MEANS TESTS
+AND MARKET SIZING IN PAKISTAN}
+
+\author{\IEEEauthorblockN{KHALID KHURSHID SIDDIQUI}
+\IEEEauthorblockA{Al-Ghazali University, Karachi, Pakistan\\
+E-mail: khalid.siddiqui@agu.edu.pk}}
+
 \maketitle
 
 \begin{abstract}
-\noindent Segmenting households by consumption requires a full expenditure survey, which market research and customer
+Segmenting households by consumption requires a full expenditure survey, which market research and customer
 databases rarely have. This paper asks how well five consumption segments, defined by the World Bank's international
 poverty lines, can be recovered from a short list of questions that any survey can ask. Using the Household Integrated
 Economic Survey 2024--25 for Pakistan (\V{nsample} households), seven methods were compared, from a proxy means test
@@ -45,72 +43,97 @@ points for province-by-area averages. A set of \V{budNinetyFive} questions recov
 eight-question screener chosen in advance came close to the best eight. Models trained without a province lost
 \V{trDropMin}--\V{trDropMax} points of accuracy there. The results give marketers a tested procedure for sizing
 consumption segments from short surveys, and a warning against counting predicted labels.
-
-\medskip\noindent\textbf{Keywords:} market segmentation; market sizing; proxy means test; machine learning;
-quantification; household survey; Pakistan
 \end{abstract}
+
+\begin{IEEEkeywords}
+Machine Learning, Market Segmentation, Market Sizing, Pakistan, Proxy Means Test.
+\end{IEEEkeywords}
+
 
 % =====================================================================================================================
 \section{Introduction}
 
 Consumption is one of the most useful bases for segmenting a consumer market in a developing economy. It measures what
 a household can spend, it is less subject to under-reporting than income, and it maps directly onto the poverty and
-middle-class lines that governments, development agencies and firms already use \citep{banerjee2008,kamakura2013}. A
+middle-class lines that governments, development agencies and firms already use \cite{banerjee2008,kamakura2013}. A
 segmentation based on consumption tells a firm how many households can afford a product, where they are and how their
-budgets are spent \citep{wedel2000,dolnicar2018}.
+budgets are spent \cite{wedel2000,dolnicar2018}.
 
 The difficulty is measurement. Consumption is known only from household budget surveys such as Pakistan's Household
 Integrated Economic Survey (HIES), whose expenditure modules list hundreds of items and take hours to administer
-\citep{deaton1997}. A market research survey, a retailer's loyalty database or a lender's application form records a
+\cite{deaton1997}. A market research survey, a retailer's loyalty database or a lender's application form records a
 handful of facts about a household: its size, where it lives, the education of its members and a few of the goods it
 owns. A firm that wants to know which consumption segment a customer belongs to, or how large each segment is in a
 district, must infer consumption from these facts.
-
-Two literatures address this problem. In development economics, proxy means tests predict a household's consumption
-from observable characteristics with a regression fitted on a budget survey, and use the prediction to target social
-transfers \citep{grosh1995,brown2018}. Machine learning has improved these predictions \citep{mcbride2018} and has
-extended them to mobile phone records \citep{blumenstock2015} and satellite images \citep{jean2016}. In small-area
-estimation, models fitted on a survey are applied to census records to map poverty \citep{elbers2003}.
 
 A marketer's problem differs from a targeting agency's in four ways, and each shapes how a method should be judged.
 First, the target is ordinal and has five classes, not a binary poverty flag. Second, a marketer often needs the size
 of a segment rather than the label of each household. Estimating class shares is a distinct task, known in machine
 learning as quantification, and a classifier that labels households well can still estimate shares badly
-\citep{forman2008,gonzalez2017}. Third, every question in a screening survey has a cost, so the number of questions
+\cite{forman2008,gonzalez2017}. Third, every question in a screening survey has a cost, so the number of questions
 matters. Fourth, a model built on data from one region is often applied in another.
 
 This paper evaluates methods for recovering consumption segments from short surveys against these four requirements,
 using HIES 2024--25 for Pakistan. It asks: (i) which method assigns households to segments most accurately; (ii) how
 segment shares should be estimated, nationally and for small areas; (iii) how many questions are needed; and (iv) how
-well a model transfers to a province it has not seen. A companion paper \citep{siddiqui2027} sizes Pakistan's segments
+well a model transfers to a province it has not seen. A companion paper \cite{siddiqui2027} sizes Pakistan's segments
 from the full consumption data and reports one gradient-boosting classifier as a side result. The present paper
 compares methods, estimators of shares, question budgets and transfer, and does not repeat the companion paper's
 market sizing.
 
 % =====================================================================================================================
-\section{Data and segments}
+\section{Literature Review}
 
-HIES 2024--25 was fielded by the Pakistan Bureau of Statistics in all four provinces and Islamabad \citep{pbs2025}. The
+\subsection{Consumption Segments}
+Segmentation bases are judged by whether the segments they produce are identifiable, substantial, accessible and
+responsive \cite{wedel2000}. Consumption-based segments are substantial and responsive, because they measure purchasing
+power directly, but they are hard to identify without an expenditure survey. In emerging markets, socio-economic
+classifications based on ownership of durable goods and the education of the household head are a common substitute
+\cite{kamakura2013}.
+
+\subsection{Proxy Means Tests and Poverty Prediction}
+In development economics, proxy means tests predict a household's consumption
+from observable characteristics with a regression fitted on a budget survey, and use the prediction to target social
+transfers \cite{grosh1995,brown2018}. Machine learning has improved these predictions \cite{mcbride2018} and has
+extended them to mobile phone records \cite{blumenstock2015} and satellite images \cite{jean2016}. In small-area
+estimation, models fitted on a survey are applied to census records to map poverty \cite{elbers2003}.
+
+\subsection{Quantification}
+Estimating how many members of a population belong to each class is known in machine learning as quantification.
+Forman \cite{forman2008} showed that counting a classifier's predicted labels gives biased class shares, and proposed
+adjusted estimators; Bella et al.\ \cite{bella2010} proposed averaging the predicted class probabilities instead, and
+Gonz\'alez et al.\ \cite{gonzalez2017} review the methods. Saerens et al.\ \cite{saerens2002} showed how a classifier's
+probabilities can be adjusted when class shares in a new population differ from those in the training data. These
+methods have been little used in market sizing.
+
+% =====================================================================================================================
+\section{Methodology}
+
+\subsection{Data and Segments}
+HIES 2024--25 was fielded by the Pakistan Bureau of Statistics in all four provinces and Islamabad \cite{pbs2025}. The
 public file holds \V{nsample} households in \V{nPsu} primary sampling units (PSUs) and \V{nArea} strata
 (\V{nAreaRural} rural districts and \V{nAreaUrban} urban divisions); the household weights expand the sample to
 \V{hhM} million households. The household is the unit of analysis throughout, and every model, metric and share is
 weighted by the household weight.
 
 \textit{Segments.} Monthly consumption per person, including imputed rent, own production and in-kind receipts, was
-converted to 2023 purchasing power parity (PPP) dollars at Rs~\V{rate} per dollar \citep{wdi}. Households were
+converted to 2023 purchasing power parity (PPP) dollars at Rs~\V{rate} per dollar \cite{wdi}. Households were
 classified with the World Bank's international poverty lines of \$3.00, \$4.20 and \$8.30 a day and a fourth line of
-\$28 \citep{wb2025lines}, expressed in 2021 PPP dollars and carried to 2023 prices (\$\V{lineA}, \$\V{lineB},
+\$28 \cite{wb2025lines}, expressed in 2021 PPP dollars and carried to 2023 prices (\$\V{lineA}, \$\V{lineB},
 \$\V{lineC} and \$\V{lineD}). The five segments and their shares of households are: extreme poor (\V{hh1}\%), poor
 (\V{hh2}\%), vulnerable (\V{hh3}\%), middle class (\V{hh4}\%) and affluent (\V{hh5}\%). The segment structure is the
-same as in \citet{siddiqui2027}.
+same as in Siddiqui and Ghani \cite{siddiqui2027}.
 
 \textit{Questions.} The predictors were restricted to facts a short survey can collect in a few minutes without asking
 about money spent. Table~\ref{tab:questions} lists the \V{nQuestions} questions, which give \V{nCols} model columns
 (province is one question with four indicators). Durable goods are counted as owned if any member owns one.
 
 \begin{table}[t]
-\centering\small
-\caption{The \V{nQuestions} screening questions.}\label{tab:questions}
+\centering
+\caption{The \V{nQuestions} Screening Questions}
+\label{tab:questions}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \begin{tabular}{@{}lp{0.72\linewidth}@{}}
 \toprule
 Group & Questions \\
@@ -127,9 +150,6 @@ or computer; air conditioner; car \\
 \end{tabular}
 \end{table}
 
-% =====================================================================================================================
-\section{Methods}
-
 \subsection{Models}
 
 Seven methods and a baseline were compared. The baseline assigns every household to the largest segment
@@ -137,19 +157,19 @@ Seven methods and a baseline were compared. The baseline assigns every household
 \begin{itemize}\setlength\itemsep{0pt}
 \item \textit{$k$-nearest neighbours} on standardised predictors, with $k$ = 51;
 \item \textit{multinomial logit} with an L2 penalty;
-\item \textit{ordered logit} \citep{mccullagh1980}, which respects the order of the segments, fitted by weighted
+\item \textit{ordered logit} \cite{mccullagh1980}, which respects the order of the segments, fitted by weighted
 maximum likelihood;
 \item \textit{an OLS proxy means test}: a weighted regression of log consumption per person on the predictors, the
-standard proxy means test \citep{grosh1995}. A household's segment is its predicted log consumption cut at the lines;
+standard proxy means test \cite{grosh1995}. A household's segment is its predicted log consumption cut at the lines;
 its segment probabilities assume a normal residual with the training-sample residual variance;
-\item \textit{random forest} \citep{breiman2001} with 300 trees and at least ten households per leaf;
+\item \textit{random forest} \cite{breiman2001} with 300 trees and at least ten households per leaf;
 \item \textit{gradient-boosting regression} of log consumption, with segments and probabilities formed as for the
 proxy means test;
 \item \textit{gradient-boosting classification} of the five segments.
 \end{itemize}
-Both boosting models use histogram-based gradient boosting \citep{friedman2001,ke2017} with 400 iterations, a learning
+Both boosting models use histogram-based gradient boosting \cite{friedman2001,ke2017} with 400 iterations, a learning
 rate of 0.05, 31 leaves per tree and an L2 penalty of 1. All models were fitted with scikit-learn
-\citep{pedregosa2011}, and all except the nearest-neighbour model use the household weights as sample weights.
+\cite{pedregosa2011}, and all except the nearest-neighbour model use the household weights as sample weights.
 Hyperparameters were set in advance and not tuned on the test folds.
 
 \subsection{Validation}
@@ -157,22 +177,22 @@ Hyperparameters were set in advance and not tuned on the test folds.
 Households in the same PSU live in the same village or city block and resemble each other, so a random split of
 households lets a model learn a neighbourhood from some of its households and then be tested on the others. All
 results are therefore out-of-fold predictions from five folds in which whole PSUs are held out together, stratified by
-segment \citep{roberts2017}. Each household is predicted once, by a model that saw no household from its PSU. The main
+segment \cite{roberts2017}. Each household is predicted once, by a model that saw no household from its PSU. The main
 model was refitted with three further random fold assignments to measure the stability of the results.
 
-\subsection{Classification metrics}
+\subsection{Classification Metrics}
 
 Accuracy is the share of households assigned to their true segment. Because the segments are ordered and unequal in
 size, five further measures are reported: Cohen's $\kappa$, which corrects accuracy for chance agreement;
-quadratic-weighted $\kappa$ (QWK), which gives partial credit for near misses \citep{cohen1968}; the mean absolute
+quadratic-weighted $\kappa$ (QWK), which gives partial credit for near misses \cite{cohen1968}; the mean absolute
 error in segment steps; the share of households placed within one segment of the truth; and recall for each segment.
 For two target groups, households in the middle class or above and households below the lower-middle-income line
 (\$\V{lineB} a day), the inclusion error (the share of households flagged as targets that are not) and the exclusion
-error (the share of true targets that are missed) are also reported, as in the targeting literature \citep{brown2018}.
+error (the share of true targets that are missed) are also reported, as in the targeting literature \cite{brown2018}.
 
-\subsection{Estimating segment shares}
+\subsection{Estimating Segment Shares}
 
-A segment's share in a population can be estimated from a classifier in two ways \citep{forman2008,bella2010}.
+A segment's share in a population can be estimated from a classifier in two ways \cite{forman2008,bella2010}.
 \textit{Classify and count} (CC) assigns each household its most probable segment and counts the labels.
 \textit{Probability averaging} (PA) averages each household's predicted probability of belonging to the segment. When
 the probabilities are well calibrated, PA is unbiased for the share, while CC is biased toward the segments a
@@ -187,18 +207,18 @@ stratum are in the training data. The survey's own stratum shares are also estim
 are addressed below: the second by comparing the error with the sampling error of the survey shares, the first by the
 transfer test.
 
-\subsection{Question budget}
+\subsection{Question Budget}
 
 To find how many questions are needed, questions were ranked inside each training fold, so that the test fold played
 no part in choosing them. In each fold, a gradient-boosting classifier was fitted on three-quarters of the training
 PSUs and each question was scored by the fall in accuracy on the remaining quarter when its values were randomly
-permuted \citep{breiman2001}. The model was then refitted on the full training fold with the top $q$ questions and
+permuted \cite{breiman2001}. The model was then refitted on the full training fold with the top $q$ questions and
 scored on the test fold, for $q$ from 1 to \V{budAll}. As a practical comparison, an eight-question screener was chosen
 in advance, before looking at the data, from questions that a market research interviewer can ask in under a minute:
 household size, urban or rural, province, the head's education, and ownership of a refrigerator, washing machine, air
 conditioner and car.
 
-\subsection{Transfer to an unseen province}
+\subsection{Transfer to an Unseen Province}
 
 To mimic applying a model to a region without training data, each province in turn (with Islamabad grouped with
 Punjab) was held out, the gradient-boosting classifier was fitted on the other provinces without province indicators,
@@ -208,21 +228,23 @@ out-of-fold results from the main model, which had seen other PSUs from that pro
 % =====================================================================================================================
 \section{Results}
 
-\subsection{Which method classifies best?}
+\subsection{Classification Accuracy}
 
 Table~\ref{tab:methods} compares the methods. Assigning every household to the largest segment is correct for
 \V{constacc}\% of households and within one segment for \V{constwithinOne}\%, because most households are close to the
 vulnerable segment. Any useful method must beat these baselines by a clear margin.
 
-\begin{table}[t]
-\centering\small
-\caption{Out-of-fold classification of the five consumption segments.}\label{tab:methods}
-{\footnotesize\setlength{\tabcolsep}{4pt}\input{tab_methods}}
-\par\smallskip\parbox{0.95\linewidth}{\footnotesize Notes: All predictions are out-of-fold, with five folds formed by
-primary sampling unit. All measures are weighted by the household weight. QWK = quadratic-weighted $\kappa$; MAE =
-mean absolute error in segment steps; Within 1 = share placed in the true segment or a neighbouring one. Recall for
-the vulnerable segment is in the replication files.}
-\end{table}
+\begin{table*}[t]
+\centering
+\caption{Out-of-Fold Classification of the Five Consumption Segments}
+\label{tab:methods}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tab_methods}
+
+\vspace{3pt}
+Note: All predictions are out-of-fold, with five folds formed by primary sampling unit. All measures are weighted by the household weight. QWK = quadratic-weighted $\kappa$; MAE = mean absolute error in segment steps; Within 1 = share placed in the true segment or a neighbouring one. Recall for the vulnerable segment is in the replication files.
+\end{table*}
 
 The two gradient-boosting models perform best. The regression version, which predicts log consumption and cuts it at
 the lines, assigns \V{gbracc}\% of households correctly ($\kappa$ = \V{gbrkappa}, QWK = \V{gbrqwk}) and places
@@ -235,7 +257,7 @@ assignments the classifier's accuracy varied with a standard deviation of \V{gbc
 The OLS proxy means test is correct for \V{olsacc}\% of households ($\kappa$ = \V{olskappa}). Its predicted log
 consumption explains \V{rTwoOls} of the variance of actual log consumption, against \V{rTwoGbr} for gradient boosting.
 The gain from boosting over the linear models is real but modest, a few points of accuracy, which agrees
-with earlier comparisons of machine learning and proxy means tests \citep{mcbride2018}. The proxy means test's main
+with earlier comparisons of machine learning and proxy means tests \cite{mcbride2018}. The proxy means test's main
 weakness is at the top: it identifies only \V{olsrecFive}\% of affluent households, because a linear model pulls
 extreme predictions toward the mean. The random forest shares this weakness (\V{rfrecFive}\%), and the
 nearest-neighbour model is the weakest overall (\V{knnacc}\%).
@@ -244,25 +266,29 @@ Two segments are hard for every method. The poor segment, which lies between two
 \$\V{lineB} a day apart, is recalled at no more than \V{gbrrecTwo}\%. The affluent segment, \V{hh5}\% of households,
 is recalled at no more than \V{gbrrecFive}\%. Most errors are near misses: even the weakest method places \V{knnwithinOne}\% of households within one segment.
 
-\subsection{Targeting errors}
+\subsection{Targeting Errors}
 
 Table~\ref{tab:targeting} shows how well each method picks out two target groups. For middle-class and affluent households, between one in five and one in four of the households that a model flags are not in the target group, whatever the method (inclusion
 errors of \V{rfmcpincl}--\V{olsmcpincl}\%). The methods differ mainly in how many targets they miss: gradient-boosting
 regression misses \V{gbrmcpexcl}\% of middle-class and affluent households and the nearest-neighbour model
 \V{knnmcpexcl}\%. The pattern is the same for households below the lower-middle-income line, where gradient-boosting
 regression misses \V{gbrpovexcl}\% and the multinomial logit \V{logitpovexcl}\%. Errors of this size are common in
-proxy means tests \citep{brown2018}: a model built on observable characteristics can rank households, but it cannot
+proxy means tests \cite{brown2018}: a model built on observable characteristics can rank households, but it cannot
 classify each one with certainty.
 
 \begin{table}[t]
-\centering\small
-\caption{Targeting errors (\% of households).}\label{tab:targeting}
+\centering
+\caption{Targeting Errors (\% of Households)}
+\label{tab:targeting}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \input{tab_targeting}
-\par\smallskip\parbox{0.8\linewidth}{\footnotesize Notes: Inclusion error = share of households flagged as targets
-that are not targets. Exclusion error = share of targets not flagged. LMIC line = \$\V{lineB} a day (2023 PPP).}
+
+\vspace{3pt}
+Note: Inclusion error = share of households flagged as targets that are not targets. Exclusion error = share of targets not flagged. LMIC line = \$\V{lineB} a day (2023 PPP).
 \end{table}
 
-\subsection{Estimating segment shares}
+\subsection{National Segment Shares}
 
 For market sizing, the more important question is whether a model can estimate how many households are in each
 segment. Table~\ref{tab:national} compares the two estimators nationally. Classify and count fails badly. The
@@ -273,12 +299,15 @@ test. The reason is structural: when a household's true segment is uncertain, it
 the large middle one, so counting labels moves households toward it.
 
 \begin{table}[t]
-\centering\small
-\caption{National segment shares estimated by classify and count (CC) and probability averaging (PA), \% of
-households.}\label{tab:national}
+\centering
+\caption{National Segment Shares by Classify and Count (CC) and Probability Averaging (PA), \% of Households}
+\label{tab:national}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \input{tab_national}
-\par\smallskip\parbox{0.8\linewidth}{\footnotesize Notes: Survey = share computed from measured consumption. All
-predictions are out-of-fold.}
+
+\vspace{3pt}
+Note: Survey = share computed from measured consumption. PMT = proxy means test. All predictions are out-of-fold.
 \end{table}
 
 Probability averaging removes this bias. With gradient boosting, every national segment share is within
@@ -288,7 +317,7 @@ calibrated, because they rest on the assumption of a normal residual, and its la
 averaging is \V{paOlsMaxErr} points. A good estimator of shares thus matters more than a better classifier: the
 proxy means test with probability averaging estimates shares better than gradient boosting with classify and count.
 
-\subsection{Segment shares for small areas}
+\subsection{Segment Shares for Small Areas}
 
 The share of households in the middle class or above ranges across the \V{nArea} strata from \V{areaMcpMin}\% to
 \V{areaMcpMax}\%, and the median stratum has \V{areaNMed} sample households. Table~\ref{tab:area} and
@@ -301,17 +330,20 @@ again underestimates the share (mean error \V{areaBiasccgbc} points), for the sa
 lower-middle-income line, the error of probability averaging is \V{areaMaeAbove} points (correlation \V{areaRAbove}).
 
 \begin{table}[t]
-\centering\small
-\caption{Estimating the share of households in the middle class or above in each of \V{nArea} strata.}\label{tab:area}
+\centering
+\caption{Share of Households in the Middle Class or Above in Each of \V{nArea} Strata}
+\label{tab:area}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \input{tab_area}
-\par\smallskip\parbox{0.85\linewidth}{\footnotesize Notes: MAE = mean absolute error against the survey's stratum
-share, weighted by sample size; Mean error = average of estimate minus survey share; $r$ = correlation across strata.
-CC = classify and count; PA = probability averaging.}
+
+\vspace{3pt}
+Note: MAE = mean absolute error against the survey's stratum share, weighted by sample size; Mean error = average of estimate minus survey share; $r$ = correlation across strata. CC = classify and count; PA = probability averaging.
 \end{table}
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.55\linewidth]{fig2_area_shares}
+\includegraphics[width=0.85\columnwidth]{fig2_area_shares}
 \caption{Share of households in the middle class or above in each stratum: survey estimate against gradient boosting
 with probability averaging. Marker size is proportional to the stratum's sample size. The dashed line marks
 equality.}\label{fig:area}
@@ -322,7 +354,7 @@ estimates from a median of \V{areaNMed} households: even under simple random sam
 \V{areaSeDirect} points, and clustering within PSUs makes it larger. A mean absolute error of \V{areaMaepagbc} points
 is therefore not far above the noise in the survey shares themselves.
 
-\subsection{How many questions are needed?}
+\subsection{Number of Questions}
 
 Figure~\ref{fig:budget} shows how agreement grows with the number of questions. One question gives almost no
 information ($\kappa$ = \V{budKappa1}). Two questions raise $\kappa$ to \V{budKappa2}, five to \V{budKappa5} and eight
@@ -331,7 +363,7 @@ to \V{budKappa8}, which is \V{budShareEight}\% of the agreement of all \V{budAll
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.75\linewidth]{fig1_question_budget}
+\includegraphics[width=\columnwidth]{fig1_question_budget}
 \caption{Out-of-fold agreement ($\kappa$) by the number of questions, with questions ranked inside each training fold.
 The square marks an eight-question screener chosen before looking at the data.}\label{fig:budget}
 \end{figure}
@@ -341,7 +373,7 @@ and \V{apWithin}\% within one segment, close to the best eight questions chosen 
 $\kappa$ = \V{budKappa8}). A screener built on common sense, with household size, location, the head's education and
 four durable goods, captures most of what the data can offer.
 
-\subsection{Transfer to an unseen province}
+\subsection{Transfer to an Unseen Province}
 
 Table~\ref{tab:transfer} shows the results when a province is left out of training. Accuracy in the held-out province
 falls by \V{trDropMin} to \V{trDropMax} points compared with a model that had seen the province. The estimated share
@@ -350,20 +382,22 @@ in every province. The largest error is in Sindh, where the estimate is too low 
 households in a new province almost as well, but its share estimates can be off by a few points because the
 relationship between the questions and consumption differs between provinces.
 
-\begin{table}[t]
-\centering\small
-\caption{Transfer to a province not used in training (gradient-boosting classifier).}\label{tab:transfer}
+\begin{table*}[t]
+\centering
+\caption{Transfer to a Province Not Used in Training (Gradient-Boosting Classifier)}
+\label{tab:transfer}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
 \input{tab_transfer}
-\par\smallskip\parbox{0.92\linewidth}{\footnotesize Notes: Seen = out-of-fold results of the main model, which was
-trained on other PSUs of the same province. Unseen = model trained on the other provinces only, without province
-indicators. \% MC+ = share of households in the middle class or above: survey value and probability-averaged estimate
-of the unseen model.}
-\end{table}
+
+\vspace{3pt}
+Note: Seen = out-of-fold results of the main model, which was trained on other PSUs of the same province. Unseen = model trained on the other provinces only, without province indicators. \% MC+ = share of households in the middle class or above: survey value and probability-averaged estimate of the unseen model.
+\end{table*}
 
 % =====================================================================================================================
-\section{Discussion}
+\section{Discussion and Implications}
 
-\subsection{Recommendations for practice}
+\subsection{Managerial Implications}
 
 The results lead to five recommendations for marketers and researchers who need consumption segments without
 consumption data.
@@ -371,7 +405,7 @@ consumption data.
 \textit{Average probabilities; do not count labels.} The largest error in sizing segments did not come from the
 choice of model but from the way predictions were aggregated. Counting predicted labels moved about one household in
 ten into the middle segment. Averaging calibrated probabilities removed this bias nationally and in small areas. This
-is a known result in the quantification literature \citep{forman2008,bella2010,gonzalez2017} but appears to be
+is a known result in the quantification literature \cite{forman2008,bella2010,gonzalez2017} but appears to be
 largely ignored in market sizing.
 
 \textit{Use gradient boosting, but do not expect miracles.} Boosting beats a linear proxy means test by a few points
@@ -388,9 +422,9 @@ most information.
 
 \textit{Re-calibrate when moving to a new region.} A model transfers well across provinces as a classifier, but the
 share estimates can drift by a few points. Where a small calibration sample with measured consumption is available,
-the predicted probabilities can be adjusted to the new region's segment shares \citep{saerens2002}.
+the predicted probabilities can be adjusted to the new region's segment shares \cite{saerens2002}.
 
-\subsection{Limitations}
+\subsection{Limitations and Future Research}
 
 The models were trained and tested on the same survey, with folds formed by PSU. Real screening surveys have their
 own measurement errors: a respondent may report household size or ownership differently in a five-minute interview
@@ -412,6 +446,7 @@ questions captures most of the available information, and a model trained in one
 another with a small loss. For marketers in economies where expenditure surveys are rare and expensive, these results
 offer a tested and inexpensive route from a short questionnaire to a consumption-based market segmentation.
 
+\bibliographystyle{IEEEtran}
 \bibliography{refs}
 
 \end{document}

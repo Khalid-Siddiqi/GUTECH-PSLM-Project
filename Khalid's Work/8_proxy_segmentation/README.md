@@ -1,9 +1,9 @@
 # Experiment 8: consumption segments without consumption data (methods paper)
 
 **Paper:** [`paper/main.pdf`](paper/main.pdf), *Identifying Consumption-Based Household Segments without Consumption Data: Machine Learning, Proxy Means Tests and Market Sizing in Pakistan*, by Khalid Khurshid Siddiqui (sole author).
-- Format: journal manuscript, single column, author-year references, 11 pages. 26 references, each checked against Crossref or the issuing body.
+- Format: ICLBM proceedings style like the GCMIB paper (IEEE two-column conference layout, numbered references), 7 pages. The single-column journal version (author-year references) is kept as `paper/main_journal.tex` / `main_journal.pdf`. 26 references, each checked against Crossref or the issuing body.
 - Possible journals: *Journal of Marketing Analytics*, *International Journal of Market Research*, *Journal of Business Research*.
-- Before submitting, change the class and reference style to the journal's template.
+- For a journal, start from `main_journal.tex` and change it to the journal's template.
 
 **Unit:** the household. Every model, metric and share is weighted by the household weight. **Money:** 2023 PPP dollars, $1 = Rs 67.96. **Segments:** the World Bank lines, as in Experiment 7.
 

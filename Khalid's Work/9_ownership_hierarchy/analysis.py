@@ -270,8 +270,8 @@ tab = pd.DataFrame({"item": MAIN, "own": [prev_all[m] for m in MAIN], "Hi": Hi, 
                     "own_rural": [share(ITEM[m], ~URB) for m in MAIN], "own_urban": [share(ITEM[m], URB) for m in MAIN]})
 tab.to_csv(TAB / "main_scale.csv", index=False)
 tex = [r"\begin{tabular}{@{}rlrrrrrr@{}}", r"\toprule",
-       r"& & \multicolumn{3}{c}{\% of households owning} & & & \\", r"\cmidrule(lr){3-5}",
-       r"Rank & Item & All & Urban & Rural & $H_i$ & SE & \% if previous \\", r"\midrule"]
+       r"& & \multicolumn{3}{c}{\% owning} & & & \\", r"\cmidrule(lr){3-5}",
+       r"Rank & Item & All & Urban & Rural & $H_i$ & SE & If prev. \\", r"\midrule"]
 for i, r in tab.iterrows():
     tex.append(f"{i + 1} & {r['item']} & {r.own:.1f} & {r.own_urban:.1f} & {r.own_rural:.1f} & {r.Hi:.2f} & "
                f"{r.Hise:.3f} & {'--' if np.isnan(r.cond) else f'{r.cond:.1f}'} \\\\")
@@ -349,7 +349,7 @@ put("pcaNeg", ", ".join(lc(n) for n in neg_load) if neg_load else "none")
 LOGC = np.log(pp)
 idx_rows = []
 QC = wquint(LOGC, W)
-for nm, x in [("Main-scale count", SCORE), ("Count of all pool items", COUNT), ("First principal component", PCA)]:
+for nm, x in [("Main-scale count", SCORE), ("Count of all goods", COUNT), ("First principal comp.", PCA)]:
     row = dict(index=nm, rho=wcorr(wrank(x, W), wrank(LOGC, W), W),
                rho_u=wcorr(wrank(x[URB], W[URB]), wrank(LOGC[URB], W[URB]), W[URB]),
                rho_r=wcorr(wrank(x[~URB], W[~URB]), wrank(LOGC[~URB], W[~URB]), W[~URB]))
@@ -362,14 +362,14 @@ idx = pd.DataFrame(idx_rows)
 idx.to_csv(TAB / "index_comparison.csv", index=False)
 print(idx.round(3).to_string(), flush=True)
 tex = [r"\begin{tabular}{@{}lrrrrr@{}}", r"\toprule",
-       r"& \multicolumn{3}{c}{Rank correlation with consumption} & \multicolumn{2}{c}{Quintiles} \\",
-       r"\cmidrule(lr){2-4}\cmidrule(l){5-6}", r"Index & All & Urban & Rural & QWK & \% same \\", r"\midrule"]
+       r"& \multicolumn{3}{c}{Rank corr.} & \multicolumn{2}{c}{Quintiles} \\",
+       r"\cmidrule(lr){2-4}\cmidrule(l){5-6}", r"Index & All & Urb. & Rur. & QWK & \% same \\", r"\midrule"]
 for _, r in idx.iterrows():
     tex.append(f"{r['index']} & {r.rho:.2f} & {r.rho_u:.2f} & {r.rho_r:.2f} & {r.kappa:.2f} & {r.same_q:.1f} \\\\")
 tex += [r"\bottomrule", r"\end{tabular}"]
 (TEX / "tab_index.tex").write_text("\n".join(tex), encoding="utf-8")
 ix = idx.set_index("index")
-for nm, kk in [("Main-scale count", "Score"), ("Count of all pool items", "Count"), ("First principal component", "Pca")]:
+for nm, kk in [("Main-scale count", "Score"), ("Count of all goods", "Count"), ("First principal comp.", "Pca")]:
     put(f"rho{kk}", ix.rho[nm], "{:.2f}"); put(f"rho{kk}U", ix.rho_u[nm], "{:.2f}"); put(f"rho{kk}R", ix.rho_r[nm], "{:.2f}")
     put(f"qwk{kk}", ix.kappa[nm], "{:.2f}"); put(f"same{kk}", ix.same_q[nm])
 # consumption at each score: median $/day
@@ -385,7 +385,7 @@ for s_ in range(J + 1):
 med = pd.DataFrame(med)
 med.to_csv(TAB / "score_profile.csv", index=False)
 tex = [r"\begin{tabular}{@{}rrrrr@{}}", r"\toprule",
-       r"Score & \% HH & Median \$/day & \% Guttman pattern & \% middle class+ \\", r"\midrule"]
+       r"Score & \% HH & Median \$/day & \% Guttman & \% MC+ \\", r"\midrule"]
 for _, r in med.iterrows():
     tex.append(f"{int(r.score)} & {r.pct:.1f} & {r['median']:.2f} & {r.guttman:.1f} & {r.mcp:.1f} \\\\")
 tex += [r"\bottomrule", r"\end{tabular}"]
