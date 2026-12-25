@@ -1,0 +1,434 @@
+% The hierarchy of durable goods ownership in Pakistan: a Mokken scale analysis of HIES 2024-25.
+% Journal manuscript (single column, author-year references). Adapt the class and the reference style to the target
+% journal's template before submission.
+%
+% Build:  pdflatex main && bibtex main && pdflatex main && pdflatex main
+% Every number comes from numbers.tex and the tab_*.tex files written by ../analysis.py. Do not type numbers by hand.
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{graphicx,booktabs,amsmath,setspace,caption}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\graphicspath{{../figures/}}
+\captionsetup{font=small,labelfont=bf}
+\setstretch{1.15}
+\bibliographystyle{apalike}
+
+\input{numbers}
+\newcommand{\V}[1]{\csname n@#1\endcsname}   % a number computed by analysis.py
+
+\title{\textbf{The Hierarchy of Durable Goods Ownership in Pakistan:\\A Mokken Scale Analysis of HIES 2024--25}}
+\author{Khalid Khurshid Siddiqui\thanks{Al-Ghazali University, Karachi, Pakistan. E-mail: khalid.siddiqui@agu.edu.pk}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Consumer research has long held that households acquire durable goods in a predictable order, but most of
+the evidence comes from high-income countries in the 1960s to 1980s. This study tests whether ownership of durable
+goods in Pakistan forms a cumulative hierarchy, using the Household Integrated Economic Survey 2024--25
+(\V{nsample} households representing \V{hhM} million). Weighted Mokken scale analysis was applied to \V{nPool}
+goods. One strong scale of \V{mainN} goods emerged ($H$ = \V{mainH}, SE \V{mainHse}), running from an iron and a
+smartphone through a washing machine, refrigerator and LCD television to an air conditioner, laptop, geyser and car.
+Ownership of every good rose with the number of other goods owned, with no significant violations of monotonicity,
+and only \V{iioCheckPct}\% of pairwise checks of the item order failed, almost all of them for goods of nearly equal
+prevalence or goods tied to climate. The order was nearly the same in urban and rural areas
+(rank correlations \V{rhoUrban} and \V{rhoRural}) and across provinces (at least \V{rhoProvMin}). A simple count of the
+scale's goods ranked households by consumption as well as a principal-components asset index. Seven goods did not fit
+the hierarchy, and their misfit is informative: solar panels follow the absence of grid electricity rather than
+consumption, bicycles and animal carts decline with consumption, and sewing machines follow household composition.
+The ladder gives marketers a short, interpretable measure of household standing and of the next good a household is
+likely to buy.
+
+\medskip\noindent\textbf{Keywords:} acquisition order; consumer durables; Guttman scale; Mokken scale analysis;
+Pakistan; household survey; asset index
+\end{abstract}
+
+% =====================================================================================================================
+\section{Introduction}
+
+Few households buy a car before they own a refrigerator. The idea that consumer durables are acquired in a
+predictable order is one of the oldest in consumer research. \citet{pyatt1964} modelled \emph{priority patterns} in
+the demand for durables, \citet{paroush1965} showed that ownership in Israel followed a near-cumulative order, and
+\citet{hebden1974} found similar patterns in the United Kingdom. In marketing, \citet{kasulis1979} tested acquisition
+sequences with American data, \citet{clarke1982} replicated the test in Australia, \citet{dickson1983} re-examined
+the priorities for home appliances, and \citet{soutar1990} applied a Rasch model to the same question. If ownership
+is cumulative, a household's position on the ladder tells a seller both how well off the household is and which good
+it is likely to buy next.
+
+Almost all of this evidence comes from high-income countries between the 1960s and the 1980s, when the goods in
+question were televisions, freezers and dishwashers. Emerging markets today face a different set of goods. Smartphones
+reached most households before refrigerators did. Air coolers and air conditioners compete for the same summer
+budget. In places without a reliable grid, households buy solar panels whether they are rich or poor. Whether a single
+ordered hierarchy still describes ownership under these conditions is an empirical question, and its answer matters
+for how firms in markets such as Pakistan size demand, plan product lines and design consumer credit.
+
+Durable ownership is also widely used to rank households when consumption data are missing. Development economists
+build asset indices from ownership with principal components \citep{filmer2001,mckenzie2005,vyas2006,booysen2008},
+and marketing researchers in emerging markets classify households by the goods they own \citep{kamakura2013}. A
+principal-components index weights goods by their correlations; it does not ask whether the goods measure a single
+dimension or whether some of them run against it. A cumulative-scale model asks both. For Pakistan, \citet{ghani2014} reported ownership of durable goods by
+consumption class from HIES 2010--11, but did not test whether that ownership is cumulative.
+
+This paper uses the Household Integrated Economic Survey (HIES) 2024--25 of the Pakistan Bureau of Statistics to test
+whether ownership of \V{nPool} durable goods forms a cumulative hierarchy, using weighted Mokken scale analysis
+\citep{mokken1971,sijtsma2002}. It asks four questions. Do the goods form one scale or several? Does the order of goods
+hold for every household, or only on average? Is the order the same across urban and rural areas, provinces and
+consumption segments? Which goods fall outside the hierarchy, and why?
+
+The paper makes three contributions. First, it provides the first full test of the acquisition-order hypothesis for
+Pakistan with a nationally representative survey and design-based uncertainty. Second, it shows that the goods that do
+not fit are not noise: each misfit points to a distinct driver of ownership (infrastructure, substitution and
+household composition) that a marketer would want to model separately. Third, it shows that a count of the scale's
+goods is a transparent ranking of households that performs as well as a principal-components index. A companion paper
+\citep{siddiqui2027} sizes Pakistan's consumption segments and reports a nine-good ladder as one descriptive result;
+the present paper examines the full set of goods with the diagnostics of Mokken scale analysis and does not repeat that
+paper's segment sizing.
+
+% =====================================================================================================================
+\section{Cumulative scales of ownership}
+
+\subsection{From Guttman to Mokken}
+
+In a perfect \citet{guttman1944} scale, goods can be ordered so that every household that owns a less common good also
+owns every more common one. A household's score (the number of goods owned) then identifies exactly which goods it owns.
+Real ownership data never meet this standard: some households own a car but no refrigerator. \citet{mokken1971}
+replaced the deterministic model with a probabilistic one, the monotone homogeneity model, which assumes that (i) a
+single latent trait $\theta$ (here, a household's material standing) underlies ownership of all goods, (ii) ownership
+of different goods is independent given $\theta$, and (iii) the probability of owning each good never falls as
+$\theta$ rises. The double monotonicity model adds (iv) that the curves of the goods do not intersect, so that the
+order of goods by prevalence is the same at every level of $\theta$. This last property, an invariant item ordering,
+is what makes a ladder meaningful for an individual household rather than only for the population
+\citep{ligtvoet2010}.
+
+\subsection{Scalability coefficients}
+
+Scalability is measured by \citeauthor{loevinger1948}'s \citeyearpar{loevinger1948} $H$. For two goods $i$ and $j$,
+with $p_i \geq p_j$ the shares of households that own them and $p_{ij}$ the share that own both,
+\begin{equation}
+H_{ij} = \frac{p_{ij} - p_i p_j}{p_j - p_i p_j},
+\end{equation}
+the observed covariance divided by the largest covariance the two marginal shares allow. $H_{ij}$ equals 1 when no
+household owns the rarer good without the commoner one and 0 when ownership of the two goods is independent. The item
+coefficient $H_i$ and the scale coefficient $H$ pool the numerators and denominators over the pairs that involve good
+$i$ and over all pairs. By convention a scale is weak for $0.3 \le H < 0.4$, medium for $0.4 \le H < 0.5$ and strong
+for $H \geq 0.5$ \citep{mokken1971,sijtsma2011}.
+
+\subsection{Ownership is not acquisition}
+
+The acquisition-order literature asked in which order households buy goods. A cross-section of ownership answers a
+weaker question: which goods households hold together. If goods are bought in a fixed order and not discarded, the
+ownership pattern will be cumulative; the converse need not hold, because a cumulative pattern can also arise when
+richer households buy several goods at once. HIES does not record when each good was acquired, so this paper speaks of
+an ownership hierarchy and treats the acquisition sequence as an interpretation that the data are consistent with,
+not one that they prove.
+
+% =====================================================================================================================
+\section{Data and methods}
+
+\subsection{Survey and goods}
+
+HIES 2024--25 interviewed households in all four provinces and Islamabad between October 2024 and June 2025
+\citep{pbs2025}. The public file contains \V{nsample} households, which the household weights expand to \V{hhM}
+million. The household is the unit of analysis, and every share, coefficient and correlation reported below is
+weighted by the household weight.
+
+Section~7 of the questionnaire asks whether the household currently owns each of \V{nSectionSeven} durable goods.
+Scooters were merged with motorcycles. Two goods were added from other sections: a smartphone (owned by any member)
+and a laptop or desktop computer. Goods owned by more than 90\% or fewer than 1.5\% of households carry little
+information about order and were dropped: \V{excluded}. The remaining \V{nPool} goods form the item pool.
+
+To describe the goods by consumption level, households were classified with the World Bank's international poverty
+lines as in \citet{siddiqui2027}. Monthly consumption per person, including imputed rent, own production and in-kind
+receipts, was converted to 2023 purchasing power parity (PPP) dollars at Rs~\V{rs} per dollar \citep{wdi}, and the
+lines of \$3.00, \$4.20, \$8.30 and \$28 a day in 2021 PPP dollars \citep{wb2025lines} were carried to 2023 prices
+(\$\V{line1}, \$\V{line2}, \$\V{line3} and \$\V{line4}). The five segments (extreme poor, poor, vulnerable, middle
+class and affluent) hold \V{seg1}\%, \V{seg2}\%, \V{seg3}\%, \V{seg4}\% and \V{seg5}\% of households.
+
+\subsection{Weighted Mokken scale analysis}
+
+All coefficients were computed from the weighted joint-ownership matrix of the goods. Scales were found with Mokken's
+automated item selection procedure \citep{mokken1971,vanderark2007}. The procedure starts from the pair of goods with
+the highest $H_{ij}$, adds the good that most raises $H$ while keeping every $H_i$ above a lower bound $c$, and stops
+when no good qualifies; it then repeats on the goods that are left. The main analysis uses $c$ = 0.3 and a
+sensitivity analysis uses $c$ = 0.4.
+
+Standard errors of $H$ and $H_i$ came from 200 bootstrap replicates in which primary sampling units were resampled
+with replacement within strata, which respects the survey's clustering \citep{wolter2007}. Analytic standard errors
+for two-level data are also available \citep{koopman2020}; the bootstrap was preferred here because it carries the
+weights and the stratification without further assumptions.
+
+\subsection{Checking the model's assumptions}
+
+\textit{Monotonicity.} For each good, households were grouped by their rest score (the number of other scale goods
+they own), with adjacent scores merged until each group held at least \V{nsample}/20 households. A violation was
+counted when the share owning the good fell by more than 0.03 from one group to the next and the fall was significant
+in a one-sided test at the 5\% level \citep{sijtsma2002}.
+
+\textit{Invariant item ordering.} For each pair of goods, households were grouped by the rest score that leaves out
+both goods. A violation was counted when the rarer good was owned by more than 0.03 more households than the commoner
+good in a group, and the difference was significant at the 5\% level \citep{ligtvoet2010}. The accuracy of the
+ordering as a whole was summarised by $H^T$, Loevinger's coefficient computed with households in place of goods
+\citep{sijtsma1992}; values above 0.3 are taken to indicate a usable ordering and values above 0.5 a strong one
+\citep{ligtvoet2010}. Households owning none or all of the goods carry no information on order and were left out of
+$H^T$.
+
+\textit{Invariance across groups.} $H$, the smallest $H_i$ and the rank correlation between the group's order of goods
+and the national order were computed separately for urban and rural areas, for each province and for each consumption
+segment.
+
+\subsection{The scale as a household ranking}
+
+Three asset indices were compared: the count of the scale's goods, the count of all \V{nPool} goods, and the first
+principal component of the standardised ownership indicators, the asset index of \citet{filmer2001}. Each index was
+compared with consumption per person by a weighted Spearman correlation, nationally and within urban and rural areas,
+and by the agreement between index quintiles and consumption quintiles (quadratic-weighted $\kappa$ and the share of
+households in the same quintile).
+
+% =====================================================================================================================
+\section{Results}
+
+\subsection{One dominant scale}
+
+Table~\ref{tab:aisp} shows the scales found by the selection procedure. One scale dominates: \V{mainN} of the \V{nPool}
+goods form a strong scale with $H$ = \V{mainH} (SE \V{mainHse}). The procedure then found two small clusters, of
+\V{scale2N} goods ($H$ = \V{scale2H}) and \V{scale3N} goods ($H$ = \V{scale3H}). These clusters join goods with
+little in common (a sewing machine and a tractor; a stove, a watch and a turbine) and are better read as leftovers
+than as further dimensions. \V{nUnscalable} goods did not scale with any others: \V{unscalable}. With the stricter
+bound $c$ = 0.4 the main scale keeps \V{mainFourN} goods ($H$ = \V{mainFourH}); only the \V{dropFour} leave it. All
+nine goods in the ladder of \citet{siddiqui2027} belong to the main scale.
+
+\begin{table}[t]
+\centering\small
+\caption{Scales found by the automated item selection procedure ($c$ = 0.3).}\label{tab:aisp}
+\input{tab_aisp}
+\par\smallskip\parbox{0.9\linewidth}{\footnotesize Notes: $H$ is Loevinger's scalability coefficient, weighted by the
+household weight. Goods within a scale are listed from the most to the least owned.}
+\end{table}
+
+\subsection{The ladder}
+
+Table~\ref{tab:main} lists the goods of the main scale from the most to the least owned. The ladder starts with an
+iron, a smartphone and a washing machine, which most households own, and continues through a chair, a motorcycle, a
+table and a refrigerator, each owned by just over half of households. An LCD or LED television marks the middle of the
+ladder, owned by about one household in three. Above it come goods that mark comfort and convenience: an air cooler, a
+dryer, a heater, a microwave, a UPS and an air conditioner. The top of the ladder holds a laptop or computer, a
+geyser, a car, a cooking range, a water filter and a knitting machine.
+
+\begin{table}[t]
+\centering\small
+\caption{The main ownership scale.}\label{tab:main}
+\input{tab_main_scale}
+\par\smallskip\parbox{0.92\linewidth}{\footnotesize Notes: \% of households, weighted. $H_i$ is the item scalability
+coefficient; SE from 200 bootstrap replicates of primary sampling units within strata. ``\% if previous'' is the share
+of households owning the good among those owning the good one rank below. $H^T$ is the coefficient for the accuracy
+of the item ordering.}
+\end{table}
+
+Every good scales well with the others. $H_i$ ranges from \V{mainHiMin} for the \V{mainHiMinItem} to \V{mainHiMax}
+for the \V{mainHiMaxItem}, and no standard error exceeds \V{mainHiseMax}. The motorcycle ($H_i$ = \V{HiMoto}) is the
+weakest good apart from the knitting machine, a point taken up in Section~\ref{sec:misfit}. The ladder is
+probabilistic, not deterministic: only \V{guttAll}\% of households own exactly the goods their score implies, which
+is why a Mokken model rather than a Guttman model is needed.
+
+Figure~\ref{fig:curves} plots, for each good, the share of households owning it at each rest score. Every curve rises.
+In \V{monoChecks} checks of adjacent rest-score groups, none showed a significant fall in ownership, and the largest
+fall of any size was \V{monoMaxDrop} percentage points. The shapes of the curves also differ in a useful way. The
+goods at the bottom rise steeply and early: almost every household that owns four or five of the other goods owns an
+iron. The goods at the top stay near zero until a household owns about ten other goods and then rise steeply. The air
+cooler is the exception: its curve flattens at around half of households, because at the top of the ladder air
+conditioners replace coolers.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig1_item_curves}
+\caption{Share of households owning each good by the number of the other scale goods they own. Goods are numbered from
+the most to the least owned. Rest scores with fewer than 50 sample households are not shown.}\label{fig:curves}
+\end{figure}
+
+\subsection{Does the order hold for every household?}
+
+Of \V{iioChecks} pairwise checks of the item ordering, \V{iioViol} (\V{iioCheckPct}\%) were significant violations,
+spread over \V{iioViolPairs} pairs of goods. The violations have two sources. In \V{iioNear}\% of them the two goods
+differ in national prevalence by less than five percentage points, as with the chair, motorcycle, table and
+refrigerator, all owned by 55--57\% of households; for such goods the order is close to a tie and a crossing carries
+little meaning. In \V{iioClimate}\% of them one of the goods is an air cooler, heater, air conditioner or geyser, whose
+ownership depends on climate as well as on standing. Heaters are owned by \V{ownHeaterBalochistan}\% of households in
+Balochistan and \V{ownHeaterIslamabad}\% in Islamabad, where winters are cold, against \V{ownHeaterSindh}\% in Sindh,
+where fewer households own a heater than a microwave (\V{ownMicrowaveSindh}\%). Together, these two sources account for \V{iioNearOrClimate}\%
+of all violations. The motorcycle is involved in \V{iioMoto}\% of them. The accuracy coefficient $H^T$ is \V{HT}, which
+indicates a strong ordering overall.
+
+\subsection{The same ladder across Pakistan}
+
+Table~\ref{tab:sub} repeats the analysis in subgroups. The ladder is almost identical in urban and rural Pakistan:
+$H$ is \V{HUrban} in both, and the order of goods correlates with the national order at \V{rhoUrban} and \V{rhoRural}.
+Across provinces $H$ ranges from \V{HProvMin} to \V{HProvMax}; the order is least similar in Balochistan, where the
+rank correlation is \V{rhoProvMin}. There, chairs and tables, which more than half of households own nationally,
+are owned by only \V{ownChairBalochistan}\% and \V{ownTableBalochistan}\%, while heaters are more common than in any
+province except Islamabad. In Khyber Pakhtunkhwa the motorcycle is the outlier: \V{ownMotorcycleKhyberPakhtunkhwa}\% of
+households own one, against \V{ownMotorcycle}\% nationally. Within
+consumption segments $H$ is lower (\V{HSegMin}--\V{HSegMax}). This is expected: households in a segment are more
+alike in standing, so the covariances that $H$ measures are smaller. What matters for a ladder is that the order of
+goods survives within segments, and it does, with rank correlations of at least \V{rhoSegMin}; the lowest is for the
+small affluent segment.
+
+\begin{table}[t]
+\centering\small
+\caption{Scalability and item order by group.}\label{tab:sub}
+\input{tab_subgroups}
+\par\smallskip\parbox{0.8\linewidth}{\footnotesize Notes: $n$ = sample households. Rank corr.\ = Spearman
+correlation between the group's order of goods by ownership and the national order.}
+\end{table}
+
+\subsection{The ladder as a measure of standing}
+
+Table~\ref{tab:index} compares three asset indices against consumption per person. The count of the main scale's goods
+ranks households as well as the first principal component (rank correlation \V{rhoScore} for both) and slightly better
+than a count of all \V{nPool} goods (\V{rhoCount}). On quintile agreement the scale count does best (quadratic-weighted
+$\kappa$ = \V{qwkScore}, against \V{qwkPca} for the principal component). The principal component explains
+\V{pcaVar}\% of the variance of the ownership indicators and gives negative weights to \V{pcaNeg}; it thus folds
+goods that run against standing into the index, while the scale analysis identifies and sets them aside. None of the
+indices places more than about two households in five in the same consumption quintile, a reminder that ownership
+measures accumulated standing while consumption measures current spending \citep{mckenzie2005}.
+
+\begin{table}[t]
+\centering\small
+\caption{Three asset indices compared with consumption per person.}\label{tab:index}
+\input{tab_index}
+\par\smallskip\parbox{0.85\linewidth}{\footnotesize Notes: Weighted Spearman correlations with monthly consumption per
+person. QWK = quadratic-weighted $\kappa$ between index quintiles and consumption quintiles; \% same = share of
+households in the same quintile on both.}
+\end{table}
+
+Table~\ref{tab:score} shows what each step on the ladder means. Median consumption per person rises steadily with the
+score, from \$\V{medScoreLow} a day at a score of zero to \$\V{medScoreHigh} at the top, in 2023 PPP dollars. The share
+of households in the middle class or above rises from under 4\% at the bottom to all households at the top, and passes half at a score of \V{scoreHalf}. No score holds more than \V{scoreMedianPct}\% of households, so the scale spreads
+households across its whole range rather than bunching them at a few values.
+
+\begin{table}[t]
+\centering\small
+\caption{Households by score on the main scale.}\label{tab:score}
+\input{tab_score}
+\par\smallskip\parbox{0.9\linewidth}{\footnotesize Notes: Score = number of the \V{mainN} scale goods owned. Median
+consumption per person in 2023 PPP dollars a day. \% Guttman pattern = share of households at the score that own
+exactly the most common goods. Middle class+ = consumption above \$\V{line3} a day.}
+\end{table}
+
+\subsection{Goods outside the ladder}\label{sec:misfit}
+
+Table~\ref{tab:others} and Figure~\ref{fig:others} show ownership of the goods that are not in the main scale, by
+consumption segment. Their misfit has identifiable causes.
+
+\begin{table}[t]
+\centering\small
+\caption{Ownership of goods outside the main scale, by segment and area (\% of households).}\label{tab:others}
+\input{tab_others}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\linewidth]{fig2_other_items}
+\caption{Ownership of goods outside the main scale by consumption segment. The grey bar spans the lowest and highest
+segment.}\label{fig:others}
+\end{figure}
+
+\textit{Solar panels follow infrastructure, not standing.} About one household in four owns a solar panel
+(\V{solarRural}\% in rural and \V{solarUrban}\% in urban areas), and ownership barely changes from the extreme poor to
+the middle class. What predicts a panel is the grid. Among households that light their homes from the grid alone,
+\V{solarGridonly}\% own a panel; among those that use the grid and solar together, \V{solarGridAndsolar}\%; and among
+those that rely on solar alone, \V{solarSolaronly}\%. Being off the grid is itself a mark of poverty: \V{solarNoGrid1}\%
+of extremely poor households are off the grid, against \V{solarNoGrid5}\% of affluent ones. The two effects cancel,
+which is why solar ownership is flat across segments. Within the vulnerable segment, \V{solarGridSeg}\% of households
+on the grid own a panel against \V{solarNoGridSeg}\% of those off it. The provinces tell the same story: panels are
+owned by \V{solarBalochistan}\% of households in Balochistan, where \V{noGridBalochistan}\% are off the grid, against
+\V{solarPunjab}\% in Punjab, where \V{noGridPunjab}\% are.
+
+\textit{Bicycles and animal carts decline with consumption.} These are the only goods that more extremely poor than affluent households own (\V{falling}). They are replaced by motorcycles and cars as households become better off, so their
+ownership runs against the ladder. This is also why the principal-components index weights them negatively.
+
+\textit{Some goods follow household composition or occupation.} A sewing machine is owned by \V{sewWomen}\% of
+households with a woman aged 15--49 and by \V{sewNoWomen}\% of those without one, and ownership varies little from the poor segment upward. The tractor, donkey pump and turbine are farm equipment, and an animal cart is a work vehicle. Their
+ownership depends on what a household does for a living rather than on how well off it is.
+
+\textit{Some goods are being replaced.} The cathode-ray television is owned by fewer affluent than middle-class
+households, as LCD sets replace it. Freezers are owned by \V{freezerAffl}\% of affluent households but by only \V{freezerMid}\% of middle-class
+households and fewer below; a good confined to the top \V{seg5}\% of households carries little information about
+order across the rest.
+
+\textit{The motorcycle sits between two ladders.} The motorcycle scales, but it is the weakest common good on the
+ladder and is involved in more ordering violations than any other. In urban areas, ownership rises from
+\V{motoU1}\% of extremely poor households to \V{motoU4}\% of middle-class households and then falls to \V{motoU5}\% of
+affluent ones, as cars take over. In rural areas it keeps rising, to \V{motoR5}\% of affluent households. The
+motorcycle is a basic good for the urban middle class but remains a working vehicle for well-off rural households.
+
+% =====================================================================================================================
+\section{Discussion}
+
+\subsection{What the ladder means for marketers}
+
+The results support the acquisition-order idea with modern data from an emerging market. A single ordered set of
+\V{mainN} goods describes ownership across Pakistan, with the same order in cities and villages and in all provinces.
+This has four practical uses.
+
+First, the ladder identifies the next likely purchase. A household's rest score indicates which goods it is ready
+for. The curves in Figure~\ref{fig:curves} show where demand for each good starts: ownership of an air conditioner, a microwave or a geyser stays close to zero until a household owns about half of
+the other goods, and then rises steeply. A seller of air
+conditioners should target households that already own a refrigerator and an LCD television but not yet a microwave,
+not the market as a whole. A retailer can use the same logic to stock goods by the typical score of its catchment area.
+
+Second, the ladder is a short and transparent classifier of standing. Market researchers in emerging economies often
+need to classify respondents by socio-economic status without asking about income \citep{kamakura2013}. A list of \V{mainN} yes-or-no questions about ownership give a score that ranks households as well as a principal-components index and, unlike
+the index, can be explained to a client in one sentence. Because the order is the same in urban and rural areas, one
+score serves both.
+
+Third, goods that do not fit should be modelled on their own drivers. Solar panels are the clearest case. A firm that
+sized the solar market by income would find no market among the poor and would miss that households that rely on solar lighting own panels at several times the rate of households on the
+grid. Demand for solar equipment is a question of where the grid does not
+reach, and the market is largest in Balochistan, Sindh and Khyber Pakhtunkhwa. Sewing machines follow the presence of
+women of working age, and farm equipment follows land and livestock.
+
+Fourth, the ladder warns against reading two goods of equal prevalence as a sequence. The chair, motorcycle, table and
+refrigerator are owned by almost the same share of households and change order from place to place. For such goods a
+seller should not assume that ownership of one predicts demand for the next.
+
+\subsection{Relation to earlier work}
+
+The Pakistani ladder contains goods that did not feature in the acquisition-order studies of high-income countries
+in the 1960s to 1980s \citep{paroush1965,hebden1974,kasulis1979,dickson1983}. In Pakistan in 2024--25 a smartphone
+sits second, above a refrigerator and well above a television, although it is the newest good on the list. Diffusion
+speeds differ across products and countries \citep{talukdar2002}, and a good that is cheap and useful can enter a
+ladder near the bottom even when it arrives late. The middle
+of the ladder is crowded with cooling goods (air coolers and air conditioners) and a UPS, which reflect climate and an
+unreliable power supply. These differences suggest that an acquisition order is a property of a market at a given
+time, not a universal law, and that ladders need to be re-estimated as markets change.
+
+\subsection{Limitations}
+
+The data are a single cross-section. They show which goods households own together but not the order in which they
+were bought. Ownership is recorded as present or absent, so the analysis ignores the number, age and quality of
+goods: a household with an old refrigerator and one with a new frost-free model count the same. Weighting the
+scalability coefficients by the household weight treats them as population quantities; unweighted coefficients
+describe the sample instead. The selection procedure is a heuristic, and the pairwise checks of the item ordering
+involve many tests, some of which will fail by chance. Finally, HIES does not cover Azad Jammu and Kashmir or
+Gilgit-Baltistan in its public file.
+
+% =====================================================================================================================
+\section{Conclusion}
+
+Ownership of durable goods in Pakistan forms a strong cumulative hierarchy. The \V{mainN} goods of the main scale, from an iron and a smartphone to a car and a cooking range, follow one order that holds in urban and rural areas, across provinces and
+within consumption segments, and a count of these goods ranks households as well as a principal-components index.
+The goods that do not fit the hierarchy are as instructive as those that do: solar panels follow the grid, bicycles
+and animal carts give way to motor vehicles, and sewing machines and farm equipment follow household composition and
+occupation. For marketers, the ladder offers a short measure of household standing and a guide to the next good a
+household is likely to buy. A natural next step is to estimate the ladder from earlier rounds of the survey, which
+would show how the order has changed and whether new goods enter it at the bottom or the top.
+
+\bibliography{refs}
+
+\end{document}

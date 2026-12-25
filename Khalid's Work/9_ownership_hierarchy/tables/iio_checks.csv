@@ -1,0 +1,2120 @@
+easier,harder,diff,viol
+Iron,Smartphone,-0.027343124316413836,False
+Iron,Smartphone,-0.08710364609826349,False
+Iron,Smartphone,-0.2075810969377465,False
+Iron,Smartphone,-0.20165482639610854,False
+Iron,Smartphone,-0.14858079287119808,False
+Iron,Smartphone,-0.1009277640140337,False
+Iron,Smartphone,-0.05882091359071928,False
+Iron,Smartphone,-0.021645581043283624,False
+Iron,Smartphone,-0.0011904575266208361,False
+Iron,Smartphone,0.0064999654835986576,False
+Iron,Washing machine,-0.24175796966507962,False
+Iron,Washing machine,-0.3222361715422892,False
+Iron,Washing machine,-0.33723292087115037,False
+Iron,Washing machine,-0.2853675326561044,False
+Iron,Washing machine,-0.18712375810544413,False
+Iron,Washing machine,-0.08999710021879392,False
+Iron,Washing machine,-0.04333998676492634,False
+Iron,Washing machine,-0.005644136763360397,False
+Iron,Washing machine,-0.0020412145221503364,False
+Iron,Washing machine,0.006598973699718735,False
+Iron,Chair,-0.17876302627046525,False
+Iron,Chair,-0.2577375532239915,False
+Iron,Chair,-0.34268541484081366,False
+Iron,Chair,-0.3787599443547007,False
+Iron,Chair,-0.3123086223257886,False
+Iron,Chair,-0.2027330930547182,False
+Iron,Chair,-0.12566463234641123,False
+Iron,Chair,-0.09587140246531423,False
+Iron,Chair,-0.06355034600982268,False
+Iron,Chair,-0.026281944135361446,False
+Iron,Motorcycle,-0.05697526364306832,False
+Iron,Motorcycle,-0.12032537495322443,False
+Iron,Motorcycle,-0.2681770395727049,False
+Iron,Motorcycle,-0.33714172997711134,False
+Iron,Motorcycle,-0.33953945240720196,False
+Iron,Motorcycle,-0.3181953733091595,False
+Iron,Motorcycle,-0.23995748108620774,False
+Iron,Motorcycle,-0.19992046265453212,False
+Iron,Motorcycle,-0.1700969845737057,False
+Iron,Motorcycle,-0.15965216736925425,False
+Iron,Table,-0.21453022351500725,False
+Iron,Table,-0.27188200893796055,False
+Iron,Table,-0.32928660455044084,False
+Iron,Table,-0.3676242995537396,False
+Iron,Table,-0.31226796711658367,False
+Iron,Table,-0.19964311389584566,False
+Iron,Table,-0.13733128858744736,False
+Iron,Table,-0.1140981897940122,False
+Iron,Table,-0.07382127718888953,False
+Iron,Table,-0.03853261802727437,False
+Iron,Refrigerator,-0.25898684431448465,False
+Iron,Refrigerator,-0.36929581357980146,False
+Iron,Refrigerator,-0.42631346569947287,False
+Iron,Refrigerator,-0.38665425143800675,False
+Iron,Refrigerator,-0.2659731820822573,False
+Iron,Refrigerator,-0.1560813138243814,False
+Iron,Refrigerator,-0.10614680337712379,False
+Iron,Refrigerator,-0.05452067267593741,False
+Iron,Refrigerator,-0.042372170959795064,False
+Iron,Refrigerator,-0.013232574967188104,False
+Iron,LCD/LED television,-0.25385000842619704,False
+Iron,LCD/LED television,-0.39159999341377233,False
+Iron,LCD/LED television,-0.5155359814339584,False
+Iron,LCD/LED television,-0.6252169144901057,False
+Iron,LCD/LED television,-0.6465911341288041,False
+Iron,LCD/LED television,-0.6293647130708049,False
+Iron,LCD/LED television,-0.5672760559562366,False
+Iron,LCD/LED television,-0.48102617284351273,False
+Iron,LCD/LED television,-0.3418205717408095,False
+Iron,LCD/LED television,-0.1435018842072835,False
+Iron,Air cooler,-0.27667219861469095,False
+Iron,Air cooler,-0.4387507869201448,False
+Iron,Air cooler,-0.6079344142630507,False
+Iron,Air cooler,-0.7222529699535525,False
+Iron,Air cooler,-0.7784226254359595,False
+Iron,Air cooler,-0.7676260760119553,False
+Iron,Air cooler,-0.6962965060983295,False
+Iron,Air cooler,-0.6290587479793617,False
+Iron,Air cooler,-0.5423839087397332,False
+Iron,Air cooler,-0.48536969597657376,False
+Iron,Air cooler,-0.470899791821319,False
+Iron,Dryer,-0.2810585987407837,False
+Iron,Dryer,-0.4538148695175252,False
+Iron,Dryer,-0.6345841869620109,False
+Iron,Dryer,-0.7719947798122013,False
+Iron,Dryer,-0.8481856459039925,False
+Iron,Dryer,-0.8532794475910372,False
+Iron,Dryer,-0.8078437808691862,False
+Iron,Dryer,-0.7604956985533519,False
+Iron,Dryer,-0.6920468165785767,False
+Iron,Dryer,-0.5623961797233854,False
+Iron,Dryer,-0.34445767202434074,False
+Iron,Heater,-0.27707209663850363,False
+Iron,Heater,-0.4449442091787349,False
+Iron,Heater,-0.6148387801714285,False
+Iron,Heater,-0.7430722122593686,False
+Iron,Heater,-0.8301486085087761,False
+Iron,Heater,-0.835014144402034,False
+Iron,Heater,-0.8398541965820615,False
+Iron,Heater,-0.8395008413462508,False
+Iron,Heater,-0.789022647993901,False
+Iron,Heater,-0.676922907503118,False
+Iron,Heater,-0.41049632065741315,False
+Iron,Microwave,-0.28114341485965455,False
+Iron,Microwave,-0.45444125292621984,False
+Iron,Microwave,-0.6419303458213866,False
+Iron,Microwave,-0.7880243516290488,False
+Iron,Microwave,-0.8782078035788924,False
+Iron,Microwave,-0.909361605904726,False
+Iron,Microwave,-0.8958158963362394,False
+Iron,Microwave,-0.859473402736048,False
+Iron,Microwave,-0.7518931562204012,False
+Iron,Microwave,-0.5618014938688438,False
+Iron,Microwave,-0.2026371109116365,False
+Iron,UPS,-0.27664956628274595,False
+Iron,UPS,-0.4479767497025021,False
+Iron,UPS,-0.6331316052333209,False
+Iron,UPS,-0.7746333582458579,False
+Iron,UPS,-0.8611973353066673,False
+Iron,UPS,-0.8661788087495634,False
+Iron,UPS,-0.8779155143008858,False
+Iron,UPS,-0.8555822222420867,False
+Iron,UPS,-0.8027916988341205,False
+Iron,UPS,-0.6945559861779745,False
+Iron,UPS,-0.4418634440571103,False
+Iron,Air conditioner,-0.28114341485965455,False
+Iron,Air conditioner,-0.4549839336090326,False
+Iron,Air conditioner,-0.6420426701346189,False
+Iron,Air conditioner,-0.7868212494679921,False
+Iron,Air conditioner,-0.8755802215696226,False
+Iron,Air conditioner,-0.9050163592461887,False
+Iron,Air conditioner,-0.8990626357936555,False
+Iron,Air conditioner,-0.8847672445959632,False
+Iron,Air conditioner,-0.8177658220882206,False
+Iron,Air conditioner,-0.6508610609829987,False
+Iron,Air conditioner,-0.31402904216890026,False
+Iron,Laptop or computer,-0.28064827699450234,False
+Iron,Laptop or computer,-0.443930889304987,False
+Iron,Laptop or computer,-0.6318190520823316,False
+Iron,Laptop or computer,-0.7711246207398027,False
+Iron,Laptop or computer,-0.8567264864725596,False
+Iron,Laptop or computer,-0.8816460333773068,False
+Iron,Laptop or computer,-0.881169069552811,False
+Iron,Laptop or computer,-0.8673221225222907,False
+Iron,Laptop or computer,-0.8062287487451331,False
+Iron,Laptop or computer,-0.720430546814502,False
+Iron,Laptop or computer,-0.5068028537821262,False
+Iron,Geyser,-0.2802815097702577,False
+Iron,Geyser,-0.4542805625896513,False
+Iron,Geyser,-0.6410835739540361,False
+Iron,Geyser,-0.7852965733371087,False
+Iron,Geyser,-0.8822274071449494,False
+Iron,Geyser,-0.9069935428238948,False
+Iron,Geyser,-0.9185094825715473,False
+Iron,Geyser,-0.9204786440620869,False
+Iron,Geyser,-0.8770457370733739,False
+Iron,Geyser,-0.7879683001906832,False
+Iron,Geyser,-0.45396129552892717,False
+Iron,Car,-0.28114341485965455,False
+Iron,Car,-0.4547135371855965,False
+Iron,Car,-0.6345682060093364,False
+Iron,Car,-0.7803758901167047,False
+Iron,Car,-0.874158412473856,False
+Iron,Car,-0.8970625560596209,False
+Iron,Car,-0.9034534432436672,False
+Iron,Car,-0.8993579995132142,False
+Iron,Car,-0.8741533491028672,False
+Iron,Car,-0.82699593111455,False
+Iron,Car,-0.5842496985438925,False
+Iron,Cooking range,-0.2799412380992629,False
+Iron,Cooking range,-0.4545741355707206,False
+Iron,Cooking range,-0.6417753800715342,False
+Iron,Cooking range,-0.7857337122613477,False
+Iron,Cooking range,-0.8796243426049556,False
+Iron,Cooking range,-0.9097109829751306,False
+Iron,Cooking range,-0.9251111306137884,False
+Iron,Cooking range,-0.9452114707957521,False
+Iron,Cooking range,-0.936879032570535,False
+Iron,Cooking range,-0.9059318204251379,False
+Iron,Cooking range,-0.6638589388953275,False
+Iron,Water filter,-0.28114341485965455,False
+Iron,Water filter,-0.4543924050107668,False
+Iron,Water filter,-0.6402607737690291,False
+Iron,Water filter,-0.7783376363328631,False
+Iron,Water filter,-0.8811040212847366,False
+Iron,Water filter,-0.9129210801619189,False
+Iron,Water filter,-0.9360357326657813,False
+Iron,Water filter,-0.9501549950244297,False
+Iron,Water filter,-0.9434474639295776,False
+Iron,Water filter,-0.9447521339742583,False
+Iron,Water filter,-0.8505945150159827,False
+Iron,Knitting machine,-0.2802203132873706,False
+Iron,Knitting machine,-0.4546113150395801,False
+Iron,Knitting machine,-0.638603579948729,False
+Iron,Knitting machine,-0.7839790440728035,False
+Iron,Knitting machine,-0.8842086161347539,False
+Iron,Knitting machine,-0.9137494709482101,False
+Iron,Knitting machine,-0.9260961887653893,False
+Iron,Knitting machine,-0.939024677162702,False
+Iron,Knitting machine,-0.9405410715331601,False
+Iron,Knitting machine,-0.9552839658392159,False
+Iron,Knitting machine,-0.9250347217578913,False
+Smartphone,Washing machine,-0.22712487844380383,False
+Smartphone,Washing machine,-0.24334027666010716,False
+Smartphone,Washing machine,-0.1758629929192777,False
+Smartphone,Washing machine,-0.09028289266367906,False
+Smartphone,Washing machine,-0.046963287242619445,False
+Smartphone,Washing machine,0.009785811672604061,False
+Smartphone,Washing machine,0.014693874357626813,False
+Smartphone,Washing machine,0.015919732835419365,False
+Smartphone,Washing machine,-0.0008416947545476505,False
+Smartphone,Washing machine,9.34077050650517e-05,False
+Smartphone,Chair,-0.14748125470814882,False
+Smartphone,Chair,-0.1989895449744863,False
+Smartphone,Chair,-0.15306048791971683,False
+Smartphone,Chair,-0.17357061083236824,False
+Smartphone,Chair,-0.15785018743671142,False
+Smartphone,Chair,-0.10099783319391131,False
+Smartphone,Chair,-0.06515537486959255,False
+Smartphone,Chair,-0.073176891412715,False
+Smartphone,Chair,-0.06197986318723525,False
+Smartphone,Chair,-0.03275585761218058,False
+Smartphone,Motorcycle,-0.030373236164694895,False
+Smartphone,Motorcycle,-0.031852669496851116,False
+Smartphone,Motorcycle,-0.052591070538708706,False
+Smartphone,Motorcycle,-0.11992459243233733,False
+Smartphone,Motorcycle,-0.1735437985482241,False
+Smartphone,Motorcycle,-0.21063604105108957,False
+Smartphone,Motorcycle,-0.1729673314114365,False
+Smartphone,Motorcycle,-0.1767657237125947,False
+Smartphone,Motorcycle,-0.16747920743350087,False
+Smartphone,Motorcycle,-0.16581624304301734,False
+Smartphone,Table,-0.19148243974150028,False
+Smartphone,Table,-0.2020756080666825,False
+Smartphone,Table,-0.14353952642593815,False
+Smartphone,Table,-0.1687016398887125,False
+Smartphone,Table,-0.15233972062220158,False
+Smartphone,Table,-0.10006606386850181,False
+Smartphone,Table,-0.07533756507544043,False
+Smartphone,Table,-0.09078748642579704,False
+Smartphone,Table,-0.0724463098133189,False
+Smartphone,Table,-0.044988294075065216,False
+Smartphone,Refrigerator,-0.23686823576202692,False
+Smartphone,Refrigerator,-0.30143225992631273,False
+Smartphone,Refrigerator,-0.2619357684989884,False
+Smartphone,Refrigerator,-0.19285038385167258,False
+Smartphone,Refrigerator,-0.1273546353211088,False
+Smartphone,Refrigerator,-0.051816569973782034,False
+Smartphone,Refrigerator,-0.047019594486509275,False
+Smartphone,Refrigerator,-0.03226142600241688,False
+Smartphone,Refrigerator,-0.04096847985168117,False
+Smartphone,Refrigerator,-0.019700338316277266,False
+Smartphone,LCD/LED television,-0.23177550818299877,False
+Smartphone,LCD/LED television,-0.3139873509919475,False
+Smartphone,LCD/LED television,-0.33743884373033717,False
+Smartphone,LCD/LED television,-0.40219670306171174,False
+Smartphone,LCD/LED television,-0.4621216979082604,False
+Smartphone,LCD/LED television,-0.5067158117372984,False
+Smartphone,LCD/LED television,-0.4856656126672798,False
+Smartphone,LCD/LED television,-0.4512383745629208,False
+Smartphone,LCD/LED television,-0.3378210280726017,False
+Smartphone,LCD/LED television,-0.14989024727670464,False
+Smartphone,Air cooler,-0.2495393607890554,False
+Smartphone,Air cooler,-0.35978599143441636,False
+Smartphone,Air cooler,-0.44541620134778676,False
+Smartphone,Air cooler,-0.49716799424199165,False
+Smartphone,Air cooler,-0.5912995807993984,False
+Smartphone,Air cooler,-0.626369113182229,False
+Smartphone,Air cooler,-0.6154873039971708,False
+Smartphone,Air cooler,-0.5873771386622665,False
+Smartphone,Air cooler,-0.5229825565176204,False
+Smartphone,Air cooler,-0.4942958644502058,False
+Smartphone,Air cooler,-0.4773407346460218,False
+Smartphone,Dryer,-0.25305089955143123,False
+Smartphone,Dryer,-0.37698710082786496,False
+Smartphone,Dryer,-0.4721746133460198,False
+Smartphone,Dryer,-0.5442966674892713,False
+Smartphone,Dryer,-0.6480262649522225,False
+Smartphone,Dryer,-0.7062149447761846,False
+Smartphone,Dryer,-0.7189093967974824,False
+Smartphone,Dryer,-0.7179334460041095,False
+Smartphone,Dryer,-0.6666066092406554,False
+Smartphone,Dryer,-0.569187275872903,False
+Smartphone,Dryer,-0.3517663191411833,False
+Smartphone,Heater,-0.24936473664404135,False
+Smartphone,Heater,-0.3691596774295773,False
+Smartphone,Heater,-0.44479159377748856,False
+Smartphone,Heater,-0.5237468304428492,False
+Smartphone,Heater,-0.626615794335739,False
+Smartphone,Heater,-0.6886618323533278,False
+Smartphone,Heater,-0.7503773758220039,False
+Smartphone,Heater,-0.78598546928516,False
+Smartphone,Heater,-0.7680514369040201,False
+Smartphone,Heater,-0.6789530891344674,False
+Smartphone,Heater,-0.4182715180765001,False
+Smartphone,Microwave,-0.2529316324956504,False
+Smartphone,Microwave,-0.3775100281677102,False
+Smartphone,Microwave,-0.4763991154894533,False
+Smartphone,Microwave,-0.558953398748593,False
+Smartphone,Microwave,-0.674770534441094,False
+Smartphone,Microwave,-0.7596170888240016,False
+Smartphone,Microwave,-0.8043880514076281,False
+Smartphone,Microwave,-0.8044051490473689,False
+Smartphone,Microwave,-0.7328198362910618,False
+Smartphone,Microwave,-0.5648269631228424,False
+Smartphone,Microwave,-0.20982896987703203,False
+Smartphone,UPS,-0.24893305632000615,False
+Smartphone,UPS,-0.36867375586336065,False
+Smartphone,UPS,-0.4710868166953999,False
+Smartphone,UPS,-0.543481711368094,False
+Smartphone,UPS,-0.6571923423196447,False
+Smartphone,UPS,-0.7310060043937907,False
+Smartphone,UPS,-0.7713339407832537,False
+Smartphone,UPS,-0.8127785778966901,False
+Smartphone,UPS,-0.779923865692218,False
+Smartphone,UPS,-0.6946378293711271,False
+Smartphone,UPS,-0.4492083043964018,False
+Smartphone,Air conditioner,-0.25305089955143123,False
+Smartphone,Air conditioner,-0.37778527818312047,False
+Smartphone,Air conditioner,-0.4768145106223681,False
+Smartphone,Air conditioner,-0.5587099916417643,False
+Smartphone,Air conditioner,-0.6701918778846255,False
+Smartphone,Air conditioner,-0.7576974981017441,False
+Smartphone,Air conditioner,-0.8026366303593657,False
+Smartphone,Air conditioner,-0.8341450387813074,False
+Smartphone,Air conditioner,-0.795822428496965,False
+Smartphone,Air conditioner,-0.6530033212527229,False
+Smartphone,Air conditioner,-0.3208406010532897,False
+Smartphone,Laptop or computer,-0.25073988288265625,False
+Smartphone,Laptop or computer,-0.36889920400021586,False
+Smartphone,Laptop or computer,-0.46818813291366157,False
+Smartphone,Laptop or computer,-0.5419352543156871,False
+Smartphone,Laptop or computer,-0.6526586855267572,False
+Smartphone,Laptop or computer,-0.7360843504754593,False
+Smartphone,Laptop or computer,-0.7877195985612988,False
+Smartphone,Laptop or computer,-0.8125500289731952,False
+Smartphone,Laptop or computer,-0.7874058262813428,False
+Smartphone,Laptop or computer,-0.7220932293373997,False
+Smartphone,Laptop or computer,-0.5133007278288836,False
+Smartphone,Geyser,-0.25208533604193106,False
+Smartphone,Geyser,-0.37698940150253424,False
+Smartphone,Geyser,-0.4766190650656651,False
+Smartphone,Geyser,-0.5566208182060323,False
+Smartphone,Geyser,-0.674512281750898,False
+Smartphone,Geyser,-0.762012676740111,False
+Smartphone,Geyser,-0.8175945775441682,False
+Smartphone,Geyser,-0.8681781864808793,False
+Smartphone,Geyser,-0.8523302181442892,False
+Smartphone,Geyser,-0.7907036333299576,False
+Smartphone,Geyser,-0.46038828502681095,False
+Smartphone,Car,-0.2529954019027401,False
+Smartphone,Car,-0.37691368878709386,False
+Smartphone,Car,-0.47186111477951925,False
+Smartphone,Car,-0.5496345465904227,False
+Smartphone,Car,-0.6693279436756494,False
+Smartphone,Car,-0.7520233536524306,False
+Smartphone,Car,-0.8041398618107003,False
+Smartphone,Car,-0.847388576911642,False
+Smartphone,Car,-0.8510895791020947,False
+Smartphone,Car,-0.8299617695330888,False
+Smartphone,Car,-0.5895850391904571,False
+Smartphone,Cooking range,-0.2518291783242118,False
+Smartphone,Cooking range,-0.37753361410127834,False
+Smartphone,Cooking range,-0.4754537894941508,False
+Smartphone,Cooking range,-0.5576329676065195,False
+Smartphone,Cooking range,-0.6732205878876588,False
+Smartphone,Cooking range,-0.7648868015088314,False
+Smartphone,Cooking range,-0.8241170388650126,False
+Smartphone,Cooking range,-0.8879335458778648,False
+Smartphone,Cooking range,-0.9178018834853421,False
+Smartphone,Cooking range,-0.9045210705135854,False
+Smartphone,Cooking range,-0.6698188212043934,False
+Smartphone,Water filter,-0.25305089955143123,False
+Smartphone,Water filter,-0.3772234602767535,False
+Smartphone,Water filter,-0.47548071395467684,False
+Smartphone,Water filter,-0.5499929258502914,False
+Smartphone,Water filter,-0.6740272243796587,False
+Smartphone,Water filter,-0.767354856463743,False
+Smartphone,Water filter,-0.8316503608582454,False
+Smartphone,Water filter,-0.8950889972791221,False
+Smartphone,Water filter,-0.9222130747419293,False
+Smartphone,Water filter,-0.9428292389802163,False
+Smartphone,Water filter,-0.8579512183906546,False
+Smartphone,Knitting machine,-0.25229766986766167,False
+Smartphone,Knitting machine,-0.37672472972551746,False
+Smartphone,Knitting machine,-0.47482531144422774,False
+Smartphone,Knitting machine,-0.5537117262684372,False
+Smartphone,Knitting machine,-0.6795039397787439,False
+Smartphone,Knitting machine,-0.7627600960921889,False
+Smartphone,Knitting machine,-0.8284193953720403,False
+Smartphone,Knitting machine,-0.8821184692726126,False
+Smartphone,Knitting machine,-0.9185353672953444,False
+Smartphone,Knitting machine,-0.9548585412936412,False
+Smartphone,Knitting machine,-0.9319488104262664,False
+Washing machine,Chair,0.07883492061117539,True
+Washing machine,Chair,0.061574529563342625,True
+Washing machine,Chair,0.027956443943491838,False
+Washing machine,Chair,-0.0628330085785423,False
+Washing machine,Chair,-0.10710091408116129,False
+Washing machine,Chair,-0.10923724072088581,False
+Washing machine,Chair,-0.07952117546260418,False
+Washing machine,Chair,-0.08935494188791027,False
+Washing machine,Chair,-0.06120178767403195,False
+Washing machine,Chair,-0.032876323899518445,False
+Washing machine,Motorcycle,0.19650492801104646,True
+Washing machine,Motorcycle,0.21458658538880232,True
+Washing machine,Motorcycle,0.13480644684645948,True
+Washing machine,Motorcycle,-0.01524014167974791,False
+Washing machine,Motorcycle,-0.10702809564298221,False
+Washing machine,Motorcycle,-0.2131800540916705,False
+Washing machine,Motorcycle,-0.1910477703327843,False
+Washing machine,Motorcycle,-0.19410197019780273,False
+Washing machine,Motorcycle,-0.16790438701046217,False
+Washing machine,Motorcycle,-0.16586516651992977,False
+Washing machine,Table,0.03550849338435136,True
+Washing machine,Table,0.044418423961217327,True
+Washing machine,Table,0.03648121904408336,True
+Washing machine,Table,-0.05733579393595256,False
+Washing machine,Table,-0.10292907730536338,False
+Washing machine,Table,-0.10662131852080547,False
+Washing machine,Table,-0.09119432511478465,False
+Washing machine,Table,-0.10639521717262435,False
+Washing machine,Table,-0.07165397280061159,False
+Washing machine,Table,-0.04513068672761811,False
+Washing machine,Refrigerator,-0.008408540891137798,False
+Washing machine,Refrigerator,-0.04285535506831416,False
+Washing machine,Refrigerator,-0.07613185825993715,False
+Washing machine,Refrigerator,-0.09671624076366891,False
+Washing machine,Refrigerator,-0.07615449907877037,False
+Washing machine,Refrigerator,-0.05973718421846452,False
+Washing machine,Refrigerator,-0.06069316089158738,False
+Washing machine,Refrigerator,-0.04865416286412616,False
+Washing machine,Refrigerator,-0.04017959528466142,False
+Washing machine,Refrigerator,-0.019790385797995302,False
+Washing machine,LCD/LED television,-0.0026272471682004424,False
+Washing machine,LCD/LED television,-0.05223942132689911,False
+Washing machine,LCD/LED television,-0.126861612012487,False
+Washing machine,LCD/LED television,-0.2708911799757222,False
+Washing machine,LCD/LED television,-0.38238873984332183,False
+Washing machine,LCD/LED television,-0.49012288058135167,False
+Washing machine,LCD/LED television,-0.49741898899526216,False
+Washing machine,LCD/LED television,-0.47314100050581365,False
+Washing machine,LCD/LED television,-0.337261677586814,False
+Washing machine,LCD/LED television,-0.15004792977040748,False
+Washing machine,Air cooler,-0.02086785962974748,False
+Washing machine,Air cooler,-0.09109516790070422,False
+Washing machine,Air cooler,-0.21437891637192347,False
+Washing machine,Air cooler,-0.35656316574826635,False
+Washing machine,Air cooler,-0.503365150902929,False
+Washing machine,Air cooler,-0.6080151755009042,False
+Washing machine,Air cooler,-0.6255854023993388,False
+Washing machine,Air cooler,-0.6005477184747582,False
+Washing machine,Air cooler,-0.5357666947684989,False
+Washing machine,Air cooler,-0.48943938834086076,False
+Washing machine,Air cooler,-0.47785083694796016,False
+Washing machine,Dryer,-0.023718437856507197,False
+Washing machine,Dryer,-0.10503062926310427,False
+Washing machine,Dryer,-0.23657626394125916,False
+Washing machine,Dryer,-0.39722536388957963,False
+Washing machine,Dryer,-0.5634258407913724,False
+Washing machine,Dryer,-0.6772403258063978,False
+Washing machine,Dryer,-0.7301367056277002,False
+Washing machine,Dryer,-0.7337530532676922,False
+Washing machine,Dryer,-0.6776438065357249,False
+Washing machine,Dryer,-0.5653796332391814,False
+Washing machine,Dryer,-0.350443891184536,False
+Washing machine,Heater,-0.02015353726301726,False
+Washing machine,Heater,-0.09830832738779356,False
+Washing machine,Heater,-0.21776431596119253,False
+Washing machine,Heater,-0.3771771201589881,False
+Washing machine,Heater,-0.5350492268484329,False
+Washing machine,Heater,-0.662209344351948,False
+Washing machine,Heater,-0.7605593727039031,False
+Washing machine,Heater,-0.8053711205968265,False
+Washing machine,Heater,-0.7838368064444907,False
+Washing machine,Heater,-0.676460805583823,False
+Washing machine,Heater,-0.4166117158409941,False
+Washing machine,Microwave,-0.023718437856507197,False
+Washing machine,Microwave,-0.10518558772485345,False
+Washing machine,Microwave,-0.24146470605953818,False
+Washing machine,Microwave,-0.40779827906133503,False
+Washing machine,Microwave,-0.5879074083732008,False
+Washing machine,Microwave,-0.7223202229122354,False
+Washing machine,Microwave,-0.8134038584912433,False
+Washing machine,Microwave,-0.8243460837762117,False
+Washing machine,Microwave,-0.7453197493640488,False
+Washing machine,Microwave,-0.561731697402327,False
+Washing machine,Microwave,-0.20864061137300927,False
+Washing machine,UPS,-0.019534027194860467,False
+Washing machine,UPS,-0.09814519610453902,False
+Washing machine,UPS,-0.23418203296495443,False
+Washing machine,UPS,-0.3968010264009174,False
+Washing machine,UPS,-0.57107668817359,False
+Washing machine,UPS,-0.6962129325927259,False
+Washing machine,UPS,-0.7815457797056565,False
+Washing machine,UPS,-0.8258468020116254,False
+Washing machine,UPS,-0.7958519364503374,False
+Washing machine,UPS,-0.6948487124623359,False
+Washing machine,UPS,-0.44800967753369214,False
+Washing machine,Air conditioner,-0.023718437856507197,False
+Washing machine,Air conditioner,-0.10568828052054662,False
+Washing machine,Air conditioner,-0.24147624822438213,False
+Washing machine,Air conditioner,-0.4082908440036599,False
+Washing machine,Air conditioner,-0.5838953627684489,False
+Washing machine,Air conditioner,-0.7215243369709652,False
+Washing machine,Air conditioner,-0.8127411041652619,False
+Washing machine,Air conditioner,-0.847234992694983,False
+Washing machine,Air conditioner,-0.8136183891812986,False
+Washing machine,Air conditioner,-0.6505340273333917,False
+Washing machine,Air conditioner,-0.31981280266468204,False
+Washing machine,Laptop or computer,-0.023506843055639277,False
+Washing machine,Laptop or computer,-0.09562138961978764,False
+Washing machine,Laptop or computer,-0.23422491588651137,False
+Washing machine,Laptop or computer,-0.3957540801600934,False
+Washing machine,Laptop or computer,-0.5608515564796576,False
+Washing machine,Laptop or computer,-0.704131299071723,False
+Washing machine,Laptop or computer,-0.7978149796805888,False
+Washing machine,Laptop or computer,-0.8278163342941234,False
+Washing machine,Laptop or computer,-0.8017479258092847,False
+Washing machine,Laptop or computer,-0.7199764569704966,False
+Washing machine,Laptop or computer,-0.5137985529724305,False
+Washing machine,Geyser,-0.02283506199319006,False
+Washing machine,Geyser,-0.1046555207307368,False
+Washing machine,Geyser,-0.24153613517397537,False
+Washing machine,Geyser,-0.4062953960703765,False
+Washing machine,Geyser,-0.5861534247235061,False
+Washing machine,Geyser,-0.7261482018468286,False
+Washing machine,Geyser,-0.8287006948164671,False
+Washing machine,Geyser,-0.8803347910259063,False
+Washing machine,Geyser,-0.8727205537501671,False
+Washing machine,Geyser,-0.7872107251833975,False
+Washing machine,Geyser,-0.4601331551303518,False
+Washing machine,Car,-0.023718437856507197,False
+Washing machine,Car,-0.10541397033103317,False
+Washing machine,Car,-0.23869789949833187,False
+Washing machine,Car,-0.3983294835193709,False
+Washing machine,Car,-0.5815588352954906,False
+Washing machine,Car,-0.7171138075263935,False
+Washing machine,Car,-0.8149316932509405,False
+Washing machine,Car,-0.862821187025128,False
+Washing machine,Car,-0.864127957761292,False
+Washing machine,Car,-0.828815653227625,False
+Washing machine,Car,-0.5899134815413667,False
+Washing machine,Cooking range,-0.02241425638758857,False
+Washing machine,Cooking range,-0.10515525349174622,False
+Washing machine,Cooking range,-0.24096254792503113,False
+Washing machine,Cooking range,-0.407789680300375,False
+Washing machine,Cooking range,-0.5852703279906024,False
+Washing machine,Cooking range,-0.7252740496405713,False
+Washing machine,Cooking range,-0.8363063416777314,False
+Washing machine,Cooking range,-0.9050348553839278,False
+Washing machine,Cooking range,-0.9319241077656191,False
+Washing machine,Cooking range,-0.9042459949329803,False
+Washing machine,Cooking range,-0.6693601165465634,False
+Washing machine,Water filter,-0.023718437856507197,False
+Washing machine,Water filter,-0.1051379850198157,False
+Washing machine,Water filter,-0.24068990829784842,False
+Washing machine,Water filter,-0.4026955154540393,False
+Washing machine,Water filter,-0.5832262944022841,False
+Washing machine,Water filter,-0.7305257231717127,False
+Washing machine,Water filter,-0.8441921490863786,False
+Washing machine,Water filter,-0.9094408889591883,False
+Washing machine,Water filter,-0.9384216613908153,False
+Washing machine,Water filter,-0.9416152533281191,False
+Washing machine,Water filter,-0.8576970056549722,False
+Washing machine,Knitting machine,-0.02291427654918411,False
+Washing machine,Knitting machine,-0.10470467194378151,False
+Washing machine,Knitting machine,-0.2404504655205403,False
+Washing machine,Knitting machine,-0.40293703427334243,False
+Washing machine,Knitting machine,-0.5906065168619306,False
+Washing machine,Knitting machine,-0.7261362926691362,False
+Washing machine,Knitting machine,-0.8412005837548648,False
+Washing machine,Knitting machine,-0.8953650932645875,False
+Washing machine,Knitting machine,-0.9377922271542184,False
+Washing machine,Knitting machine,-0.9522113441878889,False
+Washing machine,Knitting machine,-0.9319826887447811,False
+Chair,Motorcycle,0.11850775642079638,True
+Chair,Motorcycle,0.16418979143631413,True
+Chair,Motorcycle,0.1122486886223712,True
+Chair,Motorcycle,0.058532838568567336,True
+Chair,Motorcycle,0.01576309760740413,False
+Chair,Motorcycle,-0.10316340696513826,False
+Chair,Motorcycle,-0.11183292301675118,False
+Chair,Motorcycle,-0.1057226413319805,False
+Chair,Motorcycle,-0.10413860175788792,False
+Chair,Motorcycle,-0.13197551135934793,False
+Chair,Table,-0.040558313478934654,False
+Chair,Table,-0.01477314250238379,False
+Chair,Table,0.009583340368603477,False
+Chair,Table,0.0054091369914016085,False
+Chair,Table,0.0060689408867801165,False
+Chair,Table,0.0025721128554222483,False
+Chair,Table,-0.0097284274771533,False
+Chair,Table,-0.017872301206004915,False
+Chair,Table,-0.009877846864095208,False
+Chair,Table,-0.012193616515813521,False
+Chair,Refrigerator,-0.08733211475639258,False
+Chair,Refrigerator,-0.1083487728320395,False
+Chair,Refrigerator,-0.11124112346110551,False
+Chair,Refrigerator,-0.040674315430860974,False
+Chair,Refrigerator,0.028246783864511515,False
+Chair,Refrigerator,0.0490692855816236,True
+Chair,Refrigerator,0.01670050056217698,False
+Chair,Refrigerator,0.04116470488819457,True
+Chair,Refrigerator,0.021103643288957197,False
+Chair,Refrigerator,0.013063634238536959,False
+Chair,LCD/LED television,-0.08157269253898987,False
+Chair,LCD/LED television,-0.11756156964018957,False
+Chair,LCD/LED television,-0.1640945877712893,False
+Chair,LCD/LED television,-0.21987596229346626,False
+Chair,LCD/LED television,-0.28208629331454665,False
+Chair,LCD/LED television,-0.3564562237401743,False
+Chair,LCD/LED television,-0.4224444219086456,False
+Chair,LCD/LED television,-0.3874621169017496,False
+Chair,LCD/LED television,-0.27560096073511686,False
+Chair,LCD/LED television,-0.1167810715017723,False
+Chair,Air cooler,-0.0997526207716268,False
+Chair,Air cooler,-0.15854411643826327,False
+Chair,Air cooler,-0.2553454327358079,False
+Chair,Air cooler,-0.32087909835107115,False
+Chair,Air cooler,-0.39917341496035613,False
+Chair,Air cooler,-0.48328306985690994,False
+Chair,Air cooler,-0.5312795804366857,False
+Chair,Air cooler,-0.5210580844905155,False
+Chair,Air cooler,-0.4647575974869988,False
+Chair,Air cooler,-0.4348226354210741,False
+Chair,Air cooler,-0.4482621619690089,False
+Chair,Dryer,-0.10265136330047235,False
+Chair,Dryer,-0.17319109571205976,False
+Chair,Dryer,-0.27789044460124795,False
+Chair,Dryer,-0.36258211180236816,False
+Chair,Dryer,-0.46162499809399843,False
+Chair,Dryer,-0.554975929209901,False
+Chair,Dryer,-0.6282120525855172,False
+Chair,Dryer,-0.6530546643959573,False
+Chair,Dryer,-0.6047384376208251,False
+Chair,Dryer,-0.5086091616801585,False
+Chair,Dryer,-0.32533508114750254,False
+Chair,Heater,-0.09903783115173846,False
+Chair,Heater,-0.16532266894377395,False
+Chair,Heater,-0.2578140080132763,False
+Chair,Heater,-0.3424248469562134,False
+Chair,Heater,-0.4364010372222368,False
+Chair,Heater,-0.5364558020272195,False
+Chair,Heater,-0.6517073160401079,False
+Chair,Heater,-0.7134225870778117,False
+Chair,Heater,-0.711240213162293,False
+Chair,Heater,-0.6237316849577939,False
+Chair,Heater,-0.3898527702749085,False
+Chair,Microwave,-0.10265136330047235,False
+Chair,Microwave,-0.17298743566157032,False
+Chair,Microwave,-0.28300839963769087,False
+Chair,Microwave,-0.37420938493799377,False
+Chair,Microwave,-0.48341833961853065,False
+Chair,Microwave,-0.6060777465007855,False
+Chair,Microwave,-0.6968918545298196,False
+Chair,Microwave,-0.753807522690358,False
+Chair,Microwave,-0.6595087666758286,False
+Chair,Microwave,-0.5145581999940443,False
+Chair,Microwave,-0.18367891598087072,False
+Chair,UPS,-0.09822751655073782,False
+Chair,UPS,-0.16626931323886338,False
+Chair,UPS,-0.2753140503494558,False
+Chair,UPS,-0.36179671098625815,False
+Chair,UPS,-0.4718374952156147,False
+Chair,UPS,-0.5710685449547978,False
+Chair,UPS,-0.6762245247625295,False
+Chair,UPS,-0.7337761162485124,False
+Chair,UPS,-0.7238795724458119,False
+Chair,UPS,-0.6409483371855331,False
+Chair,UPS,-0.42071110423115576,False
+Chair,Air conditioner,-0.10265136330047235,False
+Chair,Air conditioner,-0.1735446919144513,False
+Chair,Air conditioner,-0.28290012168216927,False
+Chair,Air conditioner,-0.3754537374152365,False
+Chair,Air conditioner,-0.48241475837944997,False
+Chair,Air conditioner,-0.5937340905563245,False
+Chair,Air conditioner,-0.7107474485161931,False
+Chair,Air conditioner,-0.7629193470023062,False
+Chair,Air conditioner,-0.7222316219148995,False
+Chair,Air conditioner,-0.6033545226671599,False
+Chair,Air conditioner,-0.2947640745763449,False
+Chair,Laptop or computer,-0.10244187678957253,False
+Chair,Laptop or computer,-0.16222574554049304,False
+Chair,Laptop or computer,-0.2774613869133436,False
+Chair,Laptop or computer,-0.35951733149380455,False
+Chair,Laptop or computer,-0.46288785249045344,False
+Chair,Laptop or computer,-0.5729810841391549,False
+Chair,Laptop or computer,-0.693770886036067,False
+Chair,Laptop or computer,-0.7453924484490624,False
+Chair,Laptop or computer,-0.7169761684272133,False
+Chair,Laptop or computer,-0.6635122395676221,False
+Chair,Laptop or computer,-0.48810031242886553,False
+Chair,Geyser,-0.10177674282044753,False
+Chair,Geyser,-0.17248652430975045,False
+Chair,Geyser,-0.2828756497181502,False
+Chair,Geyser,-0.372913670547415,False
+Chair,Geyser,-0.4837356503454737,False
+Chair,Geyser,-0.6030943679883035,False
+Chair,Geyser,-0.7163536037801342,False
+Chair,Geyser,-0.7992286001537517,False
+Chair,Geyser,-0.7846544546339188,False
+Chair,Geyser,-0.7351176674349508,False
+Chair,Geyser,-0.43278691370844347,False
+Chair,Car,-0.10265136330047235,False
+Chair,Car,-0.17309033457256226,False
+Chair,Car,-0.28020856328060983,False
+Chair,Car,-0.36469318417251134,False
+Chair,Car,-0.47790330357049776,False
+Chair,Car,-0.5923550609984436,False
+Chair,Car,-0.7079966470494231,False
+Chair,Car,-0.7772245142367922,False
+Chair,Car,-0.7783119707748418,False
+Chair,Car,-0.7717206961053685,False
+Chair,Car,-0.5625527222659797,False
+Chair,Cooking range,-0.10136006501781607,False
+Chair,Cooking range,-0.17308752505885466,False
+Chair,Cooking range,-0.2820607771520264,False
+Chair,Cooking range,-0.37316720293659833,False
+Chair,Cooking range,-0.48359258174448555,False
+Chair,Cooking range,-0.6029594989239483,False
+Chair,Cooking range,-0.7237529564552246,False
+Chair,Cooking range,-0.821594025467096,False
+Chair,Cooking range,-0.8400864340685038,False
+Chair,Cooking range,-0.8463160947817293,False
+Chair,Cooking range,-0.6414106299809862,False
+Chair,Water filter,-0.10265136330047235,False
+Chair,Water filter,-0.17308732722133913,False
+Chair,Water filter,-0.282135746451125,False
+Chair,Water filter,-0.3699824419650866,False
+Chair,Water filter,-0.47471193526995864,False
+Chair,Water filter,-0.607107402819211,False
+Chair,Water filter,-0.7335638861018343,False
+Chair,Water filter,-0.827020802150284,False
+Chair,Water filter,-0.847679492532274,False
+Chair,Water filter,-0.8829943083567272,False
+Chair,Water filter,-0.8258676761445708,False
+Chair,Knitting machine,-0.10185517724040925,False
+Chair,Knitting machine,-0.17258435786640336,False
+Chair,Knitting machine,-0.28041323177525895,False
+Chair,Knitting machine,-0.37090827787489156,False
+Chair,Knitting machine,-0.48562393713001817,False
+Chair,Knitting machine,-0.6053715325496573,False
+Chair,Knitting machine,-0.7271282846758622,False
+Chair,Knitting machine,-0.8146032936143182,False
+Chair,Knitting machine,-0.8457879438479929,False
+Chair,Knitting machine,-0.8913343539466779,False
+Chair,Knitting machine,-0.8994806645702192,False
+Motorcycle,Table,-0.1627128396497354,False
+Motorcycle,Table,-0.17332805603634022,False
+Motorcycle,Table,-0.09981995633731339,False
+Motorcycle,Table,-0.053913235256673075,False
+Motorcycle,Table,-0.00900425751542655,False
+Motorcycle,Table,0.10768908061212734,True
+Motorcycle,Table,0.102880669138665,True
+Motorcycle,Table,0.08659636646250457,True
+Motorcycle,Table,0.09454523606919585,True
+Motorcycle,Table,0.11956668744624388,True
+Motorcycle,Refrigerator,-0.20341810066159816,False
+Motorcycle,Refrigerator,-0.26323983936848383,False
+Motorcycle,Refrigerator,-0.23457406065509012,False
+Motorcycle,Refrigerator,-0.09683667038759669,False
+Motorcycle,Refrigerator,0.018361676468992782,False
+Motorcycle,Refrigerator,0.1521827682150434,True
+Motorcycle,Refrigerator,0.12658281229085422,True
+Motorcycle,Refrigerator,0.1438760113749351,True
+Motorcycle,Refrigerator,0.1264517731376077,True
+Motorcycle,Refrigerator,0.1456326589844581,True
+Motorcycle,LCD/LED television,-0.19861347622399322,False
+Motorcycle,LCD/LED television,-0.27814886464574606,False
+Motorcycle,LCD/LED television,-0.2998553074466641,False
+Motorcycle,LCD/LED television,-0.2971068096110119,False
+Motorcycle,LCD/LED television,-0.3127629498184217,False
+Motorcycle,LCD/LED television,-0.29915573473606,False
+Motorcycle,LCD/LED television,-0.3069634412918878,False
+Motorcycle,LCD/LED television,-0.2797519244381827,False
+Motorcycle,LCD/LED television,-0.22686461866069896,False
+Motorcycle,LCD/LED television,-0.09179482495782199,False
+Motorcycle,LCD/LED television,0.03968916668848499,True
+Motorcycle,Air cooler,-0.21741601364167149,False
+Motorcycle,Air cooler,-0.3221910410577347,False
+Motorcycle,Air cooler,-0.40323735894960305,False
+Motorcycle,Air cooler,-0.4027263308589311,False
+Motorcycle,Air cooler,-0.44370438251124505,False
+Motorcycle,Air cooler,-0.4241773264959454,False
+Motorcycle,Air cooler,-0.43142139500716853,False
+Motorcycle,Air cooler,-0.4156549578262756,False
+Motorcycle,Air cooler,-0.37791429606573057,False
+Motorcycle,Air cooler,-0.3079931112199036,False
+Motorcycle,Air cooler,-0.31514019653491143,False
+Motorcycle,Dryer,-0.22063630613278737,False
+Motorcycle,Dryer,-0.3417601815514552,False
+Motorcycle,Dryer,-0.4242629163227618,False
+Motorcycle,Dryer,-0.4519669907126338,False
+Motorcycle,Dryer,-0.49716934679584185,False
+Motorcycle,Dryer,-0.5144136717049932,False
+Motorcycle,Dryer,-0.5234111932779113,False
+Motorcycle,Dryer,-0.5374757828249853,False
+Motorcycle,Dryer,-0.5119562755838158,False
+Motorcycle,Dryer,-0.4018749556425933,False
+Motorcycle,Dryer,-0.19463767011600552,False
+Motorcycle,Heater,-0.21709195005329315,False
+Motorcycle,Heater,-0.33431606764734256,False
+Motorcycle,Heater,-0.3992713128238209,False
+Motorcycle,Heater,-0.43211575648965933,False
+Motorcycle,Heater,-0.4674603966486864,False
+Motorcycle,Heater,-0.505798241109706,False
+Motorcycle,Heater,-0.5216759114976157,False
+Motorcycle,Heater,-0.598953908986925,False
+Motorcycle,Heater,-0.6294273178207247,False
+Motorcycle,Heater,-0.5113318258070036,False
+Motorcycle,Heater,-0.26303544452444527,False
+Motorcycle,Microwave,-0.22063630613278737,False
+Motorcycle,Microwave,-0.3414630651275073,False
+Motorcycle,Microwave,-0.43032060742438033,False
+Motorcycle,Microwave,-0.4645119973362466,False
+Motorcycle,Microwave,-0.522994657343086,False
+Motorcycle,Microwave,-0.5617037470236641,False
+Motorcycle,Microwave,-0.5942903634399048,False
+Motorcycle,Microwave,-0.6352934439765169,False
+Motorcycle,Microwave,-0.590526391650539,False
+Motorcycle,Microwave,-0.40585296881705357,False
+Motorcycle,Microwave,-0.053418227332947876,False
+Motorcycle,UPS,-0.21636121691073326,False
+Motorcycle,UPS,-0.3339969694498256,False
+Motorcycle,UPS,-0.42345341817560844,False
+Motorcycle,UPS,-0.45004919507156965,False
+Motorcycle,UPS,-0.5091316061330883,False
+Motorcycle,UPS,-0.5252173359207862,False
+Motorcycle,UPS,-0.5656963364862346,False
+Motorcycle,UPS,-0.6332460918359057,False
+Motorcycle,UPS,-0.6172625094355406,False
+Motorcycle,UPS,-0.5357007480467889,False
+Motorcycle,UPS,-0.2906890613728822,False
+Motorcycle,Air conditioner,-0.22063630613278737,False
+Motorcycle,Air conditioner,-0.34228172606953894,False
+Motorcycle,Air conditioner,-0.42969074789509437,False
+Motorcycle,Air conditioner,-0.46518530125636104,False
+Motorcycle,Air conditioner,-0.5214860142138383,False
+Motorcycle,Air conditioner,-0.5522775303102467,False
+Motorcycle,Air conditioner,-0.595167065950483,False
+Motorcycle,Air conditioner,-0.6568685857974742,False
+Motorcycle,Air conditioner,-0.6409229462451046,False
+Motorcycle,Air conditioner,-0.5001291363895752,False
+Motorcycle,Air conditioner,-0.16328924985855853,False
+Motorcycle,Laptop or computer,-0.22043489014534173,False
+Motorcycle,Laptop or computer,-0.330740487009465,False
+Motorcycle,Laptop or computer,-0.4208195199438504,False
+Motorcycle,Laptop or computer,-0.4485229051456923,False
+Motorcycle,Laptop or computer,-0.5009898121233698,False
+Motorcycle,Laptop or computer,-0.5333952443610516,False
+Motorcycle,Laptop or computer,-0.5767636002731845,False
+Motorcycle,Laptop or computer,-0.6434226205761922,False
+Motorcycle,Laptop or computer,-0.6182386999497602,False
+Motorcycle,Laptop or computer,-0.5569429997824275,False
+Motorcycle,Laptop or computer,-0.355966443642394,False
+Motorcycle,Geyser,-0.21975411805189557,False
+Motorcycle,Geyser,-0.34129570009871113,False
+Motorcycle,Geyser,-0.4293554671041113,False
+Motorcycle,Geyser,-0.462305253567754,False
+Motorcycle,Geyser,-0.5249801373367133,False
+Motorcycle,Geyser,-0.5594873045249167,False
+Motorcycle,Geyser,-0.606168706677694,False
+Motorcycle,Geyser,-0.6824667502936635,False
+Motorcycle,Geyser,-0.6969072233467712,False
+Motorcycle,Geyser,-0.6216601053739117,False
+Motorcycle,Geyser,-0.3082319274909917,False
+Motorcycle,Car,-0.22063630613278737,False
+Motorcycle,Car,-0.3418191354180085,False
+Motorcycle,Car,-0.42598519961169257,False
+Motorcycle,Car,-0.45475496715745817,False
+Motorcycle,Car,-0.5152343850876109,False
+Motorcycle,Car,-0.5542434454496464,False
+Motorcycle,Car,-0.5901492645666446,False
+Motorcycle,Car,-0.6729523762561599,False
+Motorcycle,Car,-0.6734249000648037,False
+Motorcycle,Car,-0.6636608812227471,False
+Motorcycle,Car,-0.43432269650225497,False
+Motorcycle,Cooking range,-0.2193945952786287,False
+Motorcycle,Cooking range,-0.3419749815202369,False
+Motorcycle,Cooking range,-0.4288399638080665,False
+Motorcycle,Cooking range,-0.4633196878339081,False
+Motorcycle,Cooking range,-0.5235695158255252,False
+Motorcycle,Cooking range,-0.5577375949124417,False
+Motorcycle,Cooking range,-0.611524393052279,False
+Motorcycle,Cooking range,-0.7072990876407588,False
+Motorcycle,Cooking range,-0.7396623502304459,False
+Motorcycle,Cooking range,-0.7389414430208752,False
+Motorcycle,Cooking range,-0.5138128196276721,False
+Motorcycle,Water filter,-0.22054296649646613,False
+Motorcycle,Water filter,-0.34204251793874135,False
+Motorcycle,Water filter,-0.42763363809658134,False
+Motorcycle,Water filter,-0.45727954353499234,False
+Motorcycle,Water filter,-0.5201263715991772,False
+Motorcycle,Water filter,-0.563593241368761,False
+Motorcycle,Water filter,-0.6172763898415392,False
+Motorcycle,Water filter,-0.7131682631435368,False
+Motorcycle,Water filter,-0.7418756844722527,False
+Motorcycle,Water filter,-0.7740463343649584,False
+Motorcycle,Water filter,-0.69696669270521,False
+Motorcycle,Knitting machine,-0.21980986825242416,False
+Motorcycle,Knitting machine,-0.34123860748975815,False
+Motorcycle,Knitting machine,-0.42828233002085997,False
+Motorcycle,Knitting machine,-0.45930694634310626,False
+Motorcycle,Knitting machine,-0.5274561429661999,False
+Motorcycle,Knitting machine,-0.5613599561476661,False
+Motorcycle,Knitting machine,-0.6114933117488845,False
+Motorcycle,Knitting machine,-0.7021691856296777,False
+Motorcycle,Knitting machine,-0.7365171574376776,False
+Motorcycle,Knitting machine,-0.7864945944561398,False
+Motorcycle,Knitting machine,-0.7677834401338961,False
+Table,Refrigerator,-0.04392741492685792,False
+Table,Refrigerator,-0.08992269182772283,False
+Table,Refrigerator,-0.11684300167298356,False
+Table,Refrigerator,-0.04591296797843214,False
+Table,Refrigerator,0.02289603943627805,False
+Table,Refrigerator,0.04718386064541091,True
+Table,Refrigerator,0.02687311012397564,False
+Table,Refrigerator,0.058655786110145214,True
+Table,Refrigerator,0.03135572405043652,True
+Table,Refrigerator,0.02530240811276263,False
+Table,LCD/LED television,-0.03818481127703056,False
+Table,LCD/LED television,-0.09931484770372442,False
+Table,LCD/LED television,-0.16911597414229562,False
+Table,LCD/LED television,-0.22770921528826754,False
+Table,LCD/LED television,-0.28678760347990906,False
+Table,LCD/LED television,-0.36052740316992143,False
+Table,LCD/LED television,-0.4177954162856081,False
+Table,LCD/LED television,-0.37487380191796915,False
+Table,LCD/LED television,-0.26503318496408235,False
+Table,LCD/LED television,-0.10462726138445733,False
+Table,Air cooler,-0.05638180814963263,False
+Table,Air cooler,-0.13835093327879855,False
+Table,Air cooler,-0.25902187594331927,False
+Table,Air cooler,-0.33019353744708757,False
+Table,Air cooler,-0.4045116660078725,False
+Table,Air cooler,-0.48618381095075214,False
+Table,Air cooler,-0.52899492444246,False
+Table,Air cooler,-0.5069706439064618,False
+Table,Air cooler,-0.454981089194419,False
+Table,Air cooler,-0.4177606767885339,False
+Table,Air cooler,-0.4405611726288199,False
+Table,Dryer,-0.059224274693701055,False
+Table,Dryer,-0.15265592707810952,False
+Table,Dryer,-0.28121319563031116,False
+Table,Dryer,-0.3693459481974447,False
+Table,Dryer,-0.46906625386560497,False
+Table,Dryer,-0.5603539650015081,False
+Table,Dryer,-0.6247925380772499,False
+Table,Dryer,-0.645541954521853,False
+Table,Dryer,-0.5842770794905189,False
+Table,Dryer,-0.4969024086269585,False
+Table,Dryer,-0.31670640418283147,False
+Table,Heater,-0.05560400731839616,False
+Table,Heater,-0.14521044714636944,False
+Table,Heater,-0.26132231270390455,False
+Table,Heater,-0.34999640038902674,False
+Table,Heater,-0.44254241226905217,False
+Table,Heater,-0.5419576698183808,False
+Table,Heater,-0.6517135999873176,False
+Table,Heater,-0.6980752778623742,False
+Table,Heater,-0.6950520098731652,False
+Table,Heater,-0.6115228521303835,False
+Table,Heater,-0.3818613341396824,False
+Table,Microwave,-0.059224274693701055,False
+Table,Microwave,-0.15254675788232216,False
+Table,Microwave,-0.2857884785266839,False
+Table,Microwave,-0.3822279541227492,False
+Table,Microwave,-0.4897253908069181,False
+Table,Microwave,-0.6108553459280496,False
+Table,Microwave,-0.69900836547663,False
+Table,Microwave,-0.7382989887160826,False
+Table,Microwave,-0.6486499536624721,False
+Table,Microwave,-0.5005741363385812,False
+Table,Microwave,-0.175540623331639,False
+Table,UPS,-0.05505157355895634,False
+Table,UPS,-0.14555186995367972,False
+Table,UPS,-0.2786164736887421,False
+Table,UPS,-0.3687252721476757,False
+Table,UPS,-0.4772893573718184,False
+Table,UPS,-0.5812254004778685,False
+Table,UPS,-0.6720013546053493,False
+Table,UPS,-0.7216643126031093,False
+Table,UPS,-0.7053652060383531,False
+Table,UPS,-0.6271308351584635,False
+Table,UPS,-0.41386855346146867,False
+Table,Air conditioner,-0.059224274693701055,False
+Table,Air conditioner,-0.15305918421034445,False
+Table,Air conditioner,-0.2857897338310557,False
+Table,Air conditioner,-0.3832743609959967,False
+Table,Air conditioner,-0.4890602395669365,False
+Table,Air conditioner,-0.5993645976461159,False
+Table,Air conditioner,-0.7107508916644193,False
+Table,Air conditioner,-0.7492444543534474,False
+Table,Air conditioner,-0.7047902151154622,False
+Table,Air conditioner,-0.5907607305475155,False
+Table,Air conditioner,-0.28749563832633285,False
+Table,Laptop or computer,-0.059013301793882,False
+Table,Laptop or computer,-0.14265885276630583,False
+Table,Laptop or computer,-0.27911903297991303,False
+Table,Laptop or computer,-0.36699704381450865,False
+Table,Laptop or computer,-0.47062830840135395,False
+Table,Laptop or computer,-0.5801056532891838,False
+Table,Laptop or computer,-0.6885224594554203,False
+Table,Laptop or computer,-0.7375943457806001,False
+Table,Laptop or computer,-0.6975761146168002,False
+Table,Laptop or computer,-0.6521192876798161,False
+Table,Laptop or computer,-0.47923594165229483,False
+Table,Geyser,-0.058343474150977445,False
+Table,Geyser,-0.15204161109113792,False
+Table,Geyser,-0.28583522706418324,False
+Table,Geyser,-0.38046752137526074,False
+Table,Geyser,-0.49038270131812806,False
+Table,Geyser,-0.6085840730341503,False
+Table,Geyser,-0.7160791009002095,False
+Table,Geyser,-0.785477084713747,False
+Table,Geyser,-0.7723527962879149,False
+Table,Geyser,-0.7216966695162217,False
+Table,Geyser,-0.4238925615187059,False
+Table,Car,-0.059224274693701055,False
+Table,Car,-0.15271523750438323,False
+Table,Car,-0.2829519414759907,False
+Table,Car,-0.3723197308256846,False
+Table,Car,-0.4847632700100513,False
+Table,Car,-0.5974815305377399,False
+Table,Car,-0.7089782297103852,False
+Table,Car,-0.7655740549775193,False
+Table,Car,-0.7540578609122497,False
+Table,Car,-0.7611713816972694,False
+Table,Car,-0.5547600291460206,False
+Table,Cooking range,-0.05788719533902902,False
+Table,Cooking range,-0.15275271358809106,False
+Table,Cooking range,-0.2846594168097923,False
+Table,Cooking range,-0.38140085272303786,False
+Table,Cooking range,-0.4890682843730095,False
+Table,Cooking range,-0.6098451799091513,False
+Table,Cooking range,-0.722922693488908,False
+Table,Cooking range,-0.8088818468688251,False
+Table,Cooking range,-0.8260338156645269,False
+Table,Cooking range,-0.8325767121777474,False
+Table,Cooking range,-0.6315589335843761,False
+Table,Water filter,-0.059224274693701055,False
+Table,Water filter,-0.1525757098453961,False
+Table,Water filter,-0.28521340917319116,False
+Table,Water filter,-0.37805994435162266,False
+Table,Water filter,-0.4801485477719835,False
+Table,Water filter,-0.6132936338826396,False
+Table,Water filter,-0.7333391987628485,False
+Table,Water filter,-0.8147091599161032,False
+Table,Water filter,-0.8307430919641572,False
+Table,Water filter,-0.8708933972079341,False
+Table,Water filter,-0.8153662420021978,False
+Table,Knitting machine,-0.05842246002794414,False
+Table,Knitting machine,-0.15205039751605673,False
+Table,Knitting machine,-0.28388849517124826,False
+Table,Knitting machine,-0.3776191675440076,False
+Table,Knitting machine,-0.49342802687118964,False
+Table,Knitting machine,-0.6095110743285773,False
+Table,Knitting machine,-0.7271810839767718,False
+Table,Knitting machine,-0.8037013542271051,False
+Table,Knitting machine,-0.8266568367307691,False
+Table,Knitting machine,-0.8803041096653168,False
+Table,Knitting machine,-0.8883524981408047,False
+Refrigerator,LCD/LED television,0.005819414849270791,False
+Refrigerator,LCD/LED television,-0.008567531285400234,False
+Refrigerator,LCD/LED television,-0.04451417313601966,False
+Refrigerator,LCD/LED television,-0.1617480967606848,False
+Refrigerator,LCD/LED television,-0.29425952738903904,False
+Refrigerator,LCD/LED television,-0.4101939670726509,False
+Refrigerator,LCD/LED television,-0.43387567879051975,False
+Refrigerator,LCD/LED television,-0.4264235930988251,False
+Refrigerator,LCD/LED television,-0.29803088674510536,False
+Refrigerator,LCD/LED television,-0.13017030255389683,False
+Refrigerator,Air cooler,-0.012414066416921029,False
+Refrigerator,Air cooler,-0.04688944024178257,False
+Refrigerator,Air cooler,-0.1320775359614679,False
+Refrigerator,Air cooler,-0.25192312704564107,False
+Refrigerator,Air cooler,-0.4035063371534073,False
+Refrigerator,Air cooler,-0.529766781363225,False
+Refrigerator,Air cooler,-0.570698833144323,False
+Refrigerator,Air cooler,-0.5426858271795711,False
+Refrigerator,Air cooler,-0.4953107436028255,False
+Refrigerator,Air cooler,-0.44882664664897887,False
+Refrigerator,Air cooler,-0.4612959402553398,False
+Refrigerator,Dryer,-0.015265515772295141,False
+Refrigerator,Dryer,-0.06113884966999059,False
+Refrigerator,Dryer,-0.15473690781233587,False
+Refrigerator,Dryer,-0.2907223039479744,False
+Refrigerator,Dryer,-0.4557894955398315,False
+Refrigerator,Dryer,-0.6003961725747422,False
+Refrigerator,Dryer,-0.665780847445867,False
+Refrigerator,Dryer,-0.6779306730181769,False
+Refrigerator,Dryer,-0.63753072336894,False
+Refrigerator,Dryer,-0.525984805273118,False
+Refrigerator,Dryer,-0.3367437887391923,False
+Refrigerator,Heater,-0.011699547298618192,False
+Refrigerator,Heater,-0.0544077237924044,False
+Refrigerator,Heater,-0.13549942505091833,False
+Refrigerator,Heater,-0.27096849711915794,False
+Refrigerator,Heater,-0.4265240566020102,False
+Refrigerator,Heater,-0.5897822166388527,False
+Refrigerator,Heater,-0.6882257649680941,False
+Refrigerator,Heater,-0.7493469426661754,False
+Refrigerator,Heater,-0.7372815602813714,False
+Refrigerator,Heater,-0.6406331657542148,False
+Refrigerator,Heater,-0.4017822367058085,False
+Refrigerator,Microwave,-0.015265515772295141,False
+Refrigerator,Microwave,-0.06097043182843833,False
+Refrigerator,Microwave,-0.1593497443700626,False
+Refrigerator,Microwave,-0.3002545656524478,False
+Refrigerator,Microwave,-0.4790647323765147,False
+Refrigerator,Microwave,-0.6441237787421258,False
+Refrigerator,Microwave,-0.7490007239431268,False
+Refrigerator,Microwave,-0.7673598243930123,False
+Refrigerator,Microwave,-0.6986413440914913,False
+Refrigerator,Microwave,-0.5292539470297313,False
+Refrigerator,Microwave,-0.194084219638348,False
+Refrigerator,UPS,-0.011079873584255082,False
+Refrigerator,UPS,-0.0538408590497697,False
+Refrigerator,UPS,-0.15227384621257462,False
+Refrigerator,UPS,-0.28828374315669586,False
+Refrigerator,UPS,-0.4659365992853445,False
+Refrigerator,UPS,-0.6149655614196451,False
+Refrigerator,UPS,-0.7181755567753738,False
+Refrigerator,UPS,-0.76720832217844,False
+Refrigerator,UPS,-0.7522827268084029,False
+Refrigerator,UPS,-0.6574852312468782,False
+Refrigerator,UPS,-0.4316924075414962,False
+Refrigerator,Air conditioner,-0.015265515772295141,False
+Refrigerator,Air conditioner,-0.06143268159547517,False
+Refrigerator,Air conditioner,-0.15948290016550346,False
+Refrigerator,Air conditioner,-0.30033456488589977,False
+Refrigerator,Air conditioner,-0.4789659078332631,False
+Refrigerator,Air conditioner,-0.637733151753603,False
+Refrigerator,Air conditioner,-0.7508830473618608,False
+Refrigerator,Air conditioner,-0.7898890717995821,False
+Refrigerator,Air conditioner,-0.7545837927153292,False
+Refrigerator,Air conditioner,-0.6213742224433939,False
+Refrigerator,Air conditioner,-0.30489423744023836,False
+Refrigerator,Laptop or computer,-0.015053851584494193,False
+Refrigerator,Laptop or computer,-0.0513758880439929,False
+Refrigerator,Laptop or computer,-0.15227793264936018,False
+Refrigerator,Laptop or computer,-0.28636911266145526,False
+Refrigerator,Laptop or computer,-0.45931054757259726,False
+Refrigerator,Laptop or computer,-0.6180534283975574,False
+Refrigerator,Laptop or computer,-0.7376774154430017,False
+Refrigerator,Laptop or computer,-0.7704220910526846,False
+Refrigerator,Laptop or computer,-0.7527750391361858,False
+Refrigerator,Laptop or computer,-0.6809149422628027,False
+Refrigerator,Laptop or computer,-0.4984189539104117,False
+Refrigerator,Geyser,-0.014381855249860498,False
+Refrigerator,Geyser,-0.06042195364107701,False
+Refrigerator,Geyser,-0.15930018254473066,False
+Refrigerator,Geyser,-0.2985989112490965,False
+Refrigerator,Geyser,-0.4794681579665775,False
+Refrigerator,Geyser,-0.6446461287952815,False
+Refrigerator,Geyser,-0.7617191412786715,False
+Refrigerator,Geyser,-0.822168329450839,False
+Refrigerator,Geyser,-0.8212757274807528,False
+Refrigerator,Geyser,-0.7550006413008259,False
+Refrigerator,Geyser,-0.44293254809711524,False
+Refrigerator,Car,-0.015265515772295141,False
+Refrigerator,Car,-0.06122763864531868,False
+Refrigerator,Car,-0.15650917292456692,False
+Refrigerator,Car,-0.29146357490148933,False
+Refrigerator,Car,-0.4749050242875762,False
+Refrigerator,Car,-0.632678989363294,False
+Refrigerator,Car,-0.7536712925275549,False
+Refrigerator,Car,-0.8037576798387074,False
+Refrigerator,Car,-0.8110254204402033,False
+Refrigerator,Car,-0.7906937928123462,False
+Refrigerator,Car,-0.5740624828093632,False
+Refrigerator,Cooking range,-0.013960918686900331,False
+Refrigerator,Cooking range,-0.06099593271950311,False
+Refrigerator,Cooking range,-0.15856680175346735,False
+Refrigerator,Cooking range,-0.2994349648882172,False
+Refrigerator,Cooking range,-0.478367223301023,False
+Refrigerator,Cooking range,-0.6466329227598996,False
+Refrigerator,Cooking range,-0.7680997994264761,False
+Refrigerator,Cooking range,-0.8429236247560314,False
+Refrigerator,Cooking range,-0.8820812820355335,False
+Refrigerator,Cooking range,-0.8660780499975441,False
+Refrigerator,Cooking range,-0.6519461911800377,False
+Refrigerator,Water filter,-0.015265515772295141,False
+Refrigerator,Water filter,-0.06104069864206476,False
+Refrigerator,Water filter,-0.15880955938859503,False
+Refrigerator,Water filter,-0.29653464584395217,False
+Refrigerator,Water filter,-0.47113225450136664,False
+Refrigerator,Water filter,-0.6504938057275341,False
+Refrigerator,Water filter,-0.7782928053168484,False
+Refrigerator,Water filter,-0.8454267333369815,False
+Refrigerator,Water filter,-0.8899038004839978,False
+Refrigerator,Water filter,-0.900839955167342,False
+Refrigerator,Water filter,-0.8409286392087616,False
+Refrigerator,Knitting machine,-0.01446109479302518,False
+Refrigerator,Knitting machine,-0.0604514106925495,False
+Refrigerator,Knitting machine,-0.15807942714318374,False
+Refrigerator,Knitting machine,-0.29601676430904,False
+Refrigerator,Knitting machine,-0.4820875559312823,False
+Refrigerator,Knitting machine,-0.6447944653404912,False
+Refrigerator,Knitting machine,-0.7740631988599301,False
+Refrigerator,Knitting machine,-0.8365059925599797,False
+Refrigerator,Knitting machine,-0.8874327070312722,False
+Refrigerator,Knitting machine,-0.9112131236406301,False
+Refrigerator,Knitting machine,-0.9123524320069898,False
+LCD/LED television,Air cooler,-0.018225757084351594,False
+LCD/LED television,Air cooler,-0.03866086010237907,False
+LCD/LED television,Air cooler,-0.0893870707572086,False
+LCD/LED television,Air cooler,-0.09927511983835131,False
+LCD/LED television,Air cooler,-0.12355919431076333,False
+LCD/LED television,Air cooler,-0.12875272700161106,False
+LCD/LED television,Air cooler,-0.1347765123527964,False
+LCD/LED television,Air cooler,-0.11822251453733679,False
+LCD/LED television,Air cooler,-0.1361910984585949,False
+LCD/LED television,Air cooler,-0.19591687117690426,False
+LCD/LED television,Air cooler,-0.3491243551145584,False
+LCD/LED television,Dryer,-0.021087151329387627,False
+LCD/LED television,Dryer,-0.05290086392017033,False
+LCD/LED television,Dryer,-0.11150501271988261,False
+LCD/LED television,Dryer,-0.13916305055027905,False
+LCD/LED television,Dryer,-0.17976878836631666,False
+LCD/LED television,Dryer,-0.20663823991724317,False
+LCD/LED television,Dryer,-0.21580821562569552,False
+LCD/LED television,Dryer,-0.23502098718847927,False
+LCD/LED television,Dryer,-0.2662521383764318,False
+LCD/LED television,Dryer,-0.28093930787079613,False
+LCD/LED television,Dryer,-0.227558992806576,False
+LCD/LED television,Heater,-0.01752186367278441,False
+LCD/LED television,Heater,-0.04616767528459516,False
+LCD/LED television,Heater,-0.09145301598254398,False
+LCD/LED television,Heater,-0.11870285985661364,False
+LCD/LED television,Heater,-0.15111440406275373,False
+LCD/LED television,Heater,-0.18442852553881117,False
+LCD/LED television,Heater,-0.20469083058147886,False
+LCD/LED television,Heater,-0.29419099459875453,False
+LCD/LED television,Heater,-0.34909411287018954,False
+LCD/LED television,Heater,-0.3861357633794116,False
+LCD/LED television,Heater,-0.2924475628991341,False
+LCD/LED television,Microwave,-0.021087151329387627,False
+LCD/LED television,Microwave,-0.05276101302390741,False
+LCD/LED television,Microwave,-0.11542568465467494,False
+LCD/LED television,Microwave,-0.14939621451590834,False
+LCD/LED television,Microwave,-0.200607989216735,False
+LCD/LED television,Microwave,-0.2443270006178064,False
+LCD/LED television,Microwave,-0.27802010996635224,False
+LCD/LED television,Microwave,-0.33401898347372705,False
+LCD/LED television,Microwave,-0.3377138807118303,False
+LCD/LED television,Microwave,-0.29490736748900187,False
+LCD/LED television,Microwave,-0.1518138947473977,False
+LCD/LED television,UPS,-0.016896642855483025,False
+LCD/LED television,UPS,-0.045588662850029237,False
+LCD/LED television,UPS,-0.10832430560101242,False
+LCD/LED television,UPS,-0.13614534447454438,False
+LCD/LED television,UPS,-0.18977245714080215,False
+LCD/LED television,UPS,-0.214570173349954,False
+LCD/LED television,UPS,-0.24327648171582253,False
+LCD/LED television,UPS,-0.3166759846879703,False
+LCD/LED television,UPS,-0.36537443698968153,False
+LCD/LED television,UPS,-0.39887637644451046,False
+LCD/LED television,UPS,-0.31983834631127106,False
+LCD/LED television,Air conditioner,-0.021087151329387627,False
+LCD/LED television,Air conditioner,-0.053260279298488956,False
+LCD/LED television,Air conditioner,-0.11551244394979315,False
+LCD/LED television,Air conditioner,-0.15016543619990963,False
+LCD/LED television,Air conditioner,-0.19940199779639167,False
+LCD/LED television,Air conditioner,-0.23614470557855372,False
+LCD/LED television,Air conditioner,-0.27837594504058044,False
+LCD/LED television,Air conditioner,-0.34025388327550504,False
+LCD/LED television,Air conditioner,-0.38012302075911075,False
+LCD/LED television,Air conditioner,-0.37330523344963934,False
+LCD/LED television,Air conditioner,-0.19696377781538832,False
+LCD/LED television,Laptop or computer,-0.020875531686113735,False
+LCD/LED television,Laptop or computer,-0.0431241660632314,False
+LCD/LED television,Laptop or computer,-0.1081299682491101,False
+LCD/LED television,Laptop or computer,-0.13595894189799085,False
+LCD/LED television,Laptop or computer,-0.17859976420033832,False
+LCD/LED television,Laptop or computer,-0.21688988233736328,False
+LCD/LED television,Laptop or computer,-0.2609114451088458,False
+LCD/LED television,Laptop or computer,-0.3185948926808596,False
+LCD/LED television,Laptop or computer,-0.36639179504075214,False
+LCD/LED television,Laptop or computer,-0.41957555921748635,False
+LCD/LED television,Laptop or computer,-0.38368019220924116,False
+LCD/LED television,Geyser,-0.020203673315389793,False
+LCD/LED television,Geyser,-0.05220414994469984,False
+LCD/LED television,Geyser,-0.11548171000643129,False
+LCD/LED television,Geyser,-0.14754470401476968,False
+LCD/LED television,Geyser,-0.20080840891208898,False
+LCD/LED television,Geyser,-0.24207248425060482,False
+LCD/LED television,Geyser,-0.284623224098632,False
+LCD/LED television,Geyser,-0.36393302031112373,False
+LCD/LED television,Geyser,-0.4255813255537257,False
+LCD/LED television,Geyser,-0.48256747117470433,False
+LCD/LED television,Geyser,-0.33402215487764064,False
+LCD/LED television,Car,-0.021087151329387627,False
+LCD/LED television,Car,-0.05303144853530799,False
+LCD/LED television,Car,-0.11288103677972966,False
+LCD/LED television,Car,-0.13976250286341402,False
+LCD/LED television,Car,-0.19477893485944842,False
+LCD/LED television,Car,-0.23463472724389636,False
+LCD/LED television,Car,-0.27195892903633345,False
+LCD/LED television,Car,-0.34838232516424605,False
+LCD/LED television,Car,-0.4072047848869153,False
+LCD/LED television,Car,-0.5188764665487213,False
+LCD/LED television,Car,-0.4555760990852846,False
+LCD/LED television,Cooking range,-0.01978282049425457,False
+LCD/LED television,Cooking range,-0.05275704511414315,False
+LCD/LED television,Cooking range,-0.11482661921683288,False
+LCD/LED television,Cooking range,-0.1486145250657897,False
+LCD/LED television,Cooking range,-0.20008992664524913,False
+LCD/LED television,Cooking range,-0.24086784414045348,False
+LCD/LED television,Cooking range,-0.2900682687623353,False
+LCD/LED television,Cooking range,-0.371607384043986,False
+LCD/LED television,Cooking range,-0.46474555598022854,False
+LCD/LED television,Cooking range,-0.5839251582253846,False
+LCD/LED television,Cooking range,-0.5350048285940923,False
+LCD/LED television,Water filter,-0.021087151329387627,False
+LCD/LED television,Water filter,-0.05283168685721838,False
+LCD/LED television,Water filter,-0.11488263510046814,False
+LCD/LED television,Water filter,-0.1456040431466511,False
+LCD/LED television,Water filter,-0.18982615642728815,False
+LCD/LED television,Water filter,-0.24716906650477546,False
+LCD/LED television,Water filter,-0.2928501531197691,False
+LCD/LED television,Water filter,-0.3847579693883727,False
+LCD/LED television,Water filter,-0.464058522057106,False
+LCD/LED television,Water filter,-0.6082032825609832,False
+LCD/LED television,Water filter,-0.7158862358543625,False
+LCD/LED television,Knitting machine,-0.020282896863764964,False
+LCD/LED television,Knitting machine,-0.05226753470168449,False
+LCD/LED television,Knitting machine,-0.11431830866325092,False
+LCD/LED television,Knitting machine,-0.14385199429763082,False
+LCD/LED television,Knitting machine,-0.20341430021654097,False
+LCD/LED television,Knitting machine,-0.24393955535324005,False
+LCD/LED television,Knitting machine,-0.29050348084360883,False
+LCD/LED television,Knitting machine,-0.3761367504923556,False
+LCD/LED television,Knitting machine,-0.45002408422770324,False
+LCD/LED television,Knitting machine,-0.6201289061755364,False
+LCD/LED television,Knitting machine,-0.7868740023929082,False
+Air cooler,Dryer,-0.0028519898277717093,False
+Air cooler,Dryer,-0.014162837895172335,False
+Air cooler,Dryer,-0.022092454348980516,False
+Air cooler,Dryer,-0.03895759501843597,False
+Air cooler,Dryer,-0.05505994390647971,False
+Air cooler,Dryer,-0.07461363521909121,False
+Air cooler,Dryer,-0.08196514951442706,False
+Air cooler,Dryer,-0.1125350861626451,False
+Air cooler,Dryer,-0.12511077907145773,False
+Air cooler,Dryer,-0.10347275385271754,False
+Air cooler,Dryer,0.10735374536905262,True
+Air cooler,Heater,0.0007146229093889988,False
+Air cooler,Heater,-0.007412072121426595,False
+Air cooler,Heater,-0.0021485366362280905,False
+Air cooler,Heater,-0.018159666225480924,False
+Air cooler,Heater,-0.02583368004343751,False
+Air cooler,Heater,-0.05316682973041183,False
+Air cooler,Heater,-0.0692048379253225,False
+Air cooler,Heater,-0.1568312391728361,False
+Air cooler,Heater,-0.21412437810381194,False
+Air cooler,Heater,-0.2095820313670122,False
+Air cooler,Heater,0.03593274369384891,True
+Air cooler,Microwave,-0.0028519898277717093,False
+Air cooler,Microwave,-0.013995514219922844,False
+Air cooler,Microwave,-0.026033324617627654,False
+Air cooler,Microwave,-0.048589388735714854,False
+Air cooler,Microwave,-0.073627212641795,False
+Air cooler,Microwave,-0.11235356131828378,False
+Air cooler,Microwave,-0.13902312058813285,False
+Air cooler,Microwave,-0.20606359725954937,False
+Air cooler,Microwave,-0.21057905131862667,False
+Air cooler,Microwave,-0.16363626452315727,False
+Air cooler,Microwave,0.1471330554838861,True
+Air cooler,UPS,0.0013339260878993935,False
+Air cooler,UPS,-0.006789262764485794,False
+Air cooler,UPS,-0.018672210240930822,False
+Air cooler,UPS,-0.03551118407205928,False
+Air cooler,UPS,-0.06312033826427182,False
+Air cooler,UPS,-0.08387382735068047,False
+Air cooler,UPS,-0.10532006892659486,False
+Air cooler,UPS,-0.18736451831506648,False
+Air cooler,UPS,-0.2215444298839289,False
+Air cooler,UPS,-0.22925213925762655,False
+Air cooler,UPS,0.008406214482280627,False
+Air cooler,Air conditioner,-0.0028519898277717093,False
+Air cooler,Air conditioner,-0.014495131607623264,False
+Air cooler,Air conditioner,-0.026101594491180716,False
+Air cooler,Air conditioner,-0.049114046179644905,False
+Air cooler,Air conditioner,-0.07397207911843998,False
+Air cooler,Air conditioner,-0.1033423743348585,False
+Air cooler,Air conditioner,-0.1398310295150397,False
+Air cooler,Air conditioner,-0.211332108802553,False
+Air cooler,Air conditioner,-0.2484269171921311,False
+Air cooler,Air conditioner,-0.2430697971909283,False
+Air cooler,Air conditioner,-0.09180837896115535,False
+Air cooler,Air conditioner,0.2018368041711831,True
+Air cooler,Laptop or computer,-0.0026402785815497236,False
+Air cooler,Laptop or computer,-0.00448341631369052,False
+Air cooler,Laptop or computer,-0.018153249002613503,False
+Air cooler,Laptop or computer,-0.03531719858053517,False
+Air cooler,Laptop or computer,-0.053887673041310966,False
+Air cooler,Laptop or computer,-0.08228947519725024,False
+Air cooler,Laptop or computer,-0.1219211686561972,False
+Air cooler,Laptop or computer,-0.19266478222022781,False
+Air cooler,Laptop or computer,-0.2265877068476703,False
+Air cooler,Laptop or computer,-0.24149526092124537,False
+Air cooler,Laptop or computer,-0.05704171791156831,False
+Air cooler,Geyser,-0.0019681402193926015,False
+Air cooler,Geyser,-0.013420041508927547,False
+Air cooler,Geyser,-0.02601465724571512,False
+Air cooler,Geyser,-0.046594514411973965,False
+Air cooler,Geyser,-0.07433097270316896,False
+Air cooler,Geyser,-0.10959523129115258,False
+Air cooler,Geyser,-0.1445506922244747,False
+Air cooler,Geyser,-0.2295007731702688,False
+Air cooler,Geyser,-0.29088745720386516,False
+Air cooler,Geyser,-0.3174295317712529,False
+Air cooler,Geyser,-0.25205988581197714,False
+Air cooler,Geyser,0.06639249148993509,True
+Air cooler,Car,-0.0028519898277717093,False
+Air cooler,Car,-0.014262645746615942,False
+Air cooler,Car,-0.02359591381400941,False
+Air cooler,Car,-0.03945628824056932,False
+Air cooler,Car,-0.06774540971673514,False
+Air cooler,Car,-0.10176535741581097,False
+Air cooler,Car,-0.13310933934646638,False
+Air cooler,Car,-0.21660810170085162,False
+Air cooler,Car,-0.2695001127156973,False
+Air cooler,Car,-0.33794839556136796,False
+Air cooler,Car,-0.13533114734311036,False
+Air cooler,Cooking range,-0.0015471204041577673,False
+Air cooler,Cooking range,-0.013975676254952697,False
+Air cooler,Cooking range,-0.025332882270920253,False
+Air cooler,Cooking range,-0.04758017934735216,False
+Air cooler,Cooking range,-0.0738074346920278,False
+Air cooler,Cooking range,-0.107957178605491,False
+Air cooler,Cooking range,-0.14953220997543404,False
+Air cooler,Cooking range,-0.23835647365993867,False
+Air cooler,Cooking range,-0.3198749440134651,False
+Air cooler,Cooking range,-0.40255215272078954,False
+Air cooler,Cooking range,-0.39183208161224703,False
+Air cooler,Cooking range,-0.15567988524945264,False
+Air cooler,Water filter,-0.0028519898277717093,False
+Air cooler,Water filter,-0.014065324273347803,False
+Air cooler,Water filter,-0.025532335574603434,False
+Air cooler,Water filter,-0.04462699813853351,False
+Air cooler,Water filter,-0.06498051223815222,False
+Air cooler,Water filter,-0.11152386979872111,False
+Air cooler,Water filter,-0.15237033486523108,False
+Air cooler,Water filter,-0.2498471667025634,False
+Air cooler,Water filter,-0.32135558233480116,False
+Air cooler,Water filter,-0.4293425409139754,False
+Air cooler,Water filter,-0.38809155701717485,False
+Air cooler,Knitting machine,-0.0020473959266503272,False
+Air cooler,Knitting machine,-0.013507505374334051,False
+Air cooler,Knitting machine,-0.024799042347564804,False
+Air cooler,Knitting machine,-0.04314446228303523,False
+Air cooler,Knitting machine,-0.07624852610676083,False
+Air cooler,Knitting machine,-0.11126387277816885,False
+Air cooler,Knitting machine,-0.149255904608373,False
+Air cooler,Knitting machine,-0.24142913418679515,False
+Air cooler,Knitting machine,-0.311785277136871,False
+Air cooler,Knitting machine,-0.43954983740736886,False
+Air cooler,Knitting machine,-0.4522184780667627,False
+Dryer,Heater,0.003566605468071847,False
+Dryer,Heater,0.006775867866355409,False
+Dryer,Heater,0.019814877600787505,False
+Dryer,Heater,0.021069564102079608,False
+Dryer,Heater,0.02924521010368271,False
+Dryer,Heater,0.02273561674571032,False
+Dryer,Heater,0.01334802574101504,False
+Dryer,Heater,-0.03861265875114886,False
+Dryer,Heater,-0.08250291349442399,False
+Dryer,Heater,-0.10039431349311742,False
+Dryer,Heater,-0.10071149113856126,False
+Dryer,Heater,-0.0523659232432101,False
+Dryer,Microwave,0.0,False
+Dryer,Microwave,0.00016697892360973017,False
+Dryer,Microwave,-0.0038852760281633276,False
+Dryer,Microwave,-0.009622839962699678,False
+Dryer,Microwave,-0.018180229145912656,False
+Dryer,Microwave,-0.037031375099162094,False
+Dryer,Microwave,-0.0559743392063681,False
+Dryer,Microwave,-0.09257131263447901,False
+Dryer,Microwave,-0.08887157848710694,False
+Dryer,Microwave,-0.036809878457488454,False
+Dryer,Microwave,0.08325376053854461,True
+Dryer,UPS,0.004186350267261279,False
+Dryer,UPS,0.0074077868148201935,False
+Dryer,UPS,0.0035063084006940314,False
+Dryer,UPS,0.003496077970257687,False
+Dryer,UPS,-0.007547025724541051,False
+Dryer,UPS,-0.009575917841930529,False
+Dryer,UPS,-0.021833734538158435,False
+Dryer,UPS,-0.07088280234485446,False
+Dryer,UPS,-0.09426365422500171,False
+Dryer,UPS,-0.11314431945961903,False
+Dryer,UPS,-0.11500628359727866,False
+Dryer,UPS,-0.08823140463957013,False
+Dryer,Air conditioner,0.0,False
+Dryer,Air conditioner,-0.0003316110312524698,False
+Dryer,Air conditioner,-0.00396299799997769,False
+Dryer,Air conditioner,-0.01008821962954401,False
+Dryer,Air conditioner,-0.018776732100590467,False
+Dryer,Air conditioner,-0.02820214694284245,False
+Dryer,Air conditioner,-0.056567484581095936,False
+Dryer,Air conditioner,-0.0950026265099139,False
+Dryer,Air conditioner,-0.12013875048768585,False
+Dryer,Air conditioner,-0.11267492078816418,False
+Dryer,Air conditioner,-0.056358321259147526,False
+Dryer,Air conditioner,0.04379232029199953,True
+Dryer,Laptop or computer,0.00021171284042976324,False
+Dryer,Laptop or computer,0.009660716205753463,False
+Dryer,Laptop or computer,0.004070853547470596,False
+Dryer,Laptop or computer,0.003742198177208115,False
+Dryer,Laptop or computer,0.0011827717009050241,False
+Dryer,Laptop or computer,-0.00678483959071164,False
+Dryer,Laptop or computer,-0.03796971868093987,False
+Dryer,Laptop or computer,-0.07713822686793508,False
+Dryer,Laptop or computer,-0.0994554776036405,False
+Dryer,Laptop or computer,-0.1132981275809477,False
+Dryer,Laptop or computer,-0.15621584158153246,False
+Dryer,Laptop or computer,-0.1486099788964521,False
+Dryer,Geyser,0.0008838545695572326,False
+Dryer,Geyser,0.0007510220192536606,False
+Dryer,Geyser,-0.0038547137123899474,False
+Dryer,Geyser,-0.007634865428310785,False
+Dryer,Geyser,-0.018869902322403875,False
+Dryer,Geyser,-0.03446964904301334,False
+Dryer,Geyser,-0.06084060387567016,False
+Dryer,Geyser,-0.11383326672872462,False
+Dryer,Geyser,-0.15897895923503422,False
+Dryer,Geyser,-0.17990936725992812,False
+Dryer,Geyser,-0.20077908508346168,False
+Dryer,Geyser,-0.08165549872440026,False
+Dryer,Car,0.0,False
+Dryer,Car,-9.960252537510566e-05,False
+Dryer,Car,-0.0015011972468683549,False
+Dryer,Car,-0.0005171208041660266,False
+Dryer,Car,-0.012208668961566093,False
+Dryer,Car,-0.026612394620857356,False
+Dryer,Car,-0.04977190288074618,False
+Dryer,Car,-0.10083882300821848,False
+Dryer,Car,-0.13535708327178775,False
+Dryer,Car,-0.19009354712129928,False
+Dryer,Car,-0.2572694998821706,False
+Dryer,Car,-0.21506438249820092,False
+Dryer,Cooking range,0.0013048751812082047,False
+Dryer,Cooking range,0.00020119890430972848,False
+Dryer,Cooking range,-0.0031933743618448697,False
+Dryer,Cooking range,-0.00856217303183339,False
+Dryer,Cooking range,-0.01844256132802923,False
+Dryer,Cooking range,-0.032739790234209365,False
+Dryer,Cooking range,-0.0652717162539111,False
+Dryer,Cooking range,-0.12217491764469168,False
+Dryer,Cooking range,-0.18534667111143305,False
+Dryer,Cooking range,-0.25390487889557817,False
+Dryer,Cooking range,-0.32829102339656063,False
+Dryer,Cooking range,-0.2908401953626343,False
+Dryer,Water filter,0.0,False
+Dryer,Water filter,9.731278684570844e-05,False
+Dryer,Water filter,-0.0033923475720785403,False
+Dryer,Water filter,-0.0056937925819806855,False
+Dryer,Water filter,-0.009818110196587593,False
+Dryer,Water filter,-0.035326807020164525,False
+Dryer,Water filter,-0.06828539438058695,False
+Dryer,Water filter,-0.13389220626749224,False
+Dryer,Water filter,-0.1869183448390876,False
+Dryer,Water filter,-0.26459537317179194,False
+Dryer,Water filter,-0.37944707275208545,False
+Dryer,Water filter,-0.49336562679142193,False
+Dryer,Knitting machine,0.0008045985992951891,False
+Dryer,Knitting machine,0.000662863219788014,False
+Dryer,Knitting machine,-0.002656994577530001,False
+Dryer,Knitting machine,-0.004194372615929366,False
+Dryer,Knitting machine,-0.02067695386478915,False
+Dryer,Knitting machine,-0.0357042253576093,False
+Dryer,Knitting machine,-0.06583323615605757,False
+Dryer,Knitting machine,-0.12633176815819036,False
+Dryer,Knitting machine,-0.1743516025910048,False
+Dryer,Knitting machine,-0.2674049817204641,False
+Dryer,Knitting machine,-0.39181569017639933,False
+Dryer,Knitting machine,-0.580744517456266,False
+Heater,Microwave,-0.003566605468071847,False
+Heater,Microwave,-0.006608423212573777,False
+Heater,Microwave,-0.023727052517497835,False
+Heater,Microwave,-0.030798619546548403,False
+Heater,Microwave,-0.047571100797973685,False
+Heater,Microwave,-0.06046395998787709,False
+Heater,Microwave,-0.07057664672134006,False
+Heater,Microwave,-0.05765325475895662,False
+Heater,Microwave,-0.01210212434250034,False
+Heater,Microwave,0.05426777803243635,True
+Heater,Microwave,0.12376703400426203,True
+Heater,Microwave,0.1998118275831542,True
+Heater,UPS,0.0006197540527742274,False
+Heater,UPS,0.0006303041075453181,False
+Heater,UPS,-0.016425937248762262,False
+Heater,UPS,-0.017561834822728578,False
+Heater,UPS,-0.03708962128836438,False
+Heater,UPS,-0.03220410466394252,False
+Heater,UPS,-0.035806315679652444,False
+Heater,UPS,-0.03498566225146138,False
+Heater,UPS,-0.013675294348011083,False
+Heater,UPS,-0.012964325608395832,False
+Heater,UPS,-0.015720909876477784,False
+Heater,UPS,-0.034506565182613524,False
+Heater,Air conditioner,-0.003566605468071847,False
+Heater,Air conditioner,-0.007108403155664224,False
+Heater,Air conditioner,-0.02379589382651665,False
+Heater,Air conditioner,-0.03127681869970245,False
+Heater,Air conditioner,-0.04813796470418649,False
+Heater,Air conditioner,-0.05135720496953972,False
+Heater,Air conditioner,-0.07062898384475624,False
+Heater,Air conditioner,-0.061065729614867024,False
+Heater,Air conditioner,-0.04039316546629752,False
+Heater,Air conditioner,-0.01899438286749555,False
+Heater,Air conditioner,0.03725559643747128,True
+Heater,Air conditioner,0.09561711587585253,True
+Heater,Laptop or computer,-0.0033548951609105844,False
+Heater,Laptop or computer,0.0029110336055353393,False
+Heater,Laptop or computer,-0.01590295057674016,False
+Heater,Laptop or computer,-0.01731039893631286,False
+Heater,Laptop or computer,-0.028245869001218418,False
+Heater,Laptop or computer,-0.029673759226473057,False
+Heater,Laptop or computer,-0.05222004327218951,False
+Heater,Laptop or computer,-0.04138658529661528,False
+Heater,Laptop or computer,-0.019944912494159556,False
+Heater,Laptop or computer,-0.014463321865591294,False
+Heater,Laptop or computer,-0.05153171025089898,False
+Heater,Laptop or computer,-0.0939141400007808,False
+Heater,Geyser,-0.002682334119102259,False
+Heater,Geyser,-0.0060255883378159715,False
+Heater,Geyser,-0.023700412002443084,False
+Heater,Geyser,-0.028758321777829405,False
+Heater,Geyser,-0.04826987353795851,False
+Heater,Geyser,-0.057734666897012156,False
+Heater,Geyser,-0.07502070045558644,False
+Heater,Geyser,-0.08080936507286457,False
+Heater,Geyser,-0.0788887211620436,False
+Heater,Geyser,-0.07954127801829364,False
+Heater,Geyser,-0.10566718728783445,False
+Heater,Geyser,-0.028024379060051507,False
+Heater,Car,-0.003566605468071847,False
+Heater,Car,-0.006875748093201007,False
+Heater,Car,-0.021323438235797958,False
+Heater,Car,-0.02153852160028895,False
+Heater,Car,-0.041672486219979585,False
+Heater,Car,-0.05004812604760238,False
+Heater,Car,-0.06366130335058158,False
+Heater,Car,-0.06598711108753252,False
+Heater,Car,-0.05670999582463915,False
+Heater,Car,-0.08679179602016224,False
+Heater,Car,-0.1525565351615163,False
+Heater,Car,-0.1584345687342652,False
+Heater,Cooking range,-0.002261740812948743,False
+Heater,Cooking range,-0.006581077781660138,False
+Heater,Cooking range,-0.023031586313401863,False
+Heater,Cooking range,-0.029731571092278367,False
+Heater,Cooking range,-0.04782963922527624,False
+Heater,Cooking range,-0.05604737595829504,False
+Heater,Cooking range,-0.07970471025463036,False
+Heater,Cooking range,-0.08795216036841531,False
+Heater,Cooking range,-0.1059877046463652,False
+Heater,Cooking range,-0.15188795427430934,False
+Heater,Cooking range,-0.22293183371445988,False
+Heater,Cooking range,-0.23277781644005446,False
+Heater,Water filter,-0.003566605468071847,False
+Heater,Water filter,-0.006678283685946621,False
+Heater,Water filter,-0.02322982345034246,False
+Heater,Water filter,-0.02680430328151815,False
+Heater,Water filter,-0.03914683577191752,False
+Heater,Water filter,-0.05882299843340424,False
+Heater,Water filter,-0.08264942018592979,False
+Heater,Water filter,-0.1005496172771444,False
+Heater,Water filter,-0.10804658346669592,False
+Heater,Water filter,-0.16001493538133307,False
+Heater,Water filter,-0.26812790489851956,False
+Heater,Water filter,-0.43341886540673896,False
+Heater,Knitting machine,-0.0027620147948911942,False
+Heater,Knitting machine,-0.006115447639430579,False
+Heater,Knitting machine,-0.022500608655558866,False
+Heater,Knitting machine,-0.025280700001964328,False
+Heater,Knitting machine,-0.050160756440181864,False
+Heater,Knitting machine,-0.05921099705209247,False
+Heater,Knitting machine,-0.08000963706945936,False
+Heater,Knitting machine,-0.09226971880211764,False
+Heater,Knitting machine,-0.09602421636186788,False
+Heater,Knitting machine,-0.16149268946162232,False
+Heater,Knitting machine,-0.281277016003353,False
+Heater,Knitting machine,-0.5132831979383117,False
+Microwave,UPS,0.004186350267261279,False
+Microwave,UPS,0.007240260798170301,False
+Microwave,UPS,0.007422130762826531,False
+Microwave,UPS,0.013134214662000186,False
+Microwave,UPS,0.010771093534816025,False
+Microwave,UPS,0.027493320711525864,False
+Microwave,UPS,0.03469840634850485,True
+Microwave,UPS,0.023394108116176114,False
+Microwave,UPS,-0.0011688708902491407,False
+Microwave,UPS,-0.0683284685330337,False
+Microwave,UPS,-0.1354533648595279,False
+Microwave,UPS,-0.23650187909760334,False
+Microwave,Air conditioner,0.0,False
+Microwave,Air conditioner,-0.0004985899272542521,False
+Microwave,Air conditioner,-7.959936662064592e-05,False
+Microwave,Air conditioner,-0.00046974538378096245,False
+Microwave,Air conditioner,-0.000571946527939354,False
+Microwave,Air conditioner,0.008706369316208279,False
+Microwave,Air conditioner,0.00034348445386370163,False
+Microwave,Air conditioner,-0.002909071903072831,False
+Microwave,Air conditioner,-0.02650520198889876,False
+Microwave,Air conditioner,-0.07061116633045081,False
+Microwave,Air conditioner,-0.09011917400774161,False
+Microwave,Laptop or computer,0.00021171284042976324,False
+Microwave,Laptop or computer,0.009493724677367603,False
+Microwave,Laptop or computer,0.007993476496902506,False
+Microwave,Laptop or computer,0.013388496207271946,False
+Microwave,Laptop or computer,0.01942968075496933,False
+Microwave,Laptop or computer,0.03048368657412919,True
+Microwave,Laptop or computer,0.01936610670096132,False
+Microwave,Laptop or computer,0.01598006179692142,False
+Microwave,Laptop or computer,-0.006888269620004495,False
+Microwave,Laptop or computer,-0.0688998998692951,False
+Microwave,Laptop or computer,-0.17360083895033857,False
+Microwave,Laptop or computer,-0.29461416294230636,False
+Microwave,Geyser,0.0008838545695572326,False
+Microwave,Geyser,0.0005839264602519617,False
+Microwave,Geyser,3.2753458570577943e-05,False
+Microwave,Geyser,0.001980957559106225,False
+Microwave,Geyser,-0.0006401682993424397,False
+Microwave,Geyser,0.0026091327528283866,False
+Microwave,Geyser,-0.004205119417782422,False
+Microwave,Geyser,-0.020838535221897186,False
+Microwave,Geyser,-0.06342732779933505,False
+Microwave,Geyser,-0.12798147001219817,False
+Microwave,Geyser,-0.2167941463064189,False
+Microwave,Geyser,-0.22645219843373843,False
+Microwave,Car,0.0,False
+Microwave,Car,-0.0002665814445511806,False
+Microwave,Car,0.0023834795679701475,False
+Microwave,Car,0.009093757638087376,False
+Microwave,Car,0.006088901873581666,False
+Microwave,Car,0.010559484333246074,False
+Microwave,Car,0.006972656405672906,False
+Microwave,Car,-0.007333298241025396,False
+Microwave,Car,-0.041317537415104355,False
+Microwave,Car,-0.1374650999970083,False
+Microwave,Car,-0.2674724494765012,False
+Microwave,Car,-0.3580036548142888,False
+Microwave,Cooking range,0.0013048751812082047,False
+Microwave,Cooking range,3.4047549341305675e-05,False
+Microwave,Cooking range,0.0006921491170150662,False
+Microwave,Cooking range,0.0010631353155573019,False
+Microwave,Cooking range,-0.00023095737193975282,False
+Microwave,Cooking range,0.0043161910563027425,False
+Microwave,Cooking range,-0.008405994422232464,False
+Microwave,Cooking range,-0.028484579355499594,False
+Microwave,Cooking range,-0.08849809393729535,False
+Microwave,Cooking range,-0.19527946517646974,False
+Microwave,Cooking range,-0.33612419340490535,False
+Microwave,Cooking range,-0.42832242150420297,False
+Microwave,Water filter,0.0,False
+Microwave,Water filter,-6.96661378960396e-05,False
+Microwave,Water filter,0.0004927538460778264,False
+Microwave,Water filter,0.003919066584607025,False
+Microwave,Water filter,0.008359383125733467,False
+Microwave,Water filter,0.0020882042477194333,False
+Microwave,Water filter,-0.011318275594143052,False
+Microwave,Water filter,-0.04026741197243492,False
+Microwave,Water filter,-0.09035471968176206,False
+Microwave,Water filter,-0.20384027047438186,False
+Microwave,Water filter,-0.38467373052360976,False
+Microwave,Water filter,-0.6350711783705086,False
+Microwave,Knitting machine,0.0008045985992951891,False
+Microwave,Knitting machine,0.0004957781228710157,False
+Microwave,Knitting machine,0.0012303478115036292,False
+Microwave,Knitting machine,0.00541968158018921,False
+Microwave,Knitting machine,-0.0023667567672430515,False
+Microwave,Knitting machine,0.001349093400262482,False
+Microwave,Knitting machine,-0.00902115836043,False
+Microwave,Knitting machine,-0.032887520315804435,False
+Microwave,Knitting machine,-0.07821192801520804,False
+Microwave,Knitting machine,-0.20694841347922488,False
+Microwave,Knitting machine,-0.3960951214662614,False
+Microwave,Knitting machine,-0.7217512615255922,False
+UPS,Air conditioner,-0.004186350267261279,False
+UPS,Air conditioner,-0.0077404836626162165,False
+UPS,Air conditioner,-0.007498716159460008,False
+UPS,Air conditioner,-0.013606321458229284,False
+UPS,Air conditioner,-0.011340591002215171,False
+UPS,Air conditioner,-0.01864245469812546,False
+UPS,Air conditioner,-0.03467482119499833,False
+UPS,Air conditioner,-0.02644695955085747,False
+UPS,Air conditioner,-0.0259668380194594,False
+UPS,Air conditioner,-0.006133245705069512,False
+UPS,Air conditioner,0.05291553892749734,True
+UPS,Air conditioner,0.12963616752045592,True
+UPS,Laptop or computer,-0.00397464094957211,False
+UPS,Laptop or computer,0.00228373083068574,False
+UPS,Laptop or computer,0.0005586443812875142,False
+UPS,Laptop or computer,0.00024900990478500355,False
+UPS,Laptop or computer,0.008770728499900095,False
+UPS,Laptop or computer,0.0028385560916523098,False
+UPS,Laptop or computer,-0.01591481088088456,False
+UPS,Laptop or computer,-0.007215874235555753,False
+UPS,Laptop or computer,-0.00593027192151295,False
+UPS,Laptop or computer,-0.001405033514502274,False
+UPS,Laptop or computer,-0.0357648763966138,False
+UPS,Laptop or computer,-0.059828763058258794,False
+UPS,Geyser,-0.003302507917395538,False
+UPS,Geyser,-0.006658624031860601,False
+UPS,Geyser,-0.007395134866412209,False
+UPS,Geyser,-0.011134766042890883,False
+UPS,Geyser,-0.01144842118434004,False
+UPS,Geyser,-0.024799860466673325,False
+UPS,Geyser,-0.039125845255188814,False
+UPS,Geyser,-0.044975167517246846,False
+UPS,Geyser,-0.06411421982283944,False
+UPS,Geyser,-0.06723017091941522,False
+UPS,Geyser,-0.08775037393979823,False
+UPS,Geyser,0.0052402675742500016,False
+UPS,Car,-0.004186350267261279,False
+UPS,Car,-0.007506316708500726,False
+UPS,Car,-0.005019685142707222,False
+UPS,Car,-0.004007543132059166,False
+UPS,Car,-0.004699607563545106,False
+UPS,Car,-0.016923605558568252,False
+UPS,Car,-0.028005935982322806,False
+UPS,Car,-0.031154215702086145,False
+UPS,Car,-0.04171970585551478,False
+UPS,Car,-0.07170249627872337,False
+UPS,Car,-0.13748662473221313,False
+UPS,Car,-0.12605098495683453,False
+UPS,Cooking range,-0.002881490826670903,False
+UPS,Cooking range,-0.0072135475903000665,False
+UPS,Cooking range,-0.0067253654372975025,False
+UPS,Cooking range,-0.012072310370794091,False
+UPS,Cooking range,-0.011016453072201352,False
+UPS,Cooking range,-0.02311098079872928,False
+UPS,Cooking range,-0.043509050579372904,False
+UPS,Cooking range,-0.052866227173514274,False
+UPS,Cooking range,-0.08946413635518972,False
+UPS,Cooking range,-0.13653408923630275,False
+UPS,Cooking range,-0.20642290791160167,False
+UPS,Cooking range,-0.20191174306469578,False
+UPS,Water filter,-0.004186350267261279,False
+UPS,Water filter,-0.00731015521833748,False
+UPS,Water filter,-0.006925417646188038,False
+UPS,Water filter,-0.009193671052425315,False
+UPS,Water filter,-0.002343893753133427,False
+UPS,Water filter,-0.02560158261983038,False
+UPS,Water filter,-0.04642385879586843,False
+UPS,Water filter,-0.06491188669881294,False
+UPS,Water filter,-0.09163960553334868,False
+UPS,Water filter,-0.14572289619811327,False
+UPS,Water filter,-0.25134415526435716,False
+UPS,Water filter,-0.40117279875901374,False
+UPS,Knitting machine,-0.003381763058865333,False
+UPS,Knitting machine,-0.006747443168731932,False
+UPS,Knitting machine,-0.00618345112566293,False
+UPS,Knitting machine,-0.007699410170529521,False
+UPS,Knitting machine,-0.013217661046410627,False
+UPS,Knitting machine,-0.026082392717967376,False
+UPS,Knitting machine,-0.04403947595692226,False
+UPS,Knitting machine,-0.05728760668463505,False
+UPS,Knitting machine,-0.0792011469193672,False
+UPS,Knitting machine,-0.1463582819129064,False
+UPS,Knitting machine,-0.26529271736943055,False
+UPS,Knitting machine,-0.4817278058698234,False
+Air conditioner,Laptop or computer,0.00021171284042976324,False
+Air conditioner,Laptop or computer,0.009992350699392263,False
+Air conditioner,Laptop or computer,0.008069960643243874,False
+Air conditioner,Laptop or computer,0.013860836757879498,False
+Air conditioner,Laptop or computer,0.019996427585570985,False
+Air conditioner,Laptop or computer,0.021619607196058307,False
+Air conditioner,Laptop or computer,0.019086628441887934,False
+Air conditioner,Laptop or computer,0.019068404611366115,False
+Air conditioner,Laptop or computer,0.020008654551145283,False
+Air conditioner,Laptop or computer,0.004753192175977805,False
+Air conditioner,Laptop or computer,-0.08860190389016737,False
+Air conditioner,Laptop or computer,-0.18794213871922416,False
+Air conditioner,Geyser,0.0008838545695572326,False
+Air conditioner,Geyser,0.0010828646733462195,False
+Air conditioner,Geyser,0.00011238198099910643,False
+Air conditioner,Geyser,0.002450622809127437,False
+Air conditioner,Geyser,-6.694138838062025e-05,False
+Air conditioner,Geyser,-0.006107328272979379,False
+Air conditioner,Geyser,-0.004571785514976227,False
+Air conditioner,Geyser,-0.01797513165850282,False
+Air conditioner,Geyser,-0.03757848199159424,False
+Air conditioner,Geyser,-0.058724816481300776,False
+Air conditioner,Geyser,-0.134716227012546,False
+Air conditioner,Geyser,-0.12140855815717244,False
+Air conditioner,Car,0.0,False
+Air conditioner,Car,0.00023200851354044204,False
+Air conditioner,Car,0.0024619132733148096,False
+Air conditioner,Car,0.009563913247349766,False
+Air conditioner,Car,0.006642281857513402,False
+Air conditioner,Car,0.0017875277513136507,False
+Air conditioner,Car,0.0066553472469515,False
+Air conditioner,Car,-0.004411190084752263,False
+Air conditioner,Car,-0.01489041761489883,False
+Air conditioner,Car,-0.0634379441732225,False
+Air conditioner,Car,-0.18567946953177453,False
+Air conditioner,Car,-0.2520881781972045,False
+Air conditioner,Cooking range,0.0013048751812082047,False
+Air conditioner,Cooking range,0.0005331525124403011,False
+Air conditioner,Cooking range,0.0007714179832649321,False
+Air conditioner,Cooking range,0.0015331715375819694,False
+Air conditioner,Cooking range,0.00034155638859629644,False
+Air conditioner,Cooking range,-0.004394936353678781,False
+Air conditioner,Cooking range,-0.00880239315237757,False
+Air conditioner,Cooking range,-0.025652197503714752,False
+Air conditioner,Cooking range,-0.0623820873129788,False
+Air conditioner,Cooking range,-0.12467689532185569,False
+Air conditioner,Cooking range,-0.250930003590344,False
+Air conditioner,Cooking range,-0.32694678937276334,False
+Air conditioner,Water filter,0.0,False
+Air conditioner,Water filter,0.00042892380425680986,False
+Air conditioner,Water filter,0.0005721106868610389,False
+Air conditioner,Water filter,0.004388786671006922,False
+Air conditioner,Water filter,0.008929514070945981,False
+Air conditioner,Water filter,-0.006694449433936989,False
+Air conditioner,Water filter,-0.01176464235803601,False
+Air conditioner,Water filter,-0.037370719558969645,False
+Air conditioner,Water filter,-0.06481414977913434,False
+Air conditioner,Water filter,-0.1342016600028612,False
+Air conditioner,Water filter,-0.29573779652338744,False
+Air conditioner,Water filter,-0.5256898024037537,False
+Air conditioner,Knitting machine,0.0008045985992951891,False
+Air conditioner,Knitting machine,0.0009946851009683046,False
+Air conditioner,Knitting machine,0.0013093931881573465,False
+Air conditioner,Knitting machine,0.0058896153677336196,False
+Air conditioner,Knitting machine,-0.001790752814082313,False
+Air conditioner,Knitting machine,-0.0073542498429240545,False
+Air conditioner,Knitting machine,-0.009441037537157599,False
+Air conditioner,Knitting machine,-0.030013328392722336,False
+Air conditioner,Knitting machine,-0.052276497084300946,False
+Air conditioner,Knitting machine,-0.13627140846375715,False
+Air conditioner,Knitting machine,-0.30544758275708356,False
+Air conditioner,Knitting machine,-0.611899927520048,False
+Laptop or computer,Geyser,0.0006721418549009127,False
+Laptop or computer,Geyser,-0.008916322579554194,False
+Laptop or computer,Geyser,-0.00796493888812656,False
+Laptop or computer,Geyser,-0.011392926222728925,False
+Laptop or computer,Geyser,-0.020113147415009164,False
+Laptop or computer,Geyser,-0.02784014555134602,False
+Laptop or computer,Geyser,-0.023706689832089248,False
+Laptop or computer,Geyser,-0.03730084200823207,False
+Laptop or computer,Geyser,-0.05798351465802712,False
+Laptop or computer,Geyser,-0.06572363923189888,False
+Laptop or computer,Geyser,-0.05562780576949514,False
+Laptop or computer,Geyser,0.0633266421093781,True
+Laptop or computer,Car,-0.00021171284042976324,False
+Laptop or computer,Car,-0.009760325997713084,False
+Laptop or computer,Car,-0.00558480566454771,False
+Laptop or computer,Car,-0.004254091476067857,False
+Laptop or computer,Car,-0.013444959226872135,False
+Laptop or computer,Car,-0.01995221703042277,False
+Laptop or computer,Car,-0.012272865641899701,False
+Laptop or computer,Car,-0.02368938099497394,False
+Laptop or computer,Car,-0.035734151720371074,False
+Laptop or computer,Car,-0.0696308280462476,False
+Laptop or computer,Car,-0.10533587135789921,False
+Laptop or computer,Car,-0.0669992295882163,False
+Laptop or computer,Cooking range,0.0010931626427742752,False
+Laptop or computer,Cooking range,-0.009469385119247015,False
+Laptop or computer,Cooking range,-0.007295163317141894,False
+Laptop or computer,Cooking range,-0.012326189847984113,False
+Laptop or computer,Cooking range,-0.019675006743442067,False
+Laptop or computer,Cooking range,-0.026146524478172367,False
+Laptop or computer,Cooking range,-0.028005640920844264,False
+Laptop or computer,Cooking range,-0.045062279730893696,False
+Laptop or computer,Cooking range,-0.08341444131272865,False
+Laptop or computer,Cooking range,-0.13390984493292946,False
+Laptop or computer,Cooking range,-0.17768780077997792,False
+Laptop or computer,Cooking range,-0.14184122677201083,False
+Laptop or computer,Water filter,-0.00021171284042976324,False
+Laptop or computer,Water filter,-0.009563396137411152,False
+Laptop or computer,Water filter,-0.007495608332463842,False
+Laptop or computer,Water filter,-0.009442306606404303,False
+Laptop or computer,Water filter,-0.011030038088659377,False
+Laptop or computer,Water filter,-0.028705957167611755,False
+Laptop or computer,Water filter,-0.03095704341643927,False
+Laptop or computer,Water filter,-0.056846831406184545,False
+Laptop or computer,Water filter,-0.08611296730787596,False
+Laptop or computer,Water filter,-0.1419911109111899,False
+Laptop or computer,Water filter,-0.22290548924368178,False
+Laptop or computer,Water filter,-0.33796791643727564,False
+Laptop or computer,Knitting machine,0.0005928858598598886,False
+Laptop or computer,Knitting machine,-0.00900388838547301,False
+Laptop or computer,Knitting machine,-0.006755536900670348,False
+Laptop or computer,Knitting machine,-0.007943355380738343,False
+Laptop or computer,Knitting machine,-0.021928719022318834,False
+Laptop or computer,Knitting machine,-0.0291001870891586,False
+Laptop or computer,Knitting machine,-0.028608338595030904,False
+Laptop or computer,Knitting machine,-0.049577278525451796,False
+Laptop or computer,Knitting machine,-0.07268081226463152,False
+Laptop or computer,Knitting machine,-0.14574391896155728,False
+Laptop or computer,Knitting machine,-0.23412243425960372,False
+Laptop or computer,Knitting machine,-0.4179750571314042,False
+Geyser,Car,-0.0008838545695572326,False
+Geyser,Car,-0.0008506941159642509,False
+Geyser,Car,0.002352077270744938,False
+Geyser,Car,0.007107124625451568,False
+Geyser,Car,0.00674477057386263,False
+Geyser,Car,0.007926802212584905,False
+Geyser,Car,0.011243246911924819,False
+Geyser,Car,0.013729935934857048,False
+Geyser,Car,0.022724574664044907,False
+Geyser,Car,-0.003544449195873073,False
+Geyser,Car,-0.04371667751380115,False
+Geyser,Car,-0.12771225755600746,False
+Geyser,Cooking range,0.0004210210972229782,False
+Geyser,Cooking range,-0.0005504580707877565,False
+Geyser,Cooking range,0.0006597852357521227,False
+Geyser,Cooking range,-0.0009191119047097739,False
+Geyser,Cooking range,0.000409431975099679,False
+Geyser,Cooking range,0.0017108761751154326,False
+Geyser,Cooking range,-0.004185699942537084,False
+Geyser,Cooking range,-0.007709452071742451,False
+Geyser,Cooking range,-0.024452946378943,False
+Geyser,Cooking range,-0.06664895792521817,False
+Geyser,Cooking range,-0.11376918658862396,False
+Geyser,Cooking range,-0.20049313298250782,False
+Geyser,Water filter,-0.0008838545695572326,False
+Geyser,Water filter,-0.0006536412594246952,False
+Geyser,Water filter,0.0004602807332172031,False
+Geyser,Water filter,0.001937306995976403,False
+Geyser,Water filter,0.009018376461680465,False
+Geyser,Water filter,-0.0005433611261391729,False
+Geyser,Water filter,-0.007119272491480665,False
+Geyser,Water filter,-0.019488126079792285,False
+Geyser,Water filter,-0.027285728799379527,False
+Geyser,Water filter,-0.07448874847388745,False
+Geyser,Water filter,-0.15567220615005178,False
+Geyser,Water filter,-0.3949187001241615,False
+Geyser,Knitting machine,-7.925602662482028e-05,False
+Geyser,Knitting machine,-8.817331319805558e-05,False
+Geyser,Knitting machine,0.0011982730174210396,False
+Geyser,Knitting machine,0.003436581223072818,False
+Geyser,Knitting machine,-0.0017278088140772795,False
+Geyser,Knitting machine,-0.00125673147413247,False
+Geyser,Knitting machine,-0.004835862483951035,False
+Geyser,Knitting machine,-0.012060838352379057,False
+Geyser,Knitting machine,-0.014772744370455778,False
+Geyser,Knitting machine,-0.0750594866441873,False
+Geyser,Knitting machine,-0.16701319543941562,False
+Geyser,Knitting machine,-0.4731343866354402,False
+Car,Cooking range,0.0013048751812082047,False
+Car,Cooking range,0.00030090430667357337,False
+Car,Cooking range,-0.0016915895772259453,False
+Car,Cooking range,-0.008034281587988239,False
+Car,Cooking range,-0.006328393977827312,False
+Car,Cooking range,-0.00620862695854138,False
+Car,Cooking range,-0.015476733949774989,False
+Car,Cooking range,-0.021388028730349735,False
+Car,Cooking range,-0.047911109979438926,False
+Car,Cooking range,-0.06421990928984395,False
+Car,Cooking range,-0.07361998534420204,False
+Car,Cooking range,-0.07454775915826106,False
+Car,Water filter,0.0,False
+Car,Water filter,0.00019691531031219291,False
+Car,Water filter,-0.0018906947148293997,False
+Car,Water filter,-0.0051701511366872045,False
+Car,Water filter,0.0023227973224166764,False
+Car,Water filter,-0.008535943665671413,False
+Car,Water filter,-0.01843170173437573,False
+Car,Water filter,-0.033217570858436025,False
+Car,Water filter,-0.050283370057549445,False
+Car,Water filter,-0.07345230927958012,False
+Car,Water filter,-0.11505173379395603,False
+Car,Water filter,-0.26631130145734405,False
+Car,Knitting machine,0.0008045985992951891,False
+Car,Knitting machine,0.00076252907656754,False
+Car,Knitting machine,-0.0011545915620322618,False
+Car,Knitting machine,-0.003672528943934431,False
+Car,Knitting machine,-0.008510383415637635,False
+Car,Knitting machine,-0.009177104955956805,False
+Car,Knitting machine,-0.016106464779305364,False
+Car,Knitting machine,-0.025820374364874655,False
+Car,Knitting machine,-0.037640310055758686,False
+Car,Knitting machine,-0.07397945481574733,False
+Car,Knitting machine,-0.12644719744641947,False
+Car,Knitting machine,-0.3436587852680452,False
+Cooking range,Water filter,-0.0013048751812082047,False
+Cooking range,Water filter,-0.00010378562143821974,False
+Cooking range,Water filter,-0.0001993325660792425,False
+Cooking range,Water filter,0.002858047774201299,False
+Cooking range,Water filter,0.008599989199228466,False
+Cooking range,Water filter,-0.002268135181912795,False
+Cooking range,Water filter,-0.0029535962300571844,False
+Cooking range,Water filter,-0.0117084463600059,False
+Cooking range,Water filter,-0.003097664072592,False
+Cooking range,Water filter,-0.008484404524724796,False
+Cooking range,Water filter,-0.03918446171798975,False
+Cooking range,Water filter,-0.1881116163574251,False
+Cooking range,Knitting machine,-0.0005002771071543223,False
+Cooking range,Knitting machine,0.0004622208595908329,False
+Cooking range,Knitting machine,0.0005379079473657082,False
+Cooking range,Knitting machine,0.0043589147756097546,False
+Cooking range,Knitting machine,-0.0021370605434893586,False
+Cooking range,Knitting machine,-0.0029653199498913705,False
+Cooking range,Knitting machine,-0.0006622414528029245,False
+Cooking range,Knitting machine,-0.0043392493172940624,False
+Cooking range,Knitting machine,0.009610896312808176,False
+Cooking range,Knitting machine,-0.007866508502385922,False
+Cooking range,Knitting machine,-0.04977443178591485,False
+Cooking range,Knitting machine,-0.2641049490657269,False
+Water filter,Knitting machine,0.0008045985992951891,False
+Water filter,Knitting machine,0.00056548855693059,False
+Water filter,Knitting machine,0.0007372755042105487,False
+Water filter,Knitting machine,0.0014985713269172517,False
+Water filter,Knitting machine,-0.010780274083635702,False
+Water filter,Knitting machine,-0.0007248037345783335,False
+Water filter,Knitting machine,0.0022858005995649126,False
+Water filter,Knitting machine,0.007376610771456795,False
+Water filter,Knitting machine,0.012559038012257787,False
+Water filter,Knitting machine,0.0007918066578628882,False
+Water filter,Knitting machine,-0.010652890512177986,False
+Water filter,Knitting machine,-0.07490183637805435,False

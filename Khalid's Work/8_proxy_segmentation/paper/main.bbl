@@ -1,0 +1,152 @@
+\begin{thebibliography}{}
+
+\bibitem[Banerjee and Duflo, 2008]{banerjee2008}
+Banerjee, A.~V. and Duflo, E. (2008).
+\newblock What is middle class about the middle classes around the world?
+\newblock {\em Journal of Economic Perspectives}, 22(2):3--28.
+
+\bibitem[Bella et~al., 2010]{bella2010}
+Bella, A., Ferri, C., Hern{\'a}ndez-Orallo, J., and Ram{\'i}rez-Quintana, M.~J.
+  (2010).
+\newblock Quantification via probability estimators.
+\newblock In {\em 2010 IEEE International Conference on Data Mining}, pages
+  737--742.
+
+\bibitem[Blumenstock et~al., 2015]{blumenstock2015}
+Blumenstock, J., Cadamuro, G., and On, R. (2015).
+\newblock Predicting poverty and wealth from mobile phone metadata.
+\newblock {\em Science}, 350(6264):1073--1076.
+
+\bibitem[Breiman, 2001]{breiman2001}
+Breiman, L. (2001).
+\newblock Random forests.
+\newblock {\em Machine Learning}, 45(1):5--32.
+
+\bibitem[Brown et~al., 2018]{brown2018}
+Brown, C., Ravallion, M., and van~de Walle, D. (2018).
+\newblock A poor means test? econometric targeting in {Africa}.
+\newblock {\em Journal of Development Economics}, 134:109--124.
+
+\bibitem[Cohen, 1968]{cohen1968}
+Cohen, J. (1968).
+\newblock Weighted kappa: Nominal scale agreement provision for scaled
+  disagreement or partial credit.
+\newblock {\em Psychological Bulletin}, 70(4):213--220.
+
+\bibitem[Deaton, 1997]{deaton1997}
+Deaton, A. (1997).
+\newblock {\em The Analysis of Household Surveys: A Microeconometric Approach
+  to Development Policy}.
+\newblock Johns Hopkins University Press for the World Bank, Baltimore.
+
+\bibitem[Dolnicar et~al., 2018]{dolnicar2018}
+Dolnicar, S., Gr{\"u}n, B., and Leisch, F. (2018).
+\newblock {\em Market Segmentation Analysis: Understanding It, Doing It, and
+  Making It Useful}.
+\newblock Springer, Singapore.
+
+\bibitem[Elbers et~al., 2003]{elbers2003}
+Elbers, C., Lanjouw, J.~O., and Lanjouw, P. (2003).
+\newblock Micro-level estimation of poverty and inequality.
+\newblock {\em Econometrica}, 71(1):355--364.
+
+\bibitem[Forman, 2008]{forman2008}
+Forman, G. (2008).
+\newblock Quantifying counts and costs via classification.
+\newblock {\em Data Mining and Knowledge Discovery}, 17(2):164--206.
+
+\bibitem[Friedman, 2001]{friedman2001}
+Friedman, J.~H. (2001).
+\newblock Greedy function approximation: A gradient boosting machine.
+\newblock {\em Annals of Statistics}, 29(5):1189--1232.
+
+\bibitem[Gonz{\'a}lez et~al., 2017]{gonzalez2017}
+Gonz{\'a}lez, P., Casta{\~n}o, A., Chawla, N.~V., and del Coz, J.~J. (2017).
+\newblock A review on quantification learning.
+\newblock {\em ACM Computing Surveys}, 50(5):1--40.
+
+\bibitem[Grosh and Baker, 1995]{grosh1995}
+Grosh, M.~E. and Baker, J.~L. (1995).
+\newblock Proxy means tests for targeting social programs: Simulations and
+  speculation.
+\newblock LSMS Working Paper 118, World Bank, Washington, DC.
+
+\bibitem[Jean et~al., 2016]{jean2016}
+Jean, N., Burke, M., Xie, M., Davis, W.~M., Lobell, D.~B., and Ermon, S.
+  (2016).
+\newblock Combining satellite imagery and machine learning to predict poverty.
+\newblock {\em Science}, 353(6301):790--794.
+
+\bibitem[Kamakura and Mazzon, 2013]{kamakura2013}
+Kamakura, W.~A. and Mazzon, J.~A. (2013).
+\newblock Socioeconomic status and consumption in an emerging economy.
+\newblock {\em International Journal of Research in Marketing}, 30(1):4--18.
+
+\bibitem[Ke et~al., 2017]{ke2017}
+Ke, G., Meng, Q., Finley, T., Wang, T., Chen, W., Ma, W., Ye, Q., and Liu,
+  T.-Y. (2017).
+\newblock {LightGBM}: A highly efficient gradient boosting decision tree.
+\newblock In {\em Advances in Neural Information Processing Systems 30}, pages
+  3146--3154.
+
+\bibitem[McBride and Nichols, 2018]{mcbride2018}
+McBride, L. and Nichols, A. (2018).
+\newblock Retooling poverty targeting using out-of-sample validation and
+  machine learning.
+\newblock {\em World Bank Economic Review}, 32(3):531--550.
+
+\bibitem[McCullagh, 1980]{mccullagh1980}
+McCullagh, P. (1980).
+\newblock Regression models for ordinal data.
+\newblock {\em Journal of the Royal Statistical Society: Series B
+  (Methodological)}, 42(2):109--127.
+
+\bibitem[{Pakistan Bureau of Statistics}, 2025]{pbs2025}
+{Pakistan Bureau of Statistics} (2025).
+\newblock Household integrated economic survey ({HIES}) 2024--25.
+\newblock Government of Pakistan, Islamabad.
+  \url{https://www.pbs.gov.pk/wp-content/uploads/2020/07/HIES-2024-25-Report-Final-1.pdf}.
+
+\bibitem[Pedregosa et~al., 2011]{pedregosa2011}
+Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., et~al.
+  (2011).
+\newblock Scikit-learn: Machine learning in {Python}.
+\newblock {\em Journal of Machine Learning Research}, 12:2825--2830.
+
+\bibitem[Roberts et~al., 2017]{roberts2017}
+Roberts, D.~R., Bahn, V., Ciuti, S., Boyce, M.~S., et~al. (2017).
+\newblock Cross-validation strategies for data with temporal, spatial,
+  hierarchical, or phylogenetic structure.
+\newblock {\em Ecography}, 40(8):913--929.
+
+\bibitem[Saerens et~al., 2002]{saerens2002}
+Saerens, M., Latinne, P., and Decaestecker, C. (2002).
+\newblock Adjusting the outputs of a classifier to new a priori probabilities:
+  A simple procedure.
+\newblock {\em Neural Computation}, 14(1):21--41.
+
+\bibitem[Siddiqui and Ghani, 2027]{siddiqui2027}
+Siddiqui, K.~K. and Ghani, J.~A. (2027).
+\newblock Consumer segmentation of {Pakistani} households using {World Bank}
+  poverty lines and machine learning: Evidence from {HIES} 2024--25.
+\newblock Under review, Global Conference on Marketing Innovation and Branding
+  (GCMIB), Lahore, 2027.
+
+\bibitem[Wedel and Kamakura, 2000]{wedel2000}
+Wedel, M. and Kamakura, W.~A. (2000).
+\newblock {\em Market Segmentation: Conceptual and Methodological Foundations}.
+\newblock Kluwer Academic, Boston, 2nd edition.
+
+\bibitem[{World Bank}, 2025a]{wb2025lines}
+{World Bank} (2025a).
+\newblock June 2025 update to global poverty lines.
+\newblock Factsheet, World Bank, Washington, DC, 5 June 2025.
+  \url{https://www.worldbank.org/en/news/factsheet/2025/06/05/june-2025-update-to-global-poverty-lines}.
+
+\bibitem[{World Bank}, 2025b]{wdi}
+{World Bank} (2025b).
+\newblock World development indicators: {PPP} conversion factor, private
+  consumption ({PA.NUS.PRVT.PP}) and consumer price index ({FP.CPI.TOTL}).
+\newblock World Bank, Washington, DC.
+
+\end{thebibliography}

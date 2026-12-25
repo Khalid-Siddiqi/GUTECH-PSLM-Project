@@ -1,0 +1,49 @@
+done const
+done knn
+done logit
+done ologit
+done ols
+done rf
+done gbr
+done gbc
+C:\Users\Yousuf Traders\Desktop\Master\Dr Khubaib\Project\PSLM-Project\Khalid's Work\8_proxy_segmentation\analysis.py:202: RuntimeWarning: invalid value encountered in scalar divide
+  r["mcp_incl"] = w[pm & ~tm].sum() / w[pm].sum() * 100        # inclusion error: predicted MC+ but not
+C:\Users\Yousuf Traders\Desktop\Master\Dr Khubaib\Project\PSLM-Project\Khalid's Work\8_proxy_segmentation\analysis.py:205: RuntimeWarning: invalid value encountered in scalar divide
+  r["pov_incl"] = w[pb & ~tb].sum() / w[pb].sum() * 100
+           acc  kappa    qwk    mae  within1     f1    rec1    rec2     rec3    rec4    rec5  mcp_incl  mcp_excl  pov_incl  pov_excl
+const   40.803  0.000  0.000  0.777   81.501  0.116   0.000   0.000  100.000   0.000   0.000       NaN   100.000       NaN   100.000
+knn     54.000  0.325  0.620  0.539   92.305  0.398  56.346  19.563   78.605  42.719   0.641    23.338    54.671    22.779    43.118
+logit   58.124  0.393  0.684  0.480   94.040  0.490  59.686  22.928   78.995  55.424  17.209    22.341    41.525    19.019    38.886
+ologit  57.315  0.383  0.682  0.480   94.794  0.487  52.805  30.797   77.024  52.593  16.659    23.225    44.107    20.550    36.088
+ols     56.500  0.373  0.675  0.479   95.695  0.450  39.281  42.197   74.584  53.541   4.988    24.750    43.874    21.682    33.197
+rf      58.580  0.395  0.683  0.471   94.435  0.450  58.077  25.091   81.496  52.591   2.697    20.407    44.856    17.430    39.290
+gbr     60.030  0.433  0.731  0.432   96.886  0.536  48.157  48.702   72.079  60.728  22.537    23.337    36.076    21.695    26.122
+gbc     59.575  0.422  0.714  0.454   95.201  0.510  60.585  31.796   75.901  58.748  17.518    23.187    37.666    19.773    32.756
+C:\Users\Yousuf Traders\Desktop\Master\Dr Khubaib\Project\PSLM-Project\Khalid's Work\8_proxy_segmentation\analysis.py:319: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  r_ = pearsonr(A[c], A.y)[0] if A[c].std() > 0 else np.nan
+budget fold 0 ['hhsize', 'max_school', 'own_motorcycle', 'own_refrigerator', 'own_car', 'province', 'share_literate', 'head_age']
+budget fold 1 ['hhsize', 'own_refrigerator', 'own_motorcycle', 'internet', 'head_age', 'max_school', 'own_air_conditioner', 'own_car']
+budget fold 2 ['hhsize', 'own_refrigerator', 'head_age', 'own_television', 'province', 'internet', 'smartphone', 'remit_abroad']
+budget fold 3 ['hhsize', 'own_motorcycle', 'max_school', 'own_washing_machine', 'own_refrigerator', 'province', 'own_car', 'share_literate']
+budget fold 4 ['hhsize', 'own_refrigerator', 'province', 'remit_abroad', 'max_school', 'own_car', 'own_washing_machine', 'smartphone']
+              acc  kappa  within1
+questions                        
+1          41.578  0.064   81.410
+2          48.236  0.227   88.492
+3          50.155  0.265   90.502
+4          51.840  0.295   91.518
+5          53.348  0.321   92.265
+6          54.361  0.337   93.154
+8          55.452  0.356   93.562
+10         56.161  0.367   93.825
+12         57.215  0.385   94.205
+15         58.226  0.401   94.637
+20         59.069  0.415   94.967
+29         59.575  0.422   95.201
+                  group      n  acc_in  acc_out  k_in  k_out  mcp_true  mcp_pa  mcp_pa_in
+0  Punjab and Islamabad  13483   60.21    57.16  0.42   0.37     22.92   24.52      22.84
+1                 Sindh   8327   60.79    57.95  0.46   0.42     21.59   18.19      20.81
+2    Khyber Pakhtunkhwa   5607   56.98    54.48  0.36   0.34     13.57   15.09      13.80
+3           Balochistan   2706   54.48    53.35  0.35   0.34      9.85   11.65      11.01
+
+wrote 248 numbers
