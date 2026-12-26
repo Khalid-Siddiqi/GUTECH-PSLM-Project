@@ -106,6 +106,16 @@ M.~Wedel and W.~A. Kamakura, \emph{Market Segmentation: Conceptual and
   Methodological Foundations}, 2nd~ed.\hskip 1em plus 0.5em minus 0.4em\relax
   Boston: Kluwer Academic, 2000.
 
+\bibitem{mcbride2018}
+L.~McBride and A.~Nichols, ``Retooling poverty targeting using out-of-sample
+  validation and machine learning,'' \emph{World Bank Economic Review},
+  vol.~32, no.~3, pp. 531--550, 2018.
+
+\bibitem{filmer2001}
+D.~Filmer and L.~H. Pritchett, ``Estimating wealth effects without expenditure
+  data---or tears: An application to educational enrollments in states of
+  {India},'' \emph{Demography}, vol.~38, no.~1, pp. 115--132, 2001.
+
 \bibitem{shen2015}
 J.~Shen, S.~C. Geyik, and A.~Dasdan, ``Effective audience extension in online
   advertising,'' in \emph{Proceedings of the 21st ACM SIGKDD International
@@ -171,6 +181,15 @@ J.~H. Friedman, ``Greedy function approximation: A gradient boosting machine,''
 \bibitem{pedregosa2011}
 F.~Pedregosa \emph{et~al.}, ``Scikit-learn: Machine learning in {Python},''
   \emph{Journal of Machine Learning Research}, vol.~12, pp. 2825--2830, 2011.
+
+\bibitem{forman2008}
+G.~Forman, ``Quantifying counts and costs via classification,'' \emph{Data
+  Mining and Knowledge Discovery}, vol.~17, no.~2, pp. 164--206, 2008.
+
+\bibitem{bella2010}
+A.~Bella, C.~Ferri, J.~Hern{\'a}ndez-Orallo, and M.~J. Ram{\'i}rez-Quintana,
+  ``Quantification via probability estimators,'' in \emph{2010 IEEE
+  International Conference on Data Mining}, 2010, pp. 737--742.
 
 \bibitem{wolter2007}
 K.~M. Wolter, \emph{Introduction to Variance Estimation}, 2nd~ed.\hskip 1em

@@ -31,7 +31,9 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import (accuracy_score, average_precision_score, brier_score_loss, cohen_kappa_score, f1_score,
                              roc_auc_score)
 from sklearn.model_selection import GroupShuffleSplit, StratifiedGroupKFold
-from sklearn.neighbors import KNeighborsClassifier
+from sklearn.neighbors import NearestNeighbors
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 HERE = Path(__file__).resolve().parent
 WORK = HERE.parent
@@ -105,6 +107,10 @@ def pop_share(mask):
     return d.pop_weight[np.asarray(mask)].sum() / N_POP * 100
 
 
+def wmedian(x, w):
+    o = np.argsort(x); cw = np.cumsum(w[o]); return x[o][np.searchsorted(cw, cw[-1] / 2)]
+
+
 num = {}   # name -> formatted string, written to paper/numbers.tex
 
 
@@ -168,24 +174,28 @@ put("nIslamabad", f"{int((d.province == 'islamabad').sum()):,}")
 FLEX = (d.exp_total - d.exp_food - d.exp_housing_utilities - d.exp_education - d.exp_health
         - d.exp_transport).to_numpy() / RS
 FURN = d.exp_furnishings.to_numpy() / RS
+# narrower version (an upper bound is FLEX): also excludes clothing and personal care, which are largely necessities
+NARROW = FLEX - (d.exp_clothing + d.exp_personal_care_misc).to_numpy() / RS
 avg = lambda x, m: np.average(x[m], weights=W[m])
-tex = [r"\begin{tabular}{@{}lrrrrrrrrr@{}}", r"\toprule",
-       r"Segment & $n$ & HH (m) & \% HH (SE) & \% people & Size & \$/day & \% cons. & Flexible & Furn. \\", r"\midrule"]
+tex = [r"\begin{tabular}{@{}lrrrrrrrrrr@{}}", r"\toprule",
+       r"Segment & $n$ & HH (m) & \% HH (SE) & \% people & Size & \$/day & \% cons. & Flexible & Narrow & Furn. \\",
+       r"\midrule"]
 for k, (_, r) in zip(K, seg.iterrows()):
     s = CLS == k
     tex.append(f"{r.cls} & {r.n:,} & {r.hh_m:.1f} & {r.pct_hh:.1f} ({r.se_hh:.1f}) & {r.pct_pop:.1f} & {r.hhsize:.1f} & "
-               f"{r.pcc:.2f} & {r.pct_cons:.1f} & {avg(FLEX, s):,.0f} & {avg(FURN, s):,.0f} \\\\")
+               f"{r.pcc:.2f} & {r.pct_cons:.1f} & {avg(FLEX, s):,.0f} & {avg(NARROW, s):,.0f} & {avg(FURN, s):,.0f} \\\\")
     put(f"flex{k}", avg(FLEX, s), "{:,.0f}"); put(f"flexFx{k}", avg(FLEX, s) * RS / FX, "{:.0f}")
+    put(f"narrow{k}", avg(NARROW, s), "{:,.0f}"); put(f"narrowFx{k}", avg(NARROW, s) * RS / FX, "{:.0f}")
     put(f"furn{k}D", avg(FURN, s), "{:,.0f}"); put(f"furnFx{k}", avg(FURN, s) * RS / FX, "{:.0f}")
 tex += [r"\midrule"]
 for lab, m, lo in [("Vulnerable and above", ABOVE, 2), ("Middle class and above", MCP, 3)]:
     tex.append(f"{lab} & {int(m.sum()):,} & {W[m].sum() / 1e6:.1f} & {share(m):.1f} ({se_share(m):.1f}) & {pop_share(m):.1f} & "
                f"{np.average(d.hhsize[m], weights=W[m]):.1f} & "
                f"{(W[m] * d.exp_total[m]).sum() / d.pop_weight[m].sum() / DAYS / RS:.2f} & {seg.pct_cons[lo:].sum():.1f} & "
-               f"{avg(FLEX, m):,.0f} & {avg(FURN, m):,.0f} \\\\")
+               f"{avg(FLEX, m):,.0f} & {avg(NARROW, m):,.0f} & {avg(FURN, m):,.0f} \\\\")
 allm = np.ones(len(d), bool)
 tex += [f"All households & {len(d):,} & {N_HH / 1e6:.1f} & 100.0 & 100.0 & {np.average(d.hhsize, weights=W):.1f} & "
-        f"{(W * d.exp_total).sum() / N_POP / DAYS / RS:.2f} & 100.0 & {avg(FLEX, allm):,.0f} & {avg(FURN, allm):,.0f} \\\\",
+        f"{(W * d.exp_total).sum() / N_POP / DAYS / RS:.2f} & 100.0 & {avg(FLEX, allm):,.0f} & {avg(NARROW, allm):,.0f} & {avg(FURN, allm):,.0f} \\\\",
         r"\bottomrule", r"\end{tabular}"]
 (TEX / "tab_segments.tex").write_text("\n".join(tex), encoding="utf-8")
 
@@ -199,15 +209,72 @@ km = d[["hhcode"]].merge(pd.read_csv(WORK / "1_social_classes/outputs/household_
                                      usecols=["hhcode", "class_A"]), on="hhcode", how="left").class_A.to_numpy()
 KM_CUTS = np.array([np.sqrt(d.exp_per_person[km == k].max() * d.exp_per_person[km == k + 1].min())
                     for k in range(1, 5)]) / DAYS / RS
+# ---- the consumption aggregate (Section 6A), rebuilt item by item with the rules of ../0_household_master:
+# value = bought (v1) + wages in kind (v2) + own production (v3) + gifts (v4); page-total rows (itc < 10000) dropped;
+# monthly = 14-day items x 365/12/14, monthly items x 1, 12-month items x 1/12.
+def part_of(code):
+    """Recall period of a Section 6A item: A = 14 days; B, C = one month; D = 12 months; E = 12 months, durables."""
+    group = code // 100
+    if group in (112, 113, 114, 116, 117, 122) or 11801 <= code <= 11810 or 11901 <= code <= 11908:
+        return "A"
+    if group in (111, 115, 121, 561, 1211, 1212, 1213) or 11909 <= code <= 11912 or 110000 <= code < 111000:
+        return "B"
+    if code // 1000 in (22, 45) or group in (441, 442):
+        return "C"
+    if (code // 1000 == 51 or group in (522, 911) or 53103 <= code <= 53107 or 54104 <= code <= 54107
+            or code in (55101, 55201, 71101, 82101, 123102, 123103)):
+        return "E"
+    return "D"
+
+
+PER_MONTH = {"A": 365 / 12 / 14, "B": 1, "C": 1, "D": 1 / 12, "E": 1 / 12}
+r6 = pd.read_stata(DATA / "sec_6a_consum_exp.dta", convert_categoricals=False, columns=["hhcode", "itc", "v1", "v2", "v3", "v4"])
+r6 = r6[r6.itc >= 10000].copy()
+r6["value"] = r6[["v1", "v2", "v3", "v4"]].fillna(0).sum(axis=1)
+r6 = r6[r6.value > 0].copy()
+r6["hhcode"] = r6.hhcode.round().astype("int64")
+r6["part"] = r6.itc.map({c: part_of(c) for c in r6.itc.unique()})
+r6["monthly"] = r6.value * r6.part.map(PER_MONTH)
+HHI = d.hhcode.round().astype("int64")
+by_hh6 = lambda m: r6[m].groupby("hhcode").monthly.sum().reindex(HHI).fillna(0).to_numpy()
+tot6 = by_hh6(np.ones(len(r6), bool))
+print(f"check: rebuilt Section 6A total vs exp_total, max abs diff Rs {np.abs(tot6 - d.exp_total.to_numpy()).max():.2f}")
+DURP = by_hh6(r6.part == "E")                                    # durable purchases (furniture, appliances, vehicles ...)
+CEREM = by_hh6(r6.itc.isin([127003, 127004, 127005]))           # food at religious occasions, marriage halls, qurbani
+put("nItems", str(r6.itc.nunique())); put("nDurItems", str(r6[r6.part == "E"].itc.nunique()))
+put("nItemsA", str(r6[r6.part == "A"].itc.nunique()))
+put("durPurchShare", (W * DURP).sum() / (W * d.exp_total).sum() * 100)
+put("healthShare", (W * d.exp_health).sum() / (W * d.exp_total).sum() * 100)
+put("ceremShare", (W * CEREM).sum() / (W * d.exp_total).sum() * 100)
+# fieldwork-weighted CPI: the 2024 and 2025 annual CPIs weighted by the share of households interviewed in each year
+iyear = pd.to_datetime(d.interview_date, errors="coerce").dt.year
+print("interview years:", iyear.value_counts(dropna=False).to_dict())
+W24 = W[(iyear == 2024).to_numpy()].sum() / W[iyear.notna().to_numpy()].sum()
+CPI_FW = W24 * 386.80386 + (1 - W24) * 400.51819
+RS_FW = PPP_2023 * CPI_FW / CPI_2023
+put("fwTwentyFour", W24 * 100, "{:.0f}"); put("cpiFw", CPI_FW, "{:.1f}"); put("rateFw", RS_FW, "{:.2f}")
+ppd = lambda tot, rs=RS: (tot / d.hhsize.to_numpy()) / DAYS / rs
+ALT = {"NoDur": ppd(d.exp_total.to_numpy() - DURP),
+       "NoDhc": ppd(d.exp_total.to_numpy() - DURP - d.exp_health.to_numpy() - CEREM),
+       "Fw": ppd(d.exp_total.to_numpy(), RS_FW),
+       "All": ppd(d.exp_total.to_numpy() - DURP - d.exp_health.to_numpy() - CEREM, RS_FW)}
+for lab, v in ALT.items():
+    put(f"above{lab}", share(v >= LINES[1])); put(f"mcp{lab}", share(v >= LINES[2]))
+    g_ = [pop_share(v >= LINES[i]) - (100 - WB_BRIEF_BELOW[i]) for i in range(3)]
+    put(f"wbGap{lab}Min", min(g_)); put(f"wbGap{lab}Max", max(g_))
+    put(f"wbUnder{lab}Lo", -max(g_)); put(f"wbUnder{lab}Hi", -min(g_))     # gap below the World Bank, as positive points
+    put(f"wbRelGap{lab}", (pop_share(v >= LINES[2]) / (100 - WB_BRIEF_BELOW[2]) - 1) * 100, "{:.0f}")
+
 # Table 2: households at or above each World Bank line (the only class lines used in the paper)
 WB_NAMES = ["Extreme poverty", "LMIC poverty", "UMIC poverty", "Prosperity"]
-tex = [r"\begin{tabular}{@{}lrrrrrr@{}}", r"\toprule",
-       r"& \multicolumn{2}{c}{\$/day} & & & \multicolumn{2}{c}{\% people} \\", r"\cmidrule(lr){2-3}\cmidrule(l){6-7}",
-       r"World Bank line & 2021 & 2023 & \% HH & HH (m) & This study & WB \\", r"\midrule"]
+tex = [r"\begin{tabular}{@{}lrrrrrrr@{}}", r"\toprule",
+       r"& \multicolumn{2}{c}{\$/day} & & & \multicolumn{3}{c}{\% people} \\", r"\cmidrule(lr){2-3}\cmidrule(l){6-8}",
+       r"World Bank line & 2021 & 2023 & \% HH & HH (m) & Study & Alt. & WB \\", r"\midrule"]
 for i, (nm, L21, L23) in enumerate(zip(WB_NAMES, WB_2021, LINES)):
     at = pp >= L23
     wb = f"{100 - WB_BRIEF_BELOW[i]:.1f}" if i < 3 else "--"
-    tex.append(f"{nm} & {L21:.2f} & {L23:.2f} & {share(at):.1f} & {W[at].sum() / 1e6:.1f} & {pop_share(at):.1f} & {wb} \\\\")
+    tex.append(f"{nm} & {L21:.2f} & {L23:.2f} & {share(at):.1f} & {W[at].sum() / 1e6:.1f} & {pop_share(at):.1f} & "
+               f"{pop_share(ALT['All'] >= L23):.1f} & {wb} \\\\")
     if i < 3:
         put(f"pplBelow{'ABC'[i]}", 100 - pop_share(at)); put(f"wbBelow{'ABC'[i]}", WB_BRIEF_BELOW[i])
 tex += [r"\bottomrule", r"\end{tabular}"]
@@ -338,20 +405,42 @@ def class_metrics(yt, pred, wt):
                 recall=[wt[(yt == k) & (pred == k)].sum() / wt[yt == k].sum() * 100 for k in K])
 
 
-# train/test split by PSU, so that households from the same village or block are never on both sides
-idx_tr, idx_te = next(GroupShuffleSplit(n_splits=1, test_size=0.25, random_state=42).split(d, groups=PSU))
+# KNN, validated like the other models: the same five PSU folds; within each training fold the features are standardised
+# with the training rows only, k is chosen on an inner PSU split (25% of training PSUs), and neighbours vote with their
+# household weights.
+FOLDS_K = list(StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=7).split(np.zeros(len(d)), CLS, groups=PSU))
+
+
+def stdz(A, rows):
+    mu = np.average(A[rows], axis=0, weights=W[rows])
+    sd = np.sqrt(np.average((A[rows] - mu) ** 2, axis=0, weights=W[rows]))
+    return (A - mu) / np.where(sd > 0, sd, 1)
+
+
+def wknn(A, tr, te, k):
+    """Weighted KNN vote: standardise on the training rows, sum the household weights of the k nearest neighbours."""
+    Z = stdz(A, tr)
+    ix = NearestNeighbors(n_neighbors=k).fit(Z[tr]).kneighbors(Z[te], return_distance=False)
+    yn, wn = CLS[tr][ix], W[tr][ix]
+    return np.column_stack([(wn * (yn == c)).sum(1) for c in K]).argmax(1) + 1
+
+
+SH = d[cols].div(d.exp_total, axis=0)
+KNN_X = {"level": np.log1p(d[cols].div(d.hhsize, axis=0)).to_numpy(),      # what each person spends, by category
+         "shares": SH.to_numpy(),                                           # composition only: budget shares
+         # compositional version: centred log-ratios, zero shares replaced by half the smallest positive share
+         "clr": (lambda S: np.log(S).sub(np.log(S).mean(axis=1), axis=0))(SH.where(SH > 0, SH[SH > 0].min().min() / 2)).to_numpy()}
+put("clrZero", (SH.to_numpy() == 0).mean() * 100, "{:.0f}")                # % of household x category cells that are zero
 knn_res = {}
-for lab, X in [("level", zscore(np.log1p(d[cols].div(d.hhsize, axis=0)))),   # what each person spends, by category
-               ("shares", zscore(d[cols].div(d.exp_total, axis=0))),          # composition only: budget shares
-               # compositional version: centred log-ratios, zero shares replaced by half the smallest positive share
-               ("clr", zscore((lambda S: np.log(S).sub(np.log(S).mean(axis=1), axis=0))(
-                   (lambda S: S.where(S > 0, S[S > 0].min().min() / 2))(d[cols].div(d.exp_total, axis=0)))))]:
-    a_tr, a_va = next(GroupShuffleSplit(n_splits=1, test_size=0.25, random_state=1).split(idx_tr, groups=PSU[idx_tr]))
-    a_tr, a_va = idx_tr[a_tr], idx_tr[a_va]
-    best = max([5, 15, 25, 51, 101], key=lambda k: accuracy_score(
-        CLS[a_va], KNeighborsClassifier(n_neighbors=k).fit(X[a_tr], CLS[a_tr]).predict(X[a_va]), sample_weight=W[a_va]))
-    pred = KNeighborsClassifier(n_neighbors=best).fit(X[idx_tr], CLS[idx_tr]).predict(X[idx_te])
-    knn_res[lab] = dict(k=best, **class_metrics(CLS[idx_te], pred, W[idx_te]))
+for lab, A in KNN_X.items():
+    pred, ks = np.zeros(len(d), int), []
+    for tr, te in FOLDS_K:
+        i_tr, i_va = next(GroupShuffleSplit(n_splits=1, test_size=0.25, random_state=1).split(tr, groups=PSU[tr]))
+        a_tr, a_va = tr[i_tr], tr[i_va]
+        best = max([5, 15, 25, 51, 101], key=lambda k: accuracy_score(CLS[a_va], wknn(A, a_tr, a_va, k), sample_weight=W[a_va]))
+        ks.append(best)
+        pred[te] = wknn(A, tr, te, best)
+    knn_res[lab] = dict(k=f"{min(ks)}" if min(ks) == max(ks) else f"{min(ks)}--{max(ks)}", **class_metrics(CLS, pred, W))
 print("KNN:", knn_res, flush=True)
 for lab, kk in [("level", "knn"), ("shares", "knnSh"), ("clr", "knnClr")]:
     r = knn_res[lab]
@@ -607,6 +696,54 @@ put("obsMcpPrec", W[pm & MCP].sum() / W[pm].sum() * 100); put("obsMcpRec", W[pm 
 # where the misclassified households go: confusion matrix, % of each true segment
 CM = np.array([[W[(CLS == a) & (pred_obs == b)].sum() / W[CLS == a].sum() * 100 for b in K] for a in K])
 put("poorToExt", CM[1, 0]); put("poorToVuln", CM[1, 2]); put("affToMid", CM[4, 3])
+# segment sizes implied by the model: counting hard labels (classify and count) against averaging the out-of-fold
+# probabilities (probability averaging); and the multi-class Brier score against a constant prediction of the shares
+HARD = np.array([share(pred_obs == k) for k in K]); SOFT = np.array([np.average(pobs[:, k - 1], weights=W) * 100 for k in K])
+TRUE = seg.pct_hh.to_numpy()
+for k in K:
+    put(f"hard{k}", HARD[k - 1]); put(f"soft{k}", SOFT[k - 1])
+put("hardMcp", HARD[3:].sum()); put("softMcp", SOFT[3:].sum())
+put("hardMaxErr", np.abs(HARD - TRUE).max()); put("softMaxErr", np.abs(SOFT - TRUE).max())
+put("hardVulnOver", HARD[2] - TRUE[2])
+ONEHOT = np.column_stack([(CLS == k).astype(float) for k in K])
+put("mBrier", np.average(((pobs - ONEHOT) ** 2).sum(1), weights=W), "{:.3f}")
+put("mBrierRef", np.average(((TRUE / 100 - ONEHOT) ** 2).sum(1), weights=W), "{:.3f}")
+# calibration by segment: mean predicted probability among households whose predicted probability for the segment
+# falls in each decile, against the observed share; summarised as the weighted mean absolute gap (percentage points)
+cal_gap = []
+for k in K:
+    q = pobs[:, k - 1]
+    bins = np.minimum((q * 10).astype(int), 9)
+    for b_ in range(10):
+        m_ = bins == b_
+        if W[m_].sum() > 0:
+            cal_gap.append((W[m_].sum(), abs(np.average(q[m_], weights=W[m_]) - np.average(CLS[m_] == k, weights=W[m_]))))
+cal_gap = np.array(cal_gap)
+put("calGap", np.average(cal_gap[:, 1], weights=cal_gap[:, 0]) * 100)
+
+# unsupervised, consumption-free benchmark: an asset index (first principal component of the standardised ownership
+# and access indicators, as in Filmer and Pritchett), households ranked by it and assigned to segments in the
+# proportions of the true segment shares (so the benchmark gets the segment sizes right by construction)
+ASSET = [dcol(x) for x in DUR_FEAT] + ["smartphone", "internet", "bank_account", "grid_electricity", "owns_home", "owns_land"]
+A_ = Xobs[ASSET].to_numpy(float)
+Za = (A_ - np.average(A_, axis=0, weights=W)) / np.sqrt(np.average((A_ - np.average(A_, axis=0, weights=W)) ** 2, axis=0, weights=W))
+ev, evec = np.linalg.eigh(np.cov(Za.T, aweights=W))
+v1 = evec[:, -1] * np.sign(evec[:, -1].sum())
+pca_score = Za @ v1
+o_ = np.argsort(pca_score); cumw = np.empty(len(d)); cumw[o_] = np.cumsum(W[o_]) / W.sum() * 100
+pca_cls = np.searchsorted(np.cumsum(TRUE)[:-1], cumw, side="left") + 1
+pca = class_metrics(CLS, pca_cls, W)
+put("pcaAcc", pca["acc"]); put("pcaKappa", pca["kappa"], "{:.2f}"); put("pcaWithin", pca["within1"])
+put("pcaFone", pca["f1"], "{:.2f}"); put("pcaVar", ev[-1] / ev.sum() * 100, "{:.0f}"); put("nAsset", str(len(ASSET)))
+put("pcaCorr", np.corrcoef(pca_score, np.log(pp))[0, 1], "{:.2f}")
+for k in K:
+    put(f"pcaRec{k}", pca["recall"][k - 1])
+# the supervised model ranked the same way (expected segment from its probabilities), for a like-for-like comparison
+exp_seg = pobs @ np.arange(1, 6)
+o_ = np.argsort(exp_seg); cumw2 = np.empty(len(d)); cumw2[o_] = np.cumsum(W[o_]) / W.sum() * 100
+gbr_rank = class_metrics(CLS, np.searchsorted(np.cumsum(TRUE)[:-1], cumw2, side="left") + 1, W)
+put("gbRankAcc", gbr_rank["acc"]); put("gbRankKappa", gbr_rank["kappa"], "{:.2f}")
+print("PCA index:", pca, "GB ranked:", gbr_rank)
 # repeated cross-validation with different PSU folds
 rep = [class_metrics(CLS, oof_proba(Xobs, CLS - 1, folds(CLS, sd)).argmax(1) + 1, W) for sd in (11, 23, 37)]
 put("obsAccSd", np.std([obs["acc"]] + [r["acc"] for r in rep], ddof=1), "{:.1f}")
@@ -622,6 +759,8 @@ pmt_hgb = class_metrics(CLS, cut(oof_reg(HistGradientBoostingRegressor(**HGB), X
 for lab, r in [("pmtOls", pmt_ols), ("pmtHgb", pmt_hgb)]:
     put(f"{lab}Acc", r["acc"]); put(f"{lab}Kappa", r["kappa"], "{:.2f}"); put(f"{lab}Within", r["within1"])
     put(f"{lab}RecFive", r["recall"][4]); put(f"{lab}RecTwo", r["recall"][1])
+    for k in K:
+        put(f"{lab}Rec{k}", r["recall"][k - 1])
 # a short screener: eight questions chosen in advance (not by the data)
 SHORT_Q = ["hhsize", "urban", "prov_punjab", "prov_sindh", "prov_kp", "prov_balochistan", "head_edu",
            dcol("Refrigerator"), dcol("Washing machine"), dcol("Air conditioner"), dcol("Car")]
@@ -647,7 +786,8 @@ NICE = {"hhsize": "household size", "n_age_0_4": "number of children under five"
         "remit_abroad": "remittances", "head_age": "the head's age", "owns_land": "land", "owns_home": "home ownership",
         dcol("Laptop or computer"): "laptop", dcol("Air cooler"): "air cooler", dcol("Solar panel"): "solar panel",
         "grid_electricity": "grid electricity", "business": "business", "head_female": "female head"}
-put("topFeat", ", ".join(NICE.get(c, c) for c in imp_s.index[:5]))
+top5 = [NICE.get(c, c) for c in imp_s.index[:5]]
+put("topFeat", ", ".join(top5[:-1]) + " and " + top5[-1])
 print("importance:", imp_s.head(8).round(4).to_dict())
 tex = [r"\begin{tabular}{@{}lrrrrr@{}}", r"\toprule",
        r"True $\downarrow$ / predicted & " + " & ".join(SHORT) + r" \\", r"\midrule"]
@@ -655,6 +795,9 @@ for a in K:
     tex.append(f"{NAMES[a - 1]} & " + " & ".join(
         (f"\\textbf{{{CM[a - 1, b - 1]:.1f}}}" if a == b else f"{CM[a - 1, b - 1]:.1f}") for b in K) + r" \\")
 tex += [r"\midrule", "Precision & " + " & ".join(f"{float(num[f'obsPrec{k}']):.1f}" for k in K) + r" \\",
+        r"\midrule", r"\% HH, true & " + " & ".join(f"{v:.1f}" for v in TRUE) + r" \\",
+        r"\% HH, hard labels & " + " & ".join(f"{v:.1f}" for v in HARD) + r" \\",
+        r"\% HH, probabilities & " + " & ".join(f"{v:.1f}" for v in SOFT) + r" \\",
         r"\bottomrule", r"\end{tabular}"]
 (TEX / "tab_confusion.tex").write_text("\n".join(tex), encoding="utf-8")
 
@@ -690,15 +833,25 @@ for tgt in TARGETS:
     pA = oof_proba(XA, yt, fl)
     pB = oof_proba(XA.assign(log_usd_day=base.log_usd_day), yt, fl)
     pC = oof_proba(XA.drop(columns=[dcol(x) for x in DUR_FEAT if x != tgt]), yt, fl)
-    pI = np.zeros(len(d))
+    pI, pL = np.zeros(len(d)), np.zeros(len(d))
+    XL = XA.fillna(XA.median())
     for tr, te in fl:
         lr = LogisticRegression().fit(base[["log_usd_day"]].iloc[tr], yt[tr], sample_weight=W[tr])
         pI[te] = lr.predict_proba(base[["log_usd_day"]].iloc[te])[:, 1]
+        # linear scorecard on the same characteristics as the main model (standardised, L2 penalty C = 1)
+        lg = make_pipeline(StandardScaler(), LogisticRegression(max_iter=5000))
+        lg.fit(XL.iloc[tr], yt[tr], logisticregression__sample_weight=W[tr])
+        pL[te] = lg.predict_proba(XL.iloc[te])[:, 1]
     non = yt == 0
     la = non & (pA >= 0.5)
+    t_own = wmedian(pA[yt == 1], W[yt == 1])          # prevalence-relative cut-off: the median score of current owners
     auc = lambda q: roc_auc_score(yt, q, sample_weight=W)
     look.append(dict(item=tgt, own_pct=share(yt == 1), owners_m=W[yt == 1].sum() / 1e6,
-                     auc=auc(pA), auc_cons=auc(pB), auc_nodur=auc(pC), auc_income=auc(pI),
+                     auc=auc(pA), auc_logit=auc(pL), auc_cons=auc(pB), auc_nodur=auc(pC), auc_income=auc(pI),
+                     ap_logit=average_precision_score(yt, pL, sample_weight=W),
+                     t_own=t_own, la_own_m=W[non & (pA >= t_own)].sum() / 1e6,
+                     expected_m=(W[non] * pA[non]).sum() / 1e6,
+                     la_poor_pct=W[la & (CLS <= 2)].sum() / W[la].sum() * 100,
                      ap=average_precision_score(yt, pA, sample_weight=W),
                      ap_cons=average_precision_score(yt, pB, sample_weight=W),
                      ap_nodur=average_precision_score(yt, pC, sample_weight=W),
@@ -717,17 +870,28 @@ look.to_csv(TAB / "lookalike_demand.csv", index=False)
 print(look.round(3).to_string())
 SHORTP = {"Refrigerator": "Refrigerator", "Washing machine": "Washing machine", "Air conditioner": "Air conditioner",
           "Laptop or computer": "Laptop/PC", "Car": "Car"}
-tex = [r"\begin{tabular}{@{}lrrrrrrrrrrrrr@{}}", r"\toprule",
-       r"& & \multicolumn{4}{c}{AUC} & & & \multicolumn{3}{c}{Look-alike (m)} & \multicolumn{3}{c}{\% of look-alikes} \\",
-       r"\cmidrule(lr){3-6}\cmidrule(lr){9-11}\cmidrule(l){12-14}",
-       r"Product & Own (m) & Model & +cons. & $-$dur. & Cons. & AP & Brier & 0.4 & 0.5 & 0.6 & Vuln. & MC+ & Rural \\",
-       r"\midrule"]
+# Table 7a: model performance (out-of-fold, PSU folds)
+tex = [r"\begin{tabular}{@{}lrrrrrrrr@{}}", r"\toprule",
+       r"& & \multicolumn{5}{c}{AUC} & & \\", r"\cmidrule(lr){3-7}",
+       r"Product & Own (m) & Model & Logit & +cons. & $-$dur. & Cons. & AP & Brier \\", r"\midrule"]
 for _, r in look.iterrows():
-    tex.append(f"{SHORTP[r['item']]} & {r.owners_m:.1f} & {r.auc:.2f} & {r.auc_cons:.2f} & {r.auc_nodur:.2f} & "
-               f"{r.auc_income:.2f} & {r.ap:.2f} & {r.brier:.3f} & {r.la40_m:.2f} & {r.lookalike_m:.2f} & "
-               f"{r.la60_m:.2f} & {r.la_vuln_pct:.0f} & {r.la_mcp_pct:.0f} & {r.la_rural_pct:.0f} \\\\")
+    tex.append(f"{SHORTP[r['item']]} & {r.owners_m:.1f} & {r.auc:.2f} & {r.auc_logit:.2f} & {r.auc_cons:.2f} & "
+               f"{r.auc_nodur:.2f} & {r.auc_income:.2f} & {r.ap:.2f} & {r.brier:.3f} \\\\")
 tex += [r"\bottomrule", r"\end{tabular}"]
 (TEX / "tab_lookalike.tex").write_text("\n".join(tex), encoding="utf-8")
+# Table 7b: look-alike households under fixed, prevalence-relative and probability-weighted definitions
+tex = [r"\begin{tabular}{@{}lrrrrrrrrrrr@{}}", r"\toprule",
+       r"& & \multicolumn{3}{c}{Cut-off (m)} & \multicolumn{2}{c}{Owner median} & & "
+       r"\multicolumn{4}{c}{\% of look-alikes at 0.5} \\",
+       r"\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(l){9-12}",
+       r"Product & \% own & 0.4 & 0.5 & 0.6 & Cut-off & (m) & $\Sigma p$ (m) & Poor & Vuln. & MC+ & Rural \\", r"\midrule"]
+for _, r in look.iterrows():
+    tex.append(f"{SHORTP[r['item']]} & {r.own_pct:.1f} & {r.la40_m:.2f} & {r.lookalike_m:.2f} & {r.la60_m:.2f} & "
+               f"{r.t_own:.2f} & {r.la_own_m:.2f} & {r.expected_m:.2f} & {r.la_poor_pct:.0f} & {r.la_vuln_pct:.0f} & "
+               f"{r.la_mcp_pct:.0f} & {r.la_rural_pct:.0f} \\\\")
+tex += [r"\bottomrule", r"\end{tabular}"]
+(TEX / "tab_lookalike_n.tex").write_text("\n".join(tex), encoding="utf-8")
+
 lk = look.set_index("item")
 for lab, kk in [("Refrigerator", "fridge"), ("Washing machine", "wm"), ("Air conditioner", "ac"),
                 ("Laptop or computer", "pc"), ("Car", "car")]:
@@ -738,26 +902,27 @@ for lab, kk in [("Refrigerator", "fridge"), ("Washing machine", "wm"), ("Air con
                        ("la40_m", "LookFour", "{:.2f}"), ("la60_m", "LookSix", "{:.2f}"),
                        ("la_cons_m", "LookCons", "{:.2f}"), ("la_nodur_m", "LookNod", "{:.2f}"),
                        ("la_mcp_pct", "LookMCP", "{:.0f}"), ("la_vuln_pct", "LookVuln", "{:.0f}"),
-                       ("la_rural_pct", "LookRural", "{:.0f}"), ("calib", "Calib", "{:.2f}")]:
+                       ("la_rural_pct", "LookRural", "{:.0f}"), ("calib", "Calib", "{:.2f}"),
+                       ("auc_logit", "AucLogit", "{:.2f}"), ("t_own", "Town", "{:.2f}"), ("la_own_m", "LookOwn", "{:.2f}"),
+                       ("expected_m", "LookExp", "{:.2f}"), ("la_poor_pct", "LookPoor", "{:.0f}"),
+                       ("own_pct", "OwnPct", "{:.1f}")]:
         put(f"{kk}{nm}", lk[col][lab], f)
     put(f"{kk}Lift", lk.ap[lab] / lk.base_rate[lab], "{:.1f}")
 rare = ["Air conditioner", "Laptop or computer", "Car"]
-for col, nm in [("auc", "auc"), ("auc_cons", "aucCons"), ("auc_nodur", "aucNod"), ("auc_income", "aucInc"),
+for col, nm in [("auc", "auc"), ("auc_logit", "aucLogit"), ("t_own", "tOwn"), ("auc_cons", "aucCons"), ("auc_nodur", "aucNod"), ("auc_income", "aucInc"),
                 ("calib", "calib")]:
     put(f"{nm}Min", look[col].min(), "{:.2f}"); put(f"{nm}Max", look[col].max(), "{:.2f}")
 put("apRareMin", lk.ap[rare].min(), "{:.2f}"); put("apRareMax", lk.ap[rare].max(), "{:.2f}")
 put("baseRareMin", lk.base_rate[rare].min(), "{:.2f}"); put("baseRareMax", lk.base_rate[rare].max(), "{:.2f}")
 put("liftRareMin", (lk.ap / lk.base_rate)[rare].min(), "{:.1f}"); put("liftRareMax", (lk.ap / lk.base_rate)[rare].max(), "{:.1f}")
 put("lookTotal", look.lookalike_m.sum())
+put("aucGainMin", (look.auc - look.auc_logit).min(), "{:.2f}"); put("aucGainMax", (look.auc - look.auc_logit).max(), "{:.2f}")
+put("fridgeWmPoorM", (lk.lookalike_m * lk.la_poor_pct / 100)[["Refrigerator", "Washing machine"]].sum(), "{:.1f}")
 put("nFeatLook", str(Xobs.shape[1] - 1))
 
 # ================================================================== 9. wealth (Experiment 6 asset file)
 a = pd.read_csv(WORK / "6_household_assets/tables/household_assets.csv").set_index("hhcode").reindex(d.hhcode)
 tot = a.total_rs.to_numpy() / RS / 1000      # $ thousand (2023 PPP), value of the stock
-
-
-def wmedian(x, w):
-    o = np.argsort(x); cw = np.cumsum(w[o]); return x[o][np.searchsorted(cw, cw[-1] / 2)]
 
 
 put("assetMedAll", wmedian(tot, W), "{:.0f}"); put("assetMedMCP", wmedian(tot[MCP], W[MCP]), "{:.0f}")

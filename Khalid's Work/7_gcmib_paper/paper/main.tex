@@ -36,10 +36,10 @@ rent, own production and in-kind receipts, was converted to 2023 purchasing powe
 were classified into five segments using the World Bank's international poverty lines. The results show that
 \V{aboveHH}\% of households (\V{aboveHHM} million) consume above the World Bank poverty line for lower-middle-income
 countries and account for \V{aboveCons}\% of household consumption, while \V{mcpHH}\% consume above the
-upper-middle-income line. The corresponding population shares are \V{wbGapMin}--\V{wbGapMax} percentage points above
-the World Bank's own estimates. A gradient boosting model that uses \V{nFeatObs} survey characteristics but no
-consumption data assigns \V{obsAcc}\% of households to the correct segment ($\kappa$ = \V{obsKappa}). Ownership of
-durable goods follows a cumulative order (H = \V{H}), while solar panels do not follow the consumption gradient.
+upper-middle-income line. Across the three World Bank poverty lines, the corresponding population shares are
+\V{wbGapMin}--\V{wbGapMax} percentage points above the World Bank's own estimates. A gradient boosting model that uses
+\V{nFeatObs} survey characteristics but no consumption data assigns \V{obsAcc}\% of households to the correct segment
+(Cohen's $\kappa$ = \V{obsKappa}). Ownership of durable goods follows a cumulative order (Loevinger's H = \V{H}), while solar panels do not follow the consumption gradient.
 Models without consumption data identify \V{fridgeLook} million non-owning households that resemble refrigerator
 owners. The results describe the size, budgets and durable ownership of Pakistan's household segments as a basis for
 market sizing.
@@ -60,7 +60,8 @@ millions of households that buy refrigerators, washing machines, smartphones and
 
 Two opposing views dominate the discussion of such markets. Prahalad \cite{prahalad2004} argued that the poor majority
 in developing countries is a large and profitable market, while Karnani \cite{karnani2007} replied that the purchasing
-power of the poor is overestimated and that the real opportunity lies with the emerging middle class. Both views depend
+power of the poor is overestimated and that the poor gain more when firms treat them as producers rather than as
+consumers. Both views depend
 on how many households fall into each income group, and that depends on the thresholds and the consumption measure
 used \cite{banerjee2008,ravallion2010,kharas2010}. Estimates based on cash income also omit the value of
 owner-occupied housing and home-produced food, which is large in Pakistan.
@@ -68,7 +69,9 @@ owner-occupied housing and home-produced food, which is large in Pakistan.
 Ghani \cite{ghani2014} described how Pakistan's middle class consumed, earned and saved in 2010--11, and other studies
 have estimated demand systems for Pakistani households \cite{shamim2007,hayat2023}. Social-protection programmes,
 including Pakistan's Benazir Income Support Programme, estimate household welfare from observable characteristics
-through proxy means tests \cite{grosh1995,brown2018}, but this approach has not been applied to market segments. No
+through proxy means tests \cite{grosh1995,brown2018}, and market research firms build socio-economic classifications
+from similar characteristics, but their methods and accuracy are not published. To our knowledge, neither approach has
+been used to size or predict the World Bank's consumption segments in published market research on Pakistan. No
 recent study has sized Pakistan's household segments with the World Bank's current international lines, or examined
 how well firms that do not observe household consumption could identify them. This study addresses these questions
 using the most recent nationally representative household survey, HIES 2024--25 \cite{pbs2025}.
@@ -92,16 +95,20 @@ expressed in earlier PPP rounds and are not directly comparable with current lin
 lines, \$3.00 per day for extreme poverty and \$4.20 and \$8.30 for poverty in lower- and upper-middle-income
 countries \cite{wb2025lines}, and a separate \$28 prosperity standard \cite{wbpgap}, all in 2021 PPP dollars. For
 Pakistan, Durr-e-Nayab \cite{nayab2011} measured the middle class with a multidimensional index, and Ghani
-\cite{ghani2014} used income-based classes with PSLM 2010--11.
+\cite{ghani2014} defined classes by consumption per person in the 2010--11 round of the Pakistan Social and Living
+Standards Measurement (PSLM) survey.
 
 \subsection{Segmentation and Targeting}
 Dolnicar et al. \cite{dolnicar2018} distinguish commonsense segmentation, in which segments are defined in advance by
 one or more variables, from data-driven segmentation, in which segments are found by clustering. Useful segments are
-identifiable, substantial, accessible and responsive to the marketing mix \cite{wedel2000}. Income-based segments are
-commonsense segments, and their value to firms depends first on whether they can be identified from information that
-firms collect. Proxy means tests address the same problem for social programmes by predicting consumption from
-household characteristics, and their accuracy is known to be lowest at the top and bottom of the distribution
-\cite{brown2018}. Look-alike modelling in online advertising \cite{shen2015} applies a similar idea to individual
+identifiable, substantial, accessible and responsive to the marketing mix \cite{wedel2000}. Consumption-based
+segments are commonsense segments, and their value to firms depends first on whether they can be identified from
+information that firms collect. Proxy means tests address the same problem for social programmes by predicting
+consumption from household characteristics, and their accuracy is known to be lowest at the top and bottom of the
+distribution \cite{brown2018}. Machine-learning methods such as tree ensembles, validated out of sample, can improve on
+the linear regressions traditionally used in these tests \cite{mcbride2018}. Where consumption is not measured at all,
+the standard alternative is an unsupervised asset index, the first principal component of ownership indicators
+\cite{filmer2001}. Look-alike modelling in online advertising \cite{shen2015} applies a similar idea to individual
 customers by finding prospects who resemble existing buyers.
 
 \subsection{Ownership and Diffusion of Durable Goods}
@@ -125,9 +132,14 @@ buys most durable goods. All shares are percentages of households, weighted by t
 shares are reported where they differ.
 
 \subsection{Measurement of Consumption}
-Household consumption is the sum of about 285 items in the consumption module of the survey (Section 6A), converted
-to monthly values. It includes purchases, wages in kind, own production, gifts, and the imputed rent of
-owner-occupied homes \cite{deaton1997,deaton2002}. Consumption is divided by household size, as in the World Bank's
+Household consumption is the sum of the \V{nItems} items recorded in the consumption module of the survey (Section 6A).
+For each item it includes purchases, wages in kind, own production and gifts, and housing includes the imputed rent of
+owner-occupied homes \cite{deaton1997,deaton2002}. Items recorded over 14 days (\V{nItemsA} food items) were multiplied
+by 365/12/14, items recorded over a month were used as recorded, and items recorded over 12 months were divided by 12.
+No item was excluded. Purchases of durable and semi-durable goods (\V{nDurItems} items, \V{durPurchShare}\% of
+consumption), health spending (\V{healthShare}\%) and ceremonial spending (\V{ceremShare}\%) are included at their
+value in the reference period, although welfare aggregates often replace durable purchases by their use value and
+exclude lumpy health and ceremonial spending \cite{deaton2002}; these choices are tested in Section~IV-A. Consumption is divided by household size, as in the World Bank's
 international poverty measures. Rupees are converted to 2023 PPP dollars by
 \begin{equation}
 c^{\mathrm{PPP}}_{2023} = \frac{c^{\mathrm{Rs}}}{\mathrm{PPP}_{2023}\times \mathrm{CPI}_{\mathrm{survey}}/
@@ -163,17 +175,27 @@ first two international lines.
 First, a weighted K-means model \cite{lloyd1982} with five clusters, the number of World Bank segments, was fitted to
 log consumption per person with 50 random starts; different seeds give the same clusters. Its boundaries were compared
 with the World Bank lines. Second, a KNN classifier \cite{cover1967} predicted each household's segment from the
-budget shares of 12 consumption categories, standardised and compared by Euclidean distance, to test whether segments
-differ in the composition of spending. A centred log-ratio version of the shares was also used. The number of
-neighbours was chosen from 5 to 101 on a validation sample, and 75\% of PSUs were used for training. Third, gradient
-boosting classifiers \cite{friedman2001,pedregosa2011} (400 trees, learning rate 0.05, 31 leaves) predicted the segment
-from \V{nFeatObs} survey characteristics without consumption: household size, the number of children under five and
-of earners, urban location and province, the head's education, age and sex, the highest schooling and literacy in the
-household, remittances from abroad, a non-farm business, ownership of a home and of land, smartphone, internet and
-account access, grid electricity, and ownership of 11 durable goods. An eight-question version used household size,
+budget shares of 12 consumption categories, to test whether segments differ in the composition of spending. The shares
+were standardised with the training households only and compared by Euclidean distance, and each neighbour's vote was
+weighted by its household weight. A centred log-ratio version of the shares was also used, with zero shares
+(\V{clrZero}\% of household-category cells) replaced by half the smallest positive share. Within each training fold,
+the number of neighbours was chosen from 5 to 101 on an inner split that held out 25\% of the fold's PSUs. Third,
+gradient boosting classifiers \cite{friedman2001,pedregosa2011} (400 trees, learning rate 0.05, 31 leaves, L2
+penalty 1) predicted the segment from \V{nFeatObs} survey characteristics without consumption: household size, the
+number of children under five and of earners, urban location, province (four indicators, with Islamabad as the
+reference), the head's education, age and sex, the highest schooling and literacy in the household, remittances from
+abroad, a non-farm business, ownership of a home and of land, smartphone, internet and account access, grid
+electricity, and ownership of 11 durable goods (washing machine, refrigerator, motorcycle, television, air cooler,
+solar panel, microwave, geyser, laptop or computer, air conditioner and car). An eight-question version used household size,
 area, province, the head's education and ownership of a refrigerator, washing machine, air conditioner and car. As a
 proxy means test benchmark, log consumption was predicted by OLS and by gradient boosting and the predictions were
-classified by the World Bank lines. All models were trained with household weights, and predictions were obtained by
+classified by the World Bank lines. As an unsupervised benchmark that uses no consumption data even in training, an
+asset index was formed as the first principal component of the \V{nAsset} standardised ownership and access
+indicators \cite{filmer2001}, and households were ranked by it and assigned to segments in the true segment
+proportions. Segment sizes were estimated in two ways, by counting the predicted labels and by averaging the predicted
+probabilities over households \cite{forman2008,bella2010}, and calibration was measured by the multi-class Brier
+score. The importance of each predictor was measured as the drop in weighted accuracy when it is permuted in one
+held-out PSU fold. All models, including KNN, were trained with household weights, and predictions were obtained by
 five-fold cross-validation with folds formed by primary sampling unit (PSU), so that neighbouring households were never
 on both sides. Performance is reported as weighted accuracy, Cohen's $\kappa$, macro-F1 and the share placed within one
 segment, against a constant prediction of the largest segment. Standard errors of shares account for the stratified
@@ -201,10 +223,16 @@ sewing machine).
 \subsection{Look-alike Models}
 For five durable goods (refrigerator, washing machine, air conditioner, laptop or computer, and car), gradient boosting
 models predicted ownership from the \V{nFeatObs} characteristics above, excluding the target good, without
-consumption, since firms do not observe it. They were compared with the same model with consumption added, a model
-without the other durables, and a logistic model using consumption alone. A non-owner with a predicted probability of
-at least 0.5 was classified as a look-alike household \cite{shen2015}, and cut-offs of 0.4 and 0.6 were also used.
-Performance was measured by the weighted area under the ROC curve (AUC), average precision (AP) and the Brier score.
+consumption, since firms do not observe it. They were compared with a logistic regression on the same characteristics (standardised, with an L2 penalty), the
+same gradient boosting model with consumption added, a model without the other ten durables (which keeps smartphone,
+internet, account, grid electricity, home and land), and a logistic model using consumption alone. All probabilities
+are out of fold, from five folds formed by PSU, with the settings given above. A non-owner with a predicted probability
+of at least 0.5, who is more likely than not to own the good given its characteristics, was classified as a look-alike
+household \cite{shen2015}, and cut-offs of 0.4 and 0.6 were also used. Because a fixed cut-off is strict for rare goods
+and lenient for common ones, two measures that adapt to each good's prevalence are also reported: the number of
+non-owners who score at or above the median score of current owners, and the probability-weighted number of non-owners,
+the sum of their predicted probabilities, which needs no cut-off. Performance was measured by the weighted area under
+the ROC curve (AUC), average precision (AP) and the Brier score.
 Look-alike status measures similarity to current owners, not purchase intention.
 
 % =====================================================================================================================
@@ -235,8 +263,9 @@ Note: Lines in 2023 PPP dollars per person per day: \$\V{lineA}, \V{lineB}, \V{l
 of \$3.00, 4.20, 8.30 and 28 in 2021 PPP). $n$ = sample households; HH = households; SE = design-based standard error;
 Size = average household size; \$/day = consumption per person per day; \% cons.\ = share of total household
 consumption (\$\V{totConsBn} billion per year); Flexible = consumption minus food, housing and utilities (including
-imputed rent), education, health and transport; Furn.\ = spending on furnishings and appliances. Flexible and Furn.\
-in \$ per household per month.
+imputed rent), education, health and transport, an upper bound on discretionary spending; Narrow = Flexible minus
+clothing and personal care; Furn.\ = spending on furnishings and appliances. Flexible, Narrow and Furn.\ in \$ per
+household per month.
 \end{table*}
 
 Table~\ref{tab:sens} compares the population shares with the World Bank's estimates for 2024--25, which are based on
@@ -246,7 +275,14 @@ line, where this study's share is \V{wbRelGap}\% above the World Bank's. The Wor
 regional and seasonal price differences. A food price index for each province, area and quarter, built from the unit
 values of \V{nFpiItems} food items (\V{fpiShare}\% of food purchases) and ranging from \V{fpiMin} to \V{fpiMax}, leaves
 the shares almost unchanged (\V{aboveSp}\% and \V{mcpSp}\% of households), so price differences do not explain the gap,
-which more likely reflects differences in the consumption aggregate. The results are also robust to other choices.
+which more likely reflects differences in the consumption aggregate. Excluding durable purchases narrows the gap to
+\V{wbGapNoDurMin}--\V{wbGapNoDurMax} points, and excluding health and ceremonial spending as well places the population
+shares \V{wbUnderNoDhcLo}--\V{wbUnderNoDhcHi} points below the World Bank's, with \V{aboveNoDhc}\% and
+\V{mcpNoDhc}\% of households above the lower- and upper-middle-income lines. The World Bank's estimates therefore lie
+within the range given by standard choices of aggregate. Deflating by a CPI weighted by the year of interview
+(\V{fwTwentyFour}\% of households were interviewed in 2024; Rs \V{rateFw} per PPP dollar) changes the shares little
+(\V{aboveFw}\% and \V{mcpFw}\%); column Alt.\ of Table~\ref{tab:sens} combines all three changes. The results are
+also robust to other choices.
 Excluding imputed rent, the shares above the lower- and upper-middle-income lines are \V{aboveNoRent}\% and
 \V{mcpNoRent}\%; with a square-root equivalence scale, they are \V{aboveSqrt}\% and \V{mcpSqrt}\%. If only cash
 purchases were counted, the share above the lower-middle-income line would fall to \V{aboveCash}\%. Non-cash
@@ -265,7 +301,8 @@ consumption accounts for \V{imputedShare}\% of total consumption, of which imput
 \raggedright
 Note: Lines converted from 2021 to 2023 PPP dollars by US CPI inflation (\V{usInfl}). WB = World Bank estimate for
 2024--25 \cite{wb2026brief}; the World Bank does not report a share for the prosperity standard. LMIC/UMIC =
-lower/upper-middle-income countries.
+lower/upper-middle-income countries. Alt.\ = consumption without durable purchases, health and ceremonial spending,
+deflated by the fieldwork-weighted CPI.
 \end{table}
 
 \begin{figure}[t]
@@ -304,7 +341,7 @@ Because consumption has a smooth, single-peaked distribution, K-means divides it
 than finding natural groups, so this agreement shows that the World Bank lines divide the distribution at similar
 points, not that distinct classes exist.
 
-The KNN classifier based on budget shares ($k$ = \V{knnShK}) assigned \V{knnShAcc}\% of test households to the correct
+The KNN classifier based on budget shares ($k$ = \V{knnShK}, chosen within folds) assigned \V{knnShAcc}\% of households to the correct
 segment ($\kappa$ = \V{knnShKappa}, macro-F1 = \V{knnShFone}), compared with \V{knnBase}\% for a constant prediction of
 the vulnerable segment, and placed \V{knnShWithin}\% within one segment, compared with \V{knnBaseWithin}\% for the same
 constant prediction. The log-ratio version did slightly worse (\V{knnClrAcc}\%). Spending composition therefore
@@ -319,8 +356,24 @@ and affluent (\V{obsRec5}\%) segments: \V{poorToVuln}\% of poor households are p
 or affluent, \V{obsMcpPrec}\% are, and the model finds \V{obsMcpRec}\% of them. The proxy means test benchmark reaches
 \V{pmtOlsAcc}\% with OLS ($\kappa$ = \V{pmtOlsKappa}) and \V{pmtHgbAcc}\% with gradient boosting ($\kappa$ =
 \V{pmtHgbKappa}); OLS identifies only \V{pmtOlsRecFive}\% of affluent households, as found for proxy means tests
-elsewhere \cite{brown2018}. The eight-question version reaches \V{shortAcc}\% ($\kappa$ = \V{shortKappa}) and
-\V{shortWithin}\% within one segment. The most important predictors are \V{topFeat}.
+elsewhere \cite{brown2018}. The gradient boosting regression identifies more of the poor (\V{pmtHgbRecTwo}\%) and
+affluent (\V{pmtHgbRecFive}\%) households than the classifier and is preferable for classifying individual households;
+the classifier is used as the main model because it gives a probability for each segment, which the estimates of
+segment size below require. The eight-question version reaches \V{shortAcc}\% ($\kappa$ = \V{shortKappa}) and
+\V{shortWithin}\% within one segment. By permutation importance in a held-out PSU fold, the most important predictors
+are \V{topFeat}.
+
+Counting predicted labels distorts segment sizes, because the model shifts households towards the largest segment. It
+places \V{hard3}\% of households in the vulnerable segment, \V{hardVulnOver} points more than the true share, and
+\V{hardMcp}\% in the middle class and affluent segments, against \V{mcpHH}\% (Table~\ref{tab:conf}). Averaging the
+predicted probabilities instead gives each segment's size within \V{softMaxErr} points of the true share. The
+probabilities are well calibrated: the multi-class Brier score is \V{mBrier}, against \V{mBrierRef} for a constant
+prediction of the segment shares, and predicted and observed shares differ by \V{calGap} points on average across
+probability deciles. The unsupervised asset index explains \V{pcaVar}\% of the variance of its \V{nAsset} indicators
+and has a correlation of \V{pcaCorr} with log consumption. Given the true segment sizes, it assigns \V{pcaAcc}\% of
+households to the correct segment ($\kappa$ = \V{pcaKappa}), against \V{gbRankAcc}\% ($\kappa$ = \V{gbRankKappa})
+when households are ranked in the same way by the gradient boosting model's expected segment, so training on measured
+consumption improves identification substantially over a standard asset index.
 
 \begin{table}[t]
 \centering
@@ -333,7 +386,8 @@ elsewhere \cite{brown2018}. The eight-question version reaches \V{shortAcc}\% ($
 \vspace{3pt}
 \raggedright
 Note: Gradient boosting on \V{nFeatObs} characteristics, out-of-fold predictions with PSU-based folds. Diagonal =
-recall; Precision = \% of households predicted in a segment that belong to it.
+recall; Precision = \% of households predicted in a segment that belong to it. Last three rows: \% of households in
+each segment, observed, from counting predicted labels and from averaging predicted probabilities.
 \end{table}
 
 \subsection{Consumption Patterns}
@@ -343,7 +397,11 @@ share of housing rises to \V{house5}\% in the affluent segment, but \V{rent5} pe
 rent of owner-occupied homes, which is not a cash expense. The flexible budget left after food, housing and utilities,
 education, health and transport is \$\V{flex3} per household per month in the vulnerable segment and \$\V{flex4} in
 the middle class (about US\$\V{flexFx3} and \V{flexFx4} at the market exchange rate), and actual spending on
-furnishings and appliances is \$\V{furn3D} and \$\V{furn4D} (Table~\ref{tab:segments}).
+furnishings and appliances is \$\V{furn3D} and \$\V{furn4D} (Table~\ref{tab:segments}). The flexible budget is an
+upper bound on discretionary spending, because it includes clothing and personal care, which are largely necessities
+and make up most of the other categories in Table~\ref{tab:budget}. Without them, it is \$\V{narrow3} in the
+vulnerable segment and \$\V{narrow4} in the middle class (about US\$\V{narrowFx3} and \V{narrowFx4}; Narrow in
+Table~\ref{tab:segments}).
 
 \begin{table}[t]
 \centering
@@ -382,7 +440,7 @@ Ownership has risen since 2010--11 (Fig.~\ref{fig:diff}). The share of household
 \V{wmTen}\% to \V{wmNow}\%, and a mobile phone from \V{mobileTen}\% to \V{mobileNow}\%. Television ownership fell from
 \V{tvTen}\% to \V{tvNow}\%, which may reflect viewing on smartphones. Part of this rise may have occurred before
 2018--19, when poverty was falling; the World Bank estimates that national poverty rose afterwards
-\cite{wb2026brief}. Durables are a stock accumulated over many years, and ownership also responds to prices, credit and
+\cite{wb2026brief}. The 2018--19 round would separate the two periods but was not analysed (Section~V-C). Durables are a stock accumulated over many years, and ownership also responds to prices, credit and
 household size, so rising ownership does not by itself show rising incomes.
 
 \begin{figure}[t]
@@ -422,30 +480,54 @@ cross-sectional share, not a probability of acquisition.
 \end{table}
 
 \subsection{Look-alike Households}
-Table~\ref{tab:look} reports the look-alike models. Without consumption data, the AUC ranges from \V{aucMin} to
-\V{aucMax}; adding consumption changes it little (\V{aucConsMin}--\V{aucConsMax}), while removing the other durables
+Tables~\ref{tab:look} and \ref{tab:lookn} report the look-alike models. Without consumption data, the AUC ranges from
+\V{aucMin} to \V{aucMax}. A logistic regression on the same characteristics gives the same values
+(\V{aucLogitMin}--\V{aucLogitMax}), so the information lies in the characteristics rather than in non-linear
+interactions. Adding consumption changes it little (\V{aucConsMin}--\V{aucConsMax}), while removing the other durables
 lowers it to \V{aucNodMin}--\V{aucNodMax}, and consumption alone gives \V{aucIncMin}--\V{aucIncMax}. For the less
 common goods, average precision (\V{apRareMin}--\V{apRareMax}) is \V{liftRareMin} to \V{liftRareMax} times the
 ownership rate (\V{baseRareMin}--\V{baseRareMax}), and the average predicted probability is
 \V{calibMin}--\V{calibMax} times the observed rate. At a cut-off of 0.5, \V{fridgeLook} million non-owners resemble
-refrigerator owners and \V{wmLook} million resemble washing machine owners; most are rural and about two-fifths are
-vulnerable. For air conditioners, laptops and cars, the numbers are \V{acLook}, \V{pcLook} and \V{carLook} million,
-mostly middle class or affluent and urban. The counts depend on the cut-off: between 0.4 and 0.6, the number of
-refrigerator look-alikes falls from \V{fridgeLookFour} to \V{fridgeLookSix} million.
+refrigerator owners and \V{wmLook} million resemble washing machine owners. Most are rural and about two-fifths are
+vulnerable, but \V{fridgeLookPoor}\% and \V{wmLookPoor}\% are poor or extremely poor, with flexible budgets of
+\$\V{flex1}--\V{flex2} per month (Table~\ref{tab:segments}); they resemble owners but may not be able to afford the
+goods. For air conditioners, laptops and cars, the numbers are \V{acLook}, \V{pcLook} and \V{carLook} million, mostly
+middle class or affluent and urban. The counts depend on the definition. Between cut-offs of 0.4 and 0.6, refrigerator
+look-alikes fall from \V{fridgeLookFour} to \V{fridgeLookSix} million and laptop look-alikes from \V{pcLookFour} to
+\V{pcLookSix} million. A fixed cut-off is also strict for rare goods and lenient for common ones. Refrigerator owners
+have a median score of \V{fridgeTown}, which only \V{fridgeLookOwn} million non-owners reach, whereas laptop owners
+have a median score of \V{pcTown}, which \V{pcLookOwn} million non-owners reach. The probability-weighted counts, which
+need no cut-off, are \V{fridgeLookExp} million for refrigerators and \V{pcLookExp} million for laptops.
 
-\begin{table*}[t]
+\begin{table}[t]
 \centering
-\caption{Look-alike Models for Five Durable Goods}
+\caption{Look-alike Models: Out-of-Fold Performance}
 \label{tab:look}
 \footnotesize
+\setlength{\tabcolsep}{1.8pt}
 \input{tab_lookalike}
 
 \vspace{3pt}
 \raggedright
-Note: Model = gradient boosting on \V{nFeatLook} characteristics without consumption; +cons.\ = with consumption added;
-$-$dur.\ = model without the other durables; Cons.\ = logistic model on consumption only. AP = average precision and
-Brier = Brier score of the model. Look-alike = non-owners with predicted probability at or above 0.4, 0.5 or 0.6
-(million households); the last three columns describe look-alikes at 0.5. MC+ = middle class or affluent.
+Note: Own = owners (million households). Model = gradient boosting on \V{nFeatLook} characteristics without
+consumption; Logit = logistic regression on the same characteristics; +cons.\ = Model with consumption added;
+$-$dur.\ = Model without the other durables; Cons.\ = logistic model on consumption only. AP = average precision and
+Brier = Brier score of Model.
+\end{table}
+
+\begin{table*}[t]
+\centering
+\caption{Look-alike Households for Five Durable Goods (Million Households)}
+\label{tab:lookn}
+\footnotesize
+\input{tab_lookalike_n}
+
+\vspace{3pt}
+\raggedright
+Note: Look-alikes are non-owners whose predicted probability (Model in Table~\ref{tab:look}) is at or above the
+cut-off. Owner median = cut-off set at the median score of current owners, and the number of non-owners at or above
+it. $\Sigma p$ = sum of predicted probabilities over non-owners. Poor = poor or extreme poor; MC+ = middle class or
+affluent.
 \end{table*}
 
 \subsection{Income Sources and Wealth}
@@ -454,8 +536,9 @@ middle-class households, against \V{remit1}\% of extreme-poor households, and ma
 income of the middle class and affluent segments, defined as cash income, transfers, property income and income in
 kind. The Benazir Income Support Programme reaches \V{bisp1}\% of extreme-poor and \V{bisp4}\% of middle-class
 households. Household assets, measured as agricultural land, the home, other property, animals, durables at resale
-prices, savings and jewellery (Sections 7, 9 and 10), have a median value of \$\V{assetMedAll} thousand, rising from
-\$\V{assetMed1} thousand in the extreme-poor segment to \$\V{assetMed5} thousand in the affluent segment.
+prices, savings and jewellery (Sections 7, 9 and 10), have a median value of \$\V{assetMedAll} thousand in 2023 PPP
+dollars, rising from \$\V{assetMed1} thousand in the extreme-poor segment to \$\V{assetMed5} thousand in the affluent
+segment (Table~\ref{tab:wealth} also gives the values at the market exchange rate).
 
 \begin{table}[t]
 \centering
@@ -486,8 +569,9 @@ willingness to pay.
 The segments differ in the level of consumption much more than in its composition, and the differences in ownership
 between segments remain after household size and location are held constant. Household characteristics predict the
 segment about as well as a proxy means test, but adjacent segments are often confused, and the poor and affluent
-segments are hard to identify. Survey characteristics can therefore approximate the segment for groups of households,
-such as in market sizing, but they are less reliable for classifying individual customers.
+segments are hard to identify. Survey characteristics can therefore estimate the size of segments, provided that predicted
+probabilities are averaged rather than predicted labels counted, but they are less reliable for classifying
+individual customers.
 
 The cumulative order of ownership confirms Paroush \cite{paroush1965} in a large emerging market, with two exceptions.
 The motorcycle is owned early by rural households, where it serves as work transport, and solar panels are owned in
@@ -504,20 +588,28 @@ the flexible budget of a vulnerable household from \$\V{flex3} to about US\$\V{f
 segment has the largest number of households that resemble owners of refrigerators and washing machines, while
 households that resemble owners of air conditioners, laptops and cars are mostly in the middle class and affluent
 segments and in cities. Because about half of the households above the lower-middle-income line live in rural areas,
-distribution limited to large cities would miss a large part of the market. Whether lower-priced models, instalment
-plans or other offers would convert these households into buyers cannot be judged from the survey and needs testing
-with sales or experimental data.
+distribution limited to large cities would miss a large part of the market. Nearly half of the refrigerator and washing machine look-alikes are poor or
+extremely poor, so these counts overstate the demand that is addressable at current prices. Because a logistic
+scorecard on the same characteristics performs as well as gradient boosting, firms could screen prospects with a
+simple, interpretable score. Whether lower-priced models, instalment plans or other offers would convert these
+households into buyers cannot be judged from the survey and needs testing with sales or experimental data.
 
 \subsection{Limitations and Future Research}
 The study uses a single cross-section, so the cumulative order describes ownership patterns rather than purchase
 sequences, and look-alike status measures similarity to owners rather than purchase intention. The segments are
 defined by consumption, and the survey does not record preferences, brands, prices paid, credit use or the age and
 quality of durable goods, so their responsiveness to marketing could not be tested. The PPP factor for 2023 is an
-extrapolation, the regional price index covers food only, and the population shares remain a few points above the
-World Bank's estimates. The comparison with 2010--11 relies on published figures whose definitions may differ slightly.
+extrapolation, the regional price index covers food only, and the population shares remain above the World Bank's
+estimates. The affluent segment is probably underestimated because surveys under-represent the richest households, so
+estimates for the affluent tier, and for goods whose look-alikes are mostly in it, are best read as lower bounds.
+Look-alike counts depend on the definition used, especially for rare goods, and should be read as ranges rather than
+fixed market sizes. The comparison with 2010--11 relies on published figures whose definitions may differ slightly,
+and the 2018--19 round, which would separate growth in ownership before and after the recent rise in poverty, was not
+analysed, because the published reports of that round do not tabulate durable ownership and its microdata were not
+harmonised for this study.
 The look-alike models have not been validated against actual purchases, and the segments could not be compared with
 the socio-economic classifications used by market research firms, which are not published. Future research could
-follow segments over harmonised HIES rounds and test the models against firms' sales data.
+follow segments over harmonised HIES rounds, starting with 2018--19, and test the models against firms' sales data.
 
 % =====================================================================================================================
 \section{Conclusion}
@@ -525,8 +617,8 @@ National averages understate the size of Pakistan's consumer market. Using the W
 majority of Pakistani households consume above the poverty line for lower-middle-income countries, but only about one
 in five consume above the line for upper-middle-income countries, and the largest segment sits between the two. This
 vulnerable segment already owns basic appliances but has a limited flexible budget. Durable ownership rises steadily
-across segments in a largely cumulative order, and household characteristics can approximate the segments for market
-sizing, though not reliably for individual households. The next step is to link these household segments to actual
+across segments in a largely cumulative order, and household characteristics can estimate segment sizes for market
+sizing when predicted probabilities are averaged, though not reliably for individual households. The next step is to link these household segments to actual
 purchase behaviour.
 
 \bibliographystyle{IEEEtran}
