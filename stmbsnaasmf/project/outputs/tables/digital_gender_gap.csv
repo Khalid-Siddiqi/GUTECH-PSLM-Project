@@ -1,0 +1,11 @@
+group,indicator,rate,n
+Men 15+,Uses internet,0.601484974237003,54748
+Women 15+,Uses internet,0.5925211805627348,57141
+Men 15+,Used a phone,0.9660280637203343,54748
+Women 15+,Used a phone,0.9046500713780935,57141
+Men 15+,Owns a phone,0.8121626122684371,54748
+Women 15+,Owns a phone,0.36702854715264616,57141
+Men 15+,Owns a smartphone,0.5040998049936787,54748
+Women 15+,Owns a smartphone,0.23876406688062823,57141
+Men 15+,Has bank or mobile-money account,0.49594332383443424,54748
+Women 15+,Has bank or mobile-money account,0.0827689680074657,57141

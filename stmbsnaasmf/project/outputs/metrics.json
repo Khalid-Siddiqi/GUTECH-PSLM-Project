@@ -1,0 +1,397 @@
+{
+  "meta": {
+    "n_households": 30123,
+    "n_persons": 184564,
+    "n_consumption_rows": 2252450,
+    "n_food_item_rows": 809831,
+    "n_fies_complete": 27772,
+    "weight_missing": 0
+  },
+  "explore": {
+    "weighted_fies_moderate": 0.18436781249116843,
+    "weighted_fies_severe": 0.08500466339090869,
+    "weighted_fies_score": 1.7712852994851556,
+    "weighted_hh_any_internet": 0.7202841442880942,
+    "weighted_hh_disconnected": 0.2797158557119058,
+    "weighted_joint_risk": 0.09181914478540142,
+    "fies_mod_if_any_internet": 0.12804166654986393,
+    "fies_mod_if_disconnected": 0.3312393064093364,
+    "adult_internet_male": 0.601484974237003,
+    "adult_internet_female": 0.5925211805627348,
+    "adult_account_male": 0.49594332383443424,
+    "adult_account_female": 0.0827689680074657,
+    "adult_phone_use_male": 0.9660280637203343,
+    "adult_phone_use_female": 0.9046500713780935,
+    "adult_phone_own_male": 0.8121626122684371,
+    "adult_phone_own_female": 0.36702854715264616,
+    "adult_smart_own_male": 0.5040998049936787,
+    "adult_smart_own_female": 0.23876406688062823,
+    "women_online_no_account": 0.8809539419094374,
+    "men_online_no_account": 0.37851348993632494,
+    "health_info_male_users": 0.1344747311323887,
+    "health_info_female_users": 0.08249825219848571,
+    "health_info_mod_hh": 0.12272256972971475,
+    "health_info_secure_hh": 0.18647051676621276,
+    "broker_share": 0.11071853794869613,
+    "food_diversity_mod": 24.198118454364767,
+    "food_diversity_secure": 28.49848056542102,
+    "hh_child_diarrhoea": 0.06473861496168154,
+    "hh_malaria_or_dengue": 0.16584677190595742,
+    "hh_smartphone": 0.629501505574308,
+    "hh_soap": 0.870371891272014,
+    "diarrhoea_consulted": 0.7705549154540203,
+    "diarrhoea_ors": 0.603434002815179,
+    "diarrhoea_consulted_online": 0.7827786938528617,
+    "diarrhoea_consulted_offline": 0.7484188343847342
+  },
+  "living": {
+    "weighted_monthly_hh_consumption": 81298.98582472831,
+    "weighted_monthly_pc_consumption": 13552.24943435604,
+    "pbs_monthly_hh_consumption": 79150,
+    "pbs_monthly_pc_consumption": 13240,
+    "quintile_bounds": [
+      {
+        "quintile": 1,
+        "label": "Q1 poorest",
+        "n_households": 5474,
+        "pc_monthly_min": 1989.2857142857142,
+        "pc_monthly_max": 6789.333333333333,
+        "weighted_pc_monthly": 5362.1006656968175,
+        "weighted_hh_monthly": 40810.90757301953
+      },
+      {
+        "quintile": 2,
+        "label": "Q2",
+        "n_households": 5609,
+        "pc_monthly_min": 6789.69696969697,
+        "pc_monthly_max": 8997.083333333334,
+        "weighted_pc_monthly": 7877.104008484243,
+        "weighted_hh_monthly": 53611.82038710067
+      },
+      {
+        "quintile": 3,
+        "label": "Q3",
+        "n_households": 5878,
+        "pc_monthly_min": 8997.1875,
+        "pc_monthly_max": 11890.333333333332,
+        "weighted_pc_monthly": 10357.980354376945,
+        "weighted_hh_monthly": 63758.18331499409
+      },
+      {
+        "quintile": 4,
+        "label": "Q4",
+        "n_households": 6231,
+        "pc_monthly_min": 11890.357142857143,
+        "pc_monthly_max": 17175.833333333332,
+        "weighted_pc_monthly": 14146.582573948679,
+        "weighted_hh_monthly": 78872.89406482161
+      },
+      {
+        "quintile": 5,
+        "label": "Q5 richest",
+        "n_households": 6931,
+        "pc_monthly_min": 17176.388888888887,
+        "pc_monthly_max": 501694.1666666667,
+        "weighted_pc_monthly": 30015.099861959723,
+        "weighted_hh_monthly": 140692.56817443724
+      }
+    ],
+    "q1_fies": 0.3767860956934455,
+    "q5_fies": 0.0637287234511888,
+    "q1_hh_internet": 0.43316933902525434,
+    "q5_hh_internet": 0.8999218020753851,
+    "q1_women_internet": 0.3068483133833863,
+    "q5_women_internet": 0.8219204037109208,
+    "q1_men_internet": 0.33979701977829746,
+    "q5_men_internet": 0.8137324515237367,
+    "q1_women_phone": 0.1625731825842269,
+    "q5_women_phone": 0.6173594765508155,
+    "q1_men_phone": 0.7166393717357021,
+    "q5_men_phone": 0.8986532950484842,
+    "q1_women_account": 0.031691805902829,
+    "q5_women_account": 0.18539060351573994,
+    "q1_men_account": 0.2791065960198241,
+    "q5_men_account": 0.7067378371710997,
+    "q1_women_health": 0.08391300539708037,
+    "q5_women_health": 0.12434069677738578,
+    "q1_men_health": 0.10955042824822826,
+    "q5_men_health": 0.18161699202744302,
+    "food_share_q1": 0.5124727847249617,
+    "food_share_q5": 0.34246673998181887,
+    "durable_q1": {
+      "Fan": 0.8382252008814313,
+      "TV": 0.21356212618919976,
+      "Smartphone": 0.33803456409360577,
+      "Washing machine": 0.2540233196146705,
+      "Refrigerator": 0.1892750035846009,
+      "Sewing machine": 0.28659599150344,
+      "Motorcycle": 0.3550719196188517,
+      "Computer or laptop": 0.008759209382435303,
+      "Air conditioner": 0.00213033979898728,
+      "Car": 0.0017441138655949493
+    },
+    "durable_q5": {
+      "Fan": 0.9751232631823037,
+      "TV": 0.7781824217460851,
+      "Smartphone": 0.8380023590028377,
+      "Washing machine": 0.8587244741563533,
+      "Refrigerator": 0.8315475510775736,
+      "Sewing machine": 0.574676375681892,
+      "Motorcycle": 0.7257671208358929,
+      "Computer or laptop": 0.24682635044464346,
+      "Air conditioner": 0.3118079118466197,
+      "Car": 0.20141363098249748
+    },
+    "durable_all": {
+      "Fan": 0.9371356279738977,
+      "TV": 0.5220719053143291,
+      "Smartphone": 0.6271869849383912,
+      "Washing machine": 0.6149915003057725,
+      "Refrigerator": 0.5569431990838285,
+      "Sewing machine": 0.49863184077057265,
+      "Motorcycle": 0.5691434740697597,
+      "Computer or laptop": 0.09458413100573637,
+      "Air conditioner": 0.10105604970969312,
+      "Car": 0.06633955035949092
+    },
+    "q5_rural_women_account": 0.127621095983243,
+    "q5_rural_men_account": 0.6495576271900823,
+    "q5_urban_women_account": 0.22461515807821353,
+    "q5_urban_men_account": 0.7417960715198115,
+    "q1_rural_account_gap": 0.23963532484512065,
+    "q5_rural_account_gap": 0.5219365312068392,
+    "q1_urban_account_gap": 0.27767844296373295,
+    "q5_urban_account_gap": 0.517180913441598,
+    "q1_women_online_no_account": 0.9550645356064488,
+    "q5_women_online_no_account": 0.783900462916462,
+    "q5_men_online_no_account": 0.2388964145120899,
+    "q1_women_online_no_phone": 0.8201906034320697,
+    "q5_women_online_no_phone": 0.34344021299346106,
+    "q5_women_smartphone": 0.513694645290894,
+    "q5_men_smartphone": 0.7351369178225462,
+    "q5_women_mobile_only": 0.04148157613972386,
+    "q5_men_mobile_only": 0.17032037549973128,
+    "q5_college_women_account": 0.35726994711853066,
+    "q5_college_men_account": 0.9076368788212834,
+    "q5_paid_women_account": 0.6521897245146491,
+    "q5_housekeeping_women_account": 0.13131277478688236,
+    "q5_young_women_internet": 0.886353223535552,
+    "q5_young_women_phone": 0.48051835887323335,
+    "q5_young_women_account": 0.11694973326114441,
+    "q5_connected_no_woman_account": 0.7161912815987393,
+    "q1_joint_risk": 0.25449401721626225,
+    "q5_joint_risk": 0.01867761270525094,
+    "q5_fies_offline": 0.1866301861202584,
+    "q5_fies_online": 0.05006113935904399,
+    "q5_broker": 0.0766338932131581
+  },
+  "sna": {
+    "mean_kin_density": 0.5577777527110869,
+    "mean_isolate_share": 0.04985625191552116,
+    "fies_mod_three_gen": 0.12063994037126774,
+    "fies_mod_not_three_gen": 0.19735979134855602,
+    "fies_mod_broker": 0.21197310532377586,
+    "fies_mod_no_broker": 0.180955539523971,
+    "examples": {
+      "food_insecure_broker": {
+        "hhcode": 29314020111,
+        "nodes": 6,
+        "edges": 5,
+        "internet_members": 1,
+        "density": 0.3333333333333333
+      },
+      "food_secure_connected": {
+        "hhcode": 17023003032,
+        "nodes": 6,
+        "edges": 8,
+        "internet_members": 3,
+        "density": 0.5333333333333333
+      }
+    }
+  },
+  "retrieval": {
+    "n_queries": 200,
+    "base_moderate_rate": 0.19285611407172693,
+    "mean_precision_at_10_fies": 0.4150000000000001,
+    "mean_precision_at_10_offline": 0.507,
+    "lift_fies": 2.1518633308439137,
+    "example": {
+      "query_hhcode": 28112018136,
+      "query_province": "Punjab",
+      "query_region": "Rural",
+      "query_food_items": 11,
+      "neighbors": [
+        {
+          "hhcode": 28113019189,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": false,
+          "offline": false,
+          "food_diversity": 12
+        },
+        {
+          "hhcode": 28213011142,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": true,
+          "offline": true,
+          "food_diversity": 12
+        },
+        {
+          "hhcode": 28113019026,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": true,
+          "offline": false,
+          "food_diversity": 10
+        },
+        {
+          "hhcode": 28213011114,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": true,
+          "offline": false,
+          "food_diversity": 9
+        },
+        {
+          "hhcode": 28112018125,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": false,
+          "offline": false,
+          "food_diversity": 9
+        },
+        {
+          "hhcode": 28112018114,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": true,
+          "offline": true,
+          "food_diversity": 13
+        },
+        {
+          "hhcode": 28113019083,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": false,
+          "offline": false,
+          "food_diversity": 11
+        },
+        {
+          "hhcode": 28212010019,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": true,
+          "offline": true,
+          "food_diversity": 15
+        },
+        {
+          "hhcode": 28112018001,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": false,
+          "offline": true,
+          "food_diversity": 12
+        },
+        {
+          "hhcode": 28214008203,
+          "province": "Punjab",
+          "region": "Rural",
+          "fies_moderate": true,
+          "offline": true,
+          "food_diversity": 12
+        }
+      ]
+    },
+    "vocab_size": 98
+  },
+  "model": {
+    "n_train": 20807,
+    "n_test": 6965,
+    "n_train_psu": 1609,
+    "n_test_psu": 537,
+    "split": "GroupShuffleSplit by prcode",
+    "positive_rate_test": 0.19224694903086864,
+    "logit_roc_auc": 0.7513081401908933,
+    "logit_pr_auc": 0.410985819561014,
+    "gbm_roc_auc": 0.7700168878781354,
+    "gbm_pr_auc": 0.45009766512937444,
+    "gbm_report": {
+      "0": {
+        "precision": 0.90498546836575,
+        "recall": 0.7195165303945965,
+        "f1-score": 0.8016635310426775,
+        "support": 5626.0
+      },
+      "1": {
+        "precision": 0.3667736757624398,
+        "recall": 0.6825989544436146,
+        "f1-score": 0.4771600104411381,
+        "support": 1339.0
+      },
+      "accuracy": 0.7124192390524049,
+      "macro avg": {
+        "precision": 0.6358795720640948,
+        "recall": 0.7010577424191056,
+        "f1-score": 0.6394117707419078,
+        "support": 6965.0
+      },
+      "weighted avg": {
+        "precision": 0.8015158933053289,
+        "recall": 0.7124192390524049,
+        "f1-score": 0.739278719257256,
+        "support": 6965.0
+      }
+    },
+    "top_shap": [
+      {
+        "feature": "rooms_per_person",
+        "mean_abs_shap": 0.3254398094695981
+      },
+      {
+        "feature": "share_literate",
+        "mean_abs_shap": 0.2893721327219496
+      },
+      {
+        "feature": "food_fruit",
+        "mean_abs_shap": 0.28705782751522885
+      },
+      {
+        "feature": "province_name_KP",
+        "mean_abs_shap": 0.23190055309735225
+      },
+      {
+        "feature": "hh_smartphone",
+        "mean_abs_shap": 0.21708285222663987
+      },
+      {
+        "feature": "share_internet",
+        "mean_abs_shap": 0.17941033497960598
+      },
+      {
+        "feature": "share_account",
+        "mean_abs_shap": 0.17517393195303854
+      },
+      {
+        "feature": "flush_toilet",
+        "mean_abs_shap": 0.1626822126849012
+      },
+      {
+        "feature": "uses_soap",
+        "mean_abs_shap": 0.1593316044174313
+      },
+      {
+        "feature": "tb_curable_known_share",
+        "mean_abs_shap": 0.1368185639157162
+      },
+      {
+        "feature": "woman_food_voice",
+        "mean_abs_shap": 0.13229581938333068
+      },
+      {
+        "feature": "food_diversity",
+        "mean_abs_shap": 0.12886557759880185
+      }
+    ]
+  }
+}

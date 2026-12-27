@@ -1,0 +1,1278 @@
+\n\n===== PAGE 1 =====\nJawaid Abdul Ghani  
+The Emerging Middle Class in Pakistan   
+ 
+Karachi School for Business & Leadership 
+  www.ksbl.edu.pk 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+KSBL WORKING PAPER SERIES \n\n===== PAGE 2 =====\nFaculty at KSBL 
+About KSBL 
+The Karachi School for Business and Leadership (KSBL) was 
+established because a group of Pakistani business and corporate 
+leaders recognized that Karachi, the business and commercial hub 
+of Pakistan, needed a world-class business school. They 
+envisioned  KSBL as a graduate management school that would 
+offer high quality leading edge programmes to the many talented 
+young men and women in the country as well as those from 
+abroad. 
+KSBL is a school with a social conscience and will promote 
+economic and social change by developing leaders who will impact 
+organizations through their knowledge, skills and expertise, as well 
+as contribute to business excellence by ensuring the application of 
+highly professional and ethical practices in the national and 
+international marketplace. 
+Dr. Shaukat A. Brah 
+PhD, University of Houston  
+Dr. Imran Ali 
+PhD,  Australian National University 
+Dr. Zeeshan Ahmed 
+PhD, Mississippi State University, USA 
+Dr. Jawaid A. Ghani 
+PhD, University of Pennsylvania (Wharton School) 
+Dr. Rizwan Amin Sheikh 
+PhD, SKEMA Business School, France 
+Dr. Faheem Ul Islam 
+PhD, Judge Business School, University of Cambridge, UK 
+Dr. Farzad Rafi Khan 
+PhD, McGill University, Canada 
+Dr. Ali Khalil Malik 
+PhD Manchester Business School, University of Manchester UK 
+Dr. Asma Hyder Baloch 
+PhD, NUST, Pakistan & Sussex University, UK 
+Dr. Muhammad Nadeem Javaid 
+PhD, Sophia Antipolis, France  
+Dr. Muhammad Athar Siddiqui 
+PhD, University Strathclyde, UK \n\n===== PAGE 3 =====\nThe Emerging Middle Class in Pakistan   
+ 
+P A G E  2  
+Karachi School for Business & Leadership 
+National Stadium Road, Opp. Liaquat National Hospital 
+Karachi, Pakistan 
+www.ksbl.edu.pk 
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+ 
+ 
+ 
+ 
+Jawaid Abdul Ghani  
+Professor of Strategy and Marketing Research  
+Karachi School for Business &Leadership  (KSBL) 
+Jawaid.ghani@ksbl.edu.pk 
+2014 \n\n===== PAGE 4 =====\nJ A W A I D  A B D U L  G H A N I  
+P A G E  3  
+Abstract 
+During the last decade (2001-2011) the size of Pakistan’s middle class (M-class), defined as households 
+having daily per capita consumption of between $2 and $10 in 2005 purchasing power parity dollars, 
+doubled to 15 million households. The biggest shifts among the various economic classes occurred as a 
+result of a 6 million increase in the size of the lower M-class, a 2 million drop in the lower class and an 
+equivalent increase in the upper M-class. As a result for the first time in the history of Pakistan, over half 
+of the households in the country belonged to the M-class.  
+Based on a detailed analysis of various rounds of the Pakistan Social and Living Standards Measurement 
+Survey (PSLM), this study provides a detailed look at family structure, consumption patterns, income 
+streams, and wealth profiles of the urban and rural middle class. Annual consumption levels of about 
+$5000 (in 2005 PPP dollars), and an asset to annual expense ratio of about seven, allows the typical M-
+class household to own a television, washing machine, and a fridge. Within the M-class, there are distinct 
+differences between urban and rural households, and between upper and lower M-class households. The 
+rural M-class for instance comprises of 8.6 million households with consumption levels of $6,000, while 
+the urban upper M-class consists of 2 million households with consumption levels of $10,000.  
+Keywords: Middle Class, Income, Consumption, Pakistan Statistics.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ \n\n===== PAGE 5 =====\nW O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+P A G E  4  
+ 
+ 
+ 
+Introduction 
+During the first decade of the twenty first century, and for the first time in the history of Pakistan, over half of the 
+households in the country belonged to the middle class (M-class). During this period (2001-2011) the M-class, 
+defined as households with daily per capita expenditures of $2-$10 in 2005 purchasing power parity dollars1, grew 
+from 32 percent to 55 percent of all households in the country, and the number of people in this class doubled 
+from 38 million to 84 million. Real aggregate national consumption increased by about $60 billion, of which 90 
+percent was accounted for by the increase in consumption of the M-class2. It is not surprising that the Asian 
+Development Bank listed Pakistan as among the top five countries3 in the Asia Pacific region with the fastest 
+growing M-class during 1990-2008 (Chun 2010). 
+What characterizes the M-class? The M-class is characterized by an income stream which is both sufficiently high 
+and certain.  Banerjee and Duflo (2008) suggest that holding a relatively secure job is the single most important 
+characteristic of the M-class. Individuals with higher levels of permanent rather than transitory income4 are less 
+vulnerable to economic shocks, have lower discount rates for future rewards and thus invest more in health, 
+education, and other “rent generating” credentials. Professionals and others in the “service class” with large 
+amounts of human capital and stable employment relationships are considered the most likely to invest in securing 
+their own and children’s future. According to Sorenson (2000) it is the level of uncertainty in “lifetime wealth” and 
+resulting living conditions which result in differences among social classes5. M-class values are described as 
+optimism and confidence regarding the future, a preference for moderation and stability, a willingness to pay a 
+little extra for quality, the “ability to defer gratification”, and income often based on specialized skills. As a result 
+the M-class has the “base amount of income to invest in productive activities that contribute to economy-wide 
+welfare” (Chun 2010), and is more likely to accumulate human capital and savings, and more inclined towards 
+entrepreneurship (Lopez 2012, Meyer 2012).  
+The M-class is ultimately characterized by its pattern of consumption, in particular by expenditures on less essential 
+and “positional” goods, and also by expenditures on long-term human and physical assets. Less essential goods are 
+those on which share of household budget have upward-sloping Engel curves, while essential goods have 
+downward-sloping Engel curves6. Rising incomes result in greater consumption of less essential goods. Thus as 
+households enter the M-class, it is expected that their consumption will shift from essential to less essential goods. 
+Among these less essential goods are “positional” goods such as jewelry which are used to signal one’s status in 
+society. Expenditures on positional goods are found to vary depending on consumers’ beliefs about how much 
+others are spending on these goods, and are found to be more sensitive to economic shocks such as during 
+recessions or high inflation. This is because in times of economic recession, consumers in all economic classes tend 
+to reduce consumption of positional goods, and thus the relative status remains the same with lower expenditures 
+in each class (Kamakura 2012). Since consumption of positional goods may be used to signal one’s status in society, 
+an understanding of social class and its determinants can assist in understanding consumption patterns. In studies 
+where M-class is defined primarily in terms of economic well-being as is the case in this paper, social class may be 
+used to explain variations in consumption patterns within this income-based M-class, or to suggest differences in 
+motivation behind a particular consumption pattern. 
+Why is the emergence of the M-class in Pakistan so significant? The reason lies not just in the impact of a large M-
+class on national consumption and on continued economic growth7 and stability, but the expected role of the Asian 
+M-class in the global economy. A large and stable M-class is claimed to induce economic growth, and is considered 
+as “the backbone of both the market economy and of democracy in most advanced societies” (Easterly 2001, 
+Birdsall et al. 2000, Ravaillion 2009). Furthermore the M-class plays an important role in the global economy. It is 
+estimated that the American M-class is responsible for about sixty percent of U.S. private spending and is an 
+important driver of the global economy8.  However there is now a fear that the current global financial crisis may 
+result in a “retrenchment of the American consumer”, and thus a long-term void in global demand (Kharas and 
+Gertz 2010, Banerjee and Duflo 2008, PEW 2008).  \n\n===== PAGE 6 =====\nP A G E  5  
+J A W A I D  A B D U L  G H A N I  
+It is in this context, that the growth of the Asian M-class 
+has become important and the subject of considerable 
+debate. Kharas and Gertz (2010) estimate that several 
+Asian countries have reached a tipping point where 
+large numbers of people will enter the M-class, and that 
+by 2015, for the first time in three hundred years the 
+number of Asian M-class consumers will equal the 
+number in Europe and North America9. They predict 
+that the emerging M-class in China and other populous 
+Asian countries will drive future global consumption, 
+replacing the shortfall created by the decreased 
+spending of the American consumer. The impact of the 
+emerging Asian M-class is already considerable, as can 
+be seen for instance by changes in global automobile 
+sales. In 2001 China represented barely 1 percent of 
+global automobile sales while the U.S. represented 37 
+percent. By 2009, Chinese automobile sales were 13.6 
+million vehicles compared to 10.4 million in the U.S., 
+and the Chinese M-class was the second largest in the 
+world, only after the United States (Kharas and Gertz 
+2010). 
+Pakistan has now reached this tipping point where large 
+numbers of households are entering the M-class. 
+Several questions may be asked regarding these M-class 
+households. What is their profile in terms of family 
+composition, education, and sources of income? How 
+do they distribute their spending, and their wealth? 
+What durables do they own? How different is the rural 
+M-class from the urban M-class? How distinct is the M-
+class from other classes, and is it useful to distinguish 
+between say a lower and an upper M-class household? 
+How does Pakistan’s M-class compare with others in 
+South Asia, particularly with India and Bangladesh in 
+terms of size and consumption behavior? And finally 
+what predictions can be made regarding Pakistan’s M-
+class in the year 2020, and which industries might most 
+benefit from the new spending power of this class in 
+the years to come? This paper is a modest attempt to 
+answer some of these questions, and to define a 
+program of research to address those that remain. 
+Data and Methodology 
+The main source of data is an analysis of various rounds 
+of Pakistan Social and Living Standards Measurement 
+Survey (PSLM) conducted by Pakistan’s Federal Bureau 
+of Statistics. The surveys are typically conducted every 
+two years, and involve a sample size of about 16 
+thousand households. LSM surveys are conducted with 
+the support of the World Bank in over a hundred 
+countries, and are considered a source of highly reliable 
+data10. LSM is widely used for computing national 
+statistics including inequality, poverty, and for studying 
+household behavior (Banerjee and Duflo 2008).  
+The measure used in this paper for determining the 
+economic class of each household is based on total 
+imputed annual household consumption11. This is an 
+absolute measure12, which allows for comparisons to be 
+made across countries and over time. The standard 
+used is that suggested by Banerjee and Duflo (2008), 
+and close to that followed by Chun (2010), and 
+Ravaillion (2009). The M-class is defined as households 
+with daily per capita consumption (DPCC$) of $2-$10 
+measured in terms of 2005 purchasing power parity 
+dollars13. The choice of using consumption is based on 
+the general consensus in the literature that 
+consumption is the “best measure of the economic 
+component of living standards”  
+(Deaton and Grosh, 2000, p. 95). One of the reasons for 
+the preference for using consumption rather than 
+income is the difficulty of collecting reliable income 
+data from household surveys. Problems with income 
+data include seasonality, hidden income generated 
+through wages in kind, multiple earners in a household, 
+and purchases through credit (Banerjee and Duflo 2007, 
+Shukla 2010, Deaton and Kozel 2004). As a result 
+classifications based on consumption are considered to 
+provide greater accuracy and allow comparisons across 
+studies14. Finally the choice of using imputed rather 
+than cash expenditures is once again based on generally 
+accepted practice, particularly to allow for a fair 
+assessment taking into account non-cash consumption, 
+and to correct for often larger imputed food 
+expenditures in rural areas and larger imputed house 
+rental expenditures in urban areas15. 
+The M-class is defined as households with daily per 
+capita consumption ranging from $2 to $10. 
+Consumption patterns change as households become 
+more affluent, and the literature on the M-class often 
+uses $4 as an additional cutoff point to discuss 
+variations in M-class consumption patterns (Banerjee 
+and Duflo 2008). We thus further classify the M-class 
+into a lower M-class (LMC) and an upper M-class 
+(UMC), defined as households with $2-$4 and $4-$10 
+respectively (measured in terms of 2005$PPP as 
+discussed above).  \n\n===== PAGE 7 =====\nP A G E  6  
+ 
+ 
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+Changes during 2001-2011 
+Figure 1 shows the cumulative percent of the 
+population with consumption below the threshold 
+figure on the x-axis, for 2002 and 2011. The percent of 
+households with daily per capita consumption (DPCC$) 
+under $2 dropped from 67 percent in 2001-02 to 44 
+percent in 2010-11, and the M-class with consumption 
+of $2-$10 grew from 32 percent to 54 percent of all 
+households. Aggregate consumption16 increased from 
+$98 billion to $158 billion during 2001-11, while 
+aggregate spending grew from $71 billion to $120 
+billion, aggregate income grew from $85 billion to $152 
+billion, and total assets grew from $387 billion to $773 
+billion. During the same period M-class consumption 
+increased from $43 billion to $98 billion, and wealth 
+from $208 billion to $523 billion. As a result not only did 
+the absolute size, consumption, and wealth of the M-
+class more than double during the period 2001-11, but 
+90 percent of the increase in national consumption and 
+80 percent of the increase in wealth in the country 
+could be accounted for by changes in this class. Figures 
+2-4 provides further details on changes in the size and 
+consumption of each class. In the next sections we 
+focus on the M-class, and examine in some detail how 
+this class consisting of 15 million households 
+representing about 84 million individuals, consume $98 
+billion of goods and services, earn their income, and 
+invest their $523 billion worth of assets. 
+Note that the impact of increased income and wealth 
+resulted in changes in consumption and lifestyle not 
+just for the M-class, but also for other economic classes. 
+Figures 5-7 show increases in ownership of selected 
+durables by DPCC$ decile. Ownership of all three 
+durables increased among all consumption deciles, 
+reflecting a higher and more comfortable standard of 
+living. Percent of households owning a television 
+increased from 8% to 24% among the bottom 10 
+percent (lowest daily per capita consumption decile), 
+and from 26% to 51% among the fifth decile. Similarly 
+percent of fifth decile households owning a fridge 
+increased from 9% to 29%, and percent owning a 
+motorcycle increased from 4% to 18%. Figures 8-10  
+show changes in quantities consumed of selected food 
+items during 2001-11. Note that consumption of milk 
+and chicken increased across all deciles, and 
+consumption of wheat decreased across all deciles. The 
+increase in milk and chicken consumption and decrease 
+in wheat consumption both reflect a higher standard of 
+living associated with switching from cheaper source of 
+nutrition to more expensive (and tastier) sources of 
+nutrition. The growth in consumption during this 
+decade (2001-11) as evidenced by household survey 
+data is corroborated by other indicators such as 
+international remittances and vehicle sales. Annual 
+remittances increased nine-fold during this period (from 
+$1b to $9 billion), annual car sales increased ten-fold 
+and motorcycle sales eight-fold17.  
+The Urban M-Class 
+In 2010-11 the M-class consisted of 15 million 
+households, of which 6.4 million (43%) were located in 
+urban areas. The urban M-class is responsible for about 
+half of total M-class consumption and M-class assets 
+(Figures 11, 12). Urban lifestyles differ significantly in 
+several aspects from rural lifestyles, and thus the two 
+sub-classes are discussed separately, with this section 
+focusing on the urban M-class. The urban M-class is 
+responsible for about 48% of total M-class consumption 
+and 51% of total M-class assets. 
+The chief earner of a typical urban M-class household is 
+a male aged about 42 years, with about eight years of 
+schooling, a family size of 5.7, including 2.1 children 
+under 18, 3.3 adults, and 0.3 individuals over 60. The 
+majority (65%) of households consist of nuclear 
+families, while 15% are joint families, and 20% are 
+extended families.18 The typical household consists of 
+2.2 married individuals, and 1.6 earners. About 32 
+percent of households have at least one individual with 
+some college education19. Over 75% own the house in 
+which they live. The typical house has 2.7 rooms; 56% 
+have piped tap-water, 62% have a flush toilet, 66% have 
+a cement (RCC) roof, 97% have electricity and 87% use 
+natural gas for cooking. 
+Urban M-class households spend about 39% of their 
+budget on essential foods20, 12% on other foods21, 9% 
+on utilities, 7% on transport, another 9% on rent  and 
+wages, 10% on apparel and personal goods, 4% on 
+education, 3% on health, and the remaining 5% on 
+festivals (includes weddings, funerals) and durables. 
+Note that by virtue of high levels of house ownership, a 
+significant amount is saved on rents which amounts to a 
+cash expense of only 4% of budget compared to the 
+actual imputed rent value of 27%.  
+The typical urban M-class household obtains 65% of 
+income from salary of the chief earner, and another \n\n===== PAGE 8 =====\nP A G E  7  
+J A W A I D  A B D U L  G H A N I  
+18% from a second earner in the household or a second 
+job. Hence earnings from employment are the most 
+significant source of income representing 84% of 
+household income. The remaining income is obtained 
+from remittances (6%), returns from investment and 
+other sources (5%), and from sale of durables and gifts 
+(5%). The majority (77%) of the urban M-class earn their 
+living as professionals and managers (21%), white collar 
+workers including salesmen (32%) and skilled workers 
+(24%). 
+The typical urban M-class household has assets worth 
+$42 thousand (in 2005$PPP), which is over seven times 
+annual cash expenditures of $5800. This provides a 
+relatively high degree of security regarding “lifetime 
+wealth”, and thus the confidence to spend on human 
+and physical assets and positional goods as was 
+discussed earlier. The average value of owned residence 
+is $24,000 representing 57% of total assets, with 
+another $8500 worth of durables and $6400 in savings, 
+and the remaining $2500 in other property (including 
+agricultural land and animals). Widely owned durables 
+include electric fans (97%), mobile phones (94%), 
+television (87%), washing machine (78%), refrigerator 
+(72%), and a sewing machine (67%). A growing number 
+also own a motorcycle (43%), and a few own a personal 
+computer (18%), an air-conditioner (11%), and a car 
+(7%). Figures 13-18 highlight key differences between 
+the urban and rural M-class in terms of expense, 
+income, occupation, asset, and durable profiles.  
+The Rural M-class 
+The rural M-class consists of some 8.6 million 
+households. Household characteristics are generally 
+similar to the urban M-class, other than in terms of 
+education and house amenities. Rural households are 
+generally a little smaller (5.5 vs. 5.7 members), with 
+more children and older parents but fewer adults (3 vs. 
+3.3), fewer earners (1.4 vs. 1.6), and more likely to be a 
+joint or extended family (40% vs. 35%). Education levels 
+of the chief earner are lower (5.4 vs. 8.6 years of 
+schooling) and households with an individual having 
+college education is less common (12% vs. 32%). House 
+ownership is higher (93% vs. 75%), houses are smaller 
+(2.5 vs. 2.7 rooms), and amenities considerably fewer 
+with only 18% (vs. 56%) having piped tap -water, 3% (vs. 
+62%) with a flush toilet, 18% (vs. 66%) have a cement 
+(RCC) roof, and 14% (vs. 87%) having natural gas 
+available for cooking.  
+The rural M-class, compared with their urban 
+counterparts, spend about the same amount on 
+essential foods. However, significantly less is spent on 
+milk (5% vs. 11%) due to the availability of milk from 
+owned animals, while more on sugar and oil (13% vs. 
+9%). Expenditures are lower for fuel, rent and transport 
+(22% versus 26%), and education (3% versus 5%), but 
+higher on festivals, health and durables (11% versus 
+7%). The lower expenditures on rent (1% vs. 3.9%) can 
+be explained by lower property prices and rentals in 
+rural areas. The higher expenditures on health (4.4% vs. 
+2.5%) may arise from the lack of medical facilities in 
+rural areas, and the greater expense associated with 
+obtaining health care for households located away from 
+cities. The lower utility expense (7.6% vs. 8.7%) may 
+arise from fewer electric appliances, smaller houses, 
+and a less energy intensive lifestyle, while the lower 
+transport costs (7.7% vs. 8.1%) may be explained by the 
+shorter commuting distances in rural areas. 
+There are significant differences in the sources of 
+income between the rural and urban M-class. Rural 
+household income from employment is considerably 
+less (48% vs. 84%), while non-monthly income is much 
+higher (25% vs. 3%) reflecting income from seasonal 
+agricultural produce. Remittances are also higher (14% 
+vs. 6%), as also are transient income from loans and 
+sale of durable goods (9% vs. 5%). The chief earner of 
+rural M-class households is much less likely to have a 
+white collar job (24% vs 53%), more likely to be a skilled 
+(agricultural) worker (45% vs. 24%) and more likely to 
+be sending remittances while working away from home 
+(9% vs. 4%). 
+Rural M-class households own fewer assets than their 
+urban counterparts ($30 vs. $42 thousand). The asset 
+profile also somewhat differs, with rural households 
+owning on the average more agricultural land (9% vs. 
+3% of total assets) and animals (13% vs. 1%), but less in 
+terms of durables (9% vs. 21%) and savings (11% vs. 
+15%). Figure 19 shows ownership of durables for urban 
+and rural M-class households. For most durables other 
+than bicycles and tractors, rural ownership is about a 
+third less than in urban areas. Ownership of televisions 
+is 53% (vs. 87%), refrigerators 39% (vs. 72%), washing 
+machines 42% (vs. 78%) and motorcycles 29% (vs. 43%). 
+The Lower and Upper M-Class 
+The M-class is defined as households with daily per 
+capita consumption ranging from $2 to $10. As \n\n===== PAGE 9 =====\nP A G E  8  
+ 
+ 
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+discussed earlier the M-class is further divided into a 
+lower M-class (LMC) and an upper M-class (UMC), 
+defined as households with $2-$4 and $4-$10 
+respectively. This section discusses how household 
+characteristics, consumption patterns, income streams, 
+and wealth profile changes as households move from 
+the lower class (LC) into the LMC, and to the UMC. 
+The UMC consists of 3.2 million households (20% of the 
+M-class), while the remaining 11.8 million belong to the 
+LMC. UMC spending is over 50 percent higher than that 
+of LMC, while incomes are 78 percent higher. Total 
+assets of UMC are about ten times annual cash 
+expenditures, thus providing a cushion against 
+economic shocks, and the confidence to invest in 
+physical and human assets. The difference in absolute 
+value of assets of the UMC and LMC ($69k vs. $25.7k), 
+and also their asset to expenditure ratios (10 vs. 5.8) is 
+indicative of the relative vulnerability of these two 
+classes, and results in differences in household 
+characteristics and in spending patterns. 
+UMC households are smaller in terms of number of 
+members than that of LMC households (4.6 vs. 5.9), 
+with fewer children under eighteen (1.4 vs. 2.3), 
+somewhat fewer adults (2.9 vs. 3.2), and more likely to 
+be a nuclear family (67% vs. 61%). The fewer household 
+members reflects the decreased need for sharing 
+housing costs by having joint and extended families 
+living together, as is the case in the LC and LMC. Houses 
+are larger in terms of number of rooms (3.1 vs. 2.4), and 
+more comfortable in the sense of amenities and 
+durables. The chief earner is more educated (9 vs. 6 
+years of schooling) and UMC households are more likely 
+to have someone with college education (41% vs. 15%).  
+Figure 20 shows how durable ownership changes as 
+DPCC$ increases. As households cross the $2 threshold 
+the percent owning a television increases to over 50%. 
+As households approach $3 the majority also own a 
+washing machine and fridge. When household cross $4 
+they purchase a motorcycle.  
+Figures 21-23 shows how expenditures on different 
+goods as a percentage of total cash expenditures 
+changes as DPCC$ increases. The graphs, generally 
+referred to as Engel curves, are downward sloping for 
+essential goods, and upward sloping for less essential 
+goods. The share of budget on essential foods 
+decreases from 53% for UC, to 43% for the LMC and 
+32% for the UMC. As households move from LMC to 
+UMC, they re-allocate their budget by reducing the 
+budget share on essential foods and apparel (13% 
+reduction) and increasing the budget share of less 
+essential foods (2% increase), fuel, transport, rent and 
+services (+6%), education (+2%) and festivals, medical 
+and durables (+3%). The greater spending on fuel and 
+transport may result from a more comfortable lifestyle 
+with a larger number of durables including appliances 
+and vehicles, together with spending on household 
+services including communication and servants. Finally 
+the greater spending on education, health, festivals, 
+and durables is consistent with the notion that as 
+income increases the propensity to spend on human 
+and physical assets as well as on positional goods 
+particularly on festivals increases. 
+Within the UMC, there are distinct differences between 
+urban and rural households, as was discussed in the 
+previous section. Rural households have generally 
+fewer amenities, own fewer durables, and spend less 
+on rent, utilities, and transport. Education levels are 
+lower and rural M-class households rely more on non-
+monthly agricultural income streams rather than on 
+monthly income from regular employment.  
+It is useful to consider the urban UMC as a distinct class, 
+with an income stream and assets sufficient for 
+adopting a comfortable lifestyle and for investing in 
+long term human and physical assets. The urban UMC 
+consists of about 2 million households. The typical 
+household obtains 79% of total income from a salaried 
+job, another 9% from remittances, and 4% from returns 
+on investments. Household size is relatively small (4.8 
+individuals) consisting of 3.3 adults and 1.5 children, 
+with 70% living as  nuclear families, and the remaining 
+30% as joint or extended families. The chief earner on 
+the average has about 11 years of schooling. About 34% 
+are professionals, 33% have other white collar jobs 
+(including sales), and 15% are skilled workers. Over 50% 
+percent of urban UMC households have at least one 
+individual with some college education. Over 75% live in 
+their house, with an average value of $42 thousand. 
+Most own a refrigerator (88%), a washing machine 
+(87%), a motor cycle (58%), a personal computer (36%), 
+an air conditioner (27%), and a car (18%). The urban 
+UMC household spends only 31% on essential foods, 
+leaving enough to spend 14% on non-essential foods, 
+7% on education, 6% on health and festivals, and 30% 
+on rent, utilities and services. It is this urban UMC which 
+perhaps comes closest to the M-class image of \n\n===== PAGE 10 =====\nP A G E  9  
+J A W A I D  A B D U L  G H A N I  
+households with high levels of permanent income 
+based on secure jobs, making them less vulnerable to 
+economic shocks, and allowing them to invest in health 
+and education and in physical assets. 
+Discussion 
+During the last decade (2001-2011) both population 
+and real per capita consumption grew by about 33 
+percent each, resulting in doubling the size of the 
+middle class (M-class) to 15 million households. The 
+biggest shifts among the various economic classes 
+occurred as a result of the growth of the LMC (from 5.6 
+to 11.8m households), the drop in the lower class (from 
+14 to 12.2 m), and an equivalent increase in the UMC 
+(from 1.3 to 3.2m). The growth of the LMC (by 6.2m) 
+together with the small growth in the upper class 
+(0.3m), thus accounted for almost the entire increase in 
+the national population (6.6m), while the increase in 
+the UMC was almost exactly offset by an equivalent 
+decrease in the lower class (both 1.9m).  
+It is expected that the next decade will witness further 
+growth in the M-class and another major shift among 
+economic classes, but this time due to the growth in the 
+UMC rather than in the LMC. If real per capita 
+consumption continues to grow as in the past decade, 
+households will continue to shift from the LC to the 
+LMC, but even greater numbers will move from the 
+LMC to the UMC. During the last decade 62% of the $60 
+billion growth in national consumption was accounted 
+for by the increase in the LMC, and another 28% due to 
+the UMC. In the next decade the percentages may 
+reverse, with consumption growth being driven by the 
+UMC rather than by the LMC. The growth in the UMC 
+results in greater consumption growth than would 
+result from an equivalent growth in the LMC. An 
+increase in UMC by one million households results in 
+additional consumption of about $9.3 billion, while the 
+equivalent increase in LMC would result in $5.8 billion. 
+Of interest to policy makers and businessmen, would be 
+the changing patterns of consumption as a significant 
+UMC emerges in the country. One difference in 
+consumption patterns would be a further rise in 
+expenditures on non-essential “positional” goods, such 
+as durables, festivals, and education, often used to 
+attain a higher standard of living, but also used to signal 
+one’s position in the social ladder. The UMC has 
+available 69% of the household budget to spend on 
+items other than essential foods, compared to about 
+57% for the LMC, and only 47% for the LC.  As 
+households move up the economic ladder, the number 
+of durables owned increases. The typical LC household 
+owns a mobile, an electric fan and a television. The 
+move to LMC is signaled by the purchase of a washing 
+machine and a refrigerator, while a motorcycle signals 
+that the household belongs to the UMC. Finally 
+ownership of a car and air conditioner characterize 
+upper class households.  
+Consumption choices are driven not just by absolute 
+income, but also by certainty of future income streams. 
+The urban UMC derives 80% of income from a relatively 
+steady monthly income stream, compared with the 
+rural UMC which derives only 48% from steady monthly 
+incomes. It is thus the urban UMC which has the 
+lifestyle and consumption patterns more typical of the 
+global M-class22. It is expected that Pakistan’s future M-
+class22 will more closely resemble today’s urban UMC, 
+as rural UMC households adopt consumption patterns 
+similar to their urban counterparts, and as the UMC 
+becomes a greater percent of the M-class.  
+The conclusions which can be drawn from this study 
+include broad generalizations about changes in 
+economic classes over the last decade, and details of 
+consumption patterns, income streams, and wealth 
+profiles of different classes. However many questions 
+remain unanswered. These include the impact on 
+consumption behavior as households of various 
+economic classes face higher energy costs, as exchange 
+rates fluctuate and the resulting impact on prices of 
+various items. While it is difficult to predict the future, 
+careful analysis of micro household data can be used to 
+identify the impact of past “economic shocks” on 
+consumption behavior of various economic classes. 
+Finally it would be valuable to develop models linking 
+macro-economic growth to impact on specific economic 
+classes, so that better estimates can be made of the size 
+of the M-class in the next decade. But whatever the 
+answers to these more detailed questions, it is certain 
+that Pakistan’s M-class has finally emerged, and that in 
+the decades to come it will play a greater role as the 
+center of global consumption inevitably shifts from 
+developed nations to those still developing and from 
+aging nations to those with young populations. 
+The author gratefully acknowledges the superb research support provided by Mariam Vadria, and thanks Fahad Siddique 
+for his help in meticulously preparing and mining the data.  \n\n===== PAGE 11 =====\nP A G E  1 0  
+ 
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 1: Households (%) by DPCC$* 
+Source: Analysis of PSLM 2001-02 and 2010-11 data 
+Figure 2: C-Class Households (%): 2001-11 
+Source: Analysis of PSLM 2001-02 and 2010-11 data 
+*Daily Per Capita Consumption in 2005 Purchasing Power Parity $ \n\n===== PAGE 12 =====\nP A G E  1 1  
+ 
+J A W A I D  A B D U L  G H A N I  
+Figure 3: Aggregate Consumption by C-Class ($b): 2001-2011 
+Source: Analysis of PSLM 2001-02 and 2010-11 data 
+Figure 4: Aggregate Assets by C-Class ($b): 2001-2011 
+Source: Analysis of PSLM 2001-02 and 2010-11 data \n\n===== PAGE 13 =====\nP A G E  1 2  
+ 
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+Figure 5: TV Ownership by DPCC$ Decile 
+Figure 6: Fridge Ownership by DPCC$ Decile 
+Source: Analysis of PSLM 2010-11 Data 
+Source: Analysis of PSLM 2001-02 and 2010-11 data \n\n===== PAGE 14 =====\nP A G E  1 3  
+J A W A I D  A B D U L  G H A N I  
+  Figure 7: Motorcycle Ownership by DPCC$ Decile 
+Source: Analysis of PSLM 2001-02 and 2010-11 Data 
+Figure 8: Milk Consumed by DPCC$ Decile 
+Source: Analysis of PSLM 2001-02 and 2010-11 Data \n\n===== PAGE 15 =====\nP A G E  1 4  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+Figure 9: Chicken Consumed by DPCC$ Decile 
+Figure 10: Wheat Consumed by DPCC$ Decile 
+Source: Analysis of PSLM 2001-02 and  2010-11 Data 
+Source: Analysis of PSLM 2001-02 and 2010-11 Data \n\n===== PAGE 16 =====\nP A G E  1 5  
+J A W A I D  A B D U L  G H A N I  
+ 
+Figure 11: Households (%) by C-Class: Rural-Urban  
+Source: Analysis of PSLM 2010-11 data 
+Figure 12: Aggregate Consumption by C-Class ($b): Rural-Urban 
+Source: Analysis of PSLM 2010-11 data \n\n===== PAGE 17 =====\nP A G E  1 6  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+ 
+Figure 13: Aggregate Assets by C-Class ($b): Rural-Urban 
+Source: Analysis of PSLM 2010-11 Data 
+Figure 14: M-Class Food Expense Profile: Rural-Urban 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 18 =====\nP A G E  1 7  
+J A W A I D  A B D U L  G H A N I  
+   Figure 15: M-Class Non-Food Expense Profile: Rural-Urban 
+Source: Analysis of PSLM 2010-11 Data 
+Figure 16: M-Class Income Profile: Rural-Urban 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 19 =====\nP A G E  1 8  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+Figure 13: Aggregate Assets by C-Class ($b): Rural-Urban 
+Source: Analysis of PSLM 2010-11 Data 
+Figure 18: M-Class Asset Profile: Rural-Urban 
+Source: Analysis of PSLM 2010-11 Data 
+\n\n===== PAGE 20 =====\nP A G E  1 9  
+J A W A I D  A B D U L  G H A N I  
+  
+ 
+Source: Analysis of PSLM 2010-11 Data 
+Source: Analysis of PSLM 2010-11 Data 
+Figure 19: M-Class Durable Ownership: Rural-Urban 
+Figure 20: M-Class Durable Ownership by DPCC$ 
+\n\n===== PAGE 21 =====\nP A G E  2 0  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+Source: Analysis of PSLM 2010-11 Data 
+Source: Analysis of PSLM 2010-11 Data 
+Figure 21: Essential Foods vs. All Other Expenditures by DPCC$ 
+Figure 22: Food Expense (%) by C-Class 
+\n\n===== PAGE 22 =====\nP A G E  2 1  
+J A W A I D  A B D U L  G H A N I  
+   
+Source: Analysis of PSLM 2010-11 Data 
+Figure 20: M-Class Durable Ownership by DPCC$ 
+Figure 23: Non-Food Expense (%) by C-Class 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 23 =====\nP A G E  2 2  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+ 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+Daily PC Consump. 2.74 3.56 2.32 1.49 3.34 15.63 2.74 5.54 3.66 3.09 2.83 5.67 2.69 5.35 
+Consumption 5,720 7,061 5,019 3,996 6,545 23,109 5,803 9,296 7,274 6,004 6,166 9,933 5,578 8,380 
+Cash Exp 4,344 5,616 3,678 3,096 4,957 16,449 4,426 6,920 5,812 4,322 5,088 7,548 4,018 6,019 
+Income 5,478 6,836 4,768 3,547 6,441 23,776 5,524 9,835 7,114 5,942 5,928 9,959 5,275 9,657 
+Assets 27,654 41,059 20,647 11,031 34,892 216,888 25,699 68,942 41,779 29,783 28,329 74,047 24,075 61,616 
+Aggreg. ($b)               
+Consumption 158.3 67.1 91.2 48.7 98.0 11.5 68.4 29.6 46.4 51.6 27.8 18.6 40.7 11.0 
+Cash Exp 120.2 53.4 66.8 37.7 74.2 8.2 52.2 22.0 37.1 37.2 22.9 14.2 29.3 7.9 
+Income 151.6 64.9 86.6 43.2 96.5 11.9 65.2 31.3 45.4 51.1 26.7 18.7 38.5 12.6 
+Assets 765.1 390.0 375.1 134.5 522.6 108.1 303.1 219.5 266.5 256.1 127.5 139.0 175.6 80.6 
+ 
+TABLE 1: Household Expenditure, Income, and Assets (in 2005 PPP $) 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 24 =====\nP A G E  2 3  
+J A W A I D  A B D U L  G H A N I  
+   
+ 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+No. HH (m) 27.67 9.50 18.17 12.19 14.98 0.50 11.79 3.18 6.38 8.60 4.50 1.88 7.29 1.31 
+Indivs/ HH 6.40 6.20 6.51 7.46 5.61 4.26 5.88 4.62 5.70 5.54 6.07 4.81 5.76 4.35 
+No. Married 2.35 2.30 2.37 2.49 2.25 1.98 2.31 2.02 2.23 2.26 2.32 2.04 2.31 2.00 
+No. Earners 1.55 1.65 1.49 1.67 1.46 1.30 1.50 1.30 1.59 1.35 1.69 1.36 1.38 1.22 
+Age 1-5 0.97 0.82 1.05 1.35 0.68 0.32 0.75 0.40 0.64 0.70 0.73 0.42 0.76 0.38 
+Age 6-17 1.95 1.74 2.07 2.61 1.46 0.94 1.59 0.96 1.42 1.49 1.57 1.05 1.60 0.83 
+Age 18-60 3.14 3.35 3.04 3.19 3.13 2.62 3.19 2.89 3.35 2.96 3.50 3.01 3.01 2.72 
+Age 61+ 0.33 0.29 0.36 0.32 0.35 0.38 0.34 0.36 0.29 0.39 0.27 0.33 0.38 0.42 
+Age_CE 41.07 41.06 41.08 39.25 42.40 45.91 41.87 44.35 41.68 42.93 40.93 43.50 42.46 45.58 
+Edu_Max (years) 7.90 9.99 6.80 6.13 9.14 13.60 8.62 11.07 10.87 7.86 10.24 12.40 7.63 9.16 
+Edu_Max_Male 7.09 8.96 6.11 5.51 8.20 12.39 7.71 10.01 9.83 6.98 9.19 11.38 6.79 8.03 
+Edu_Max_Female 4.99 7.62 3.62 3.27 6.20 10.77 5.59 8.49 8.48 4.52 7.78 10.15 4.23 6.10 
+Edu_CE 5.53 7.63 4.43 3.72 6.78 11.96 6.13 9.20 8.59 5.44 7.67 10.78 5.17 6.93 
+College_Edu (%) 14.2% 26.5% 7.8% 3.7% 20.9% 67.9% 15.4% 41.0% 32.2% 12.4% 23.6% 53.0% 10.4% 23.9% 
+Family Structure               
+Nuclear_Family 61.0% 63.8% 59.6% 59.3% 62.1% 70.1% 60.7% 67.2% 65.1% 59.9% 63.1% 69.8% 59.2% 63.4% 
+Joint_Family 16.8% 15.8% 17.4% 17.6% 16.2% 16.7% 16.4% 15.6% 15.3% 16.9% 15.8% 14.3% 16.8% 17.5% 
+Extended_Family 22.2% 20.5% 23.0% 23.1% 21.7% 13.2% 22.9% 17.2% 19.6% 23.2% 21.1% 15.9% 24.0% 19.1% 
+ 
+Source: Analysis of PSLM 2010-11 Data 
+TABLE 223: Household Characteristics  \n\n===== PAGE 25 =====\nP A G E  2 4  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+ 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+Own House 85.2% 74.1% 91.1% 85.0% 85.6% 82.4% 86.1% 83.5% 75.0% 93.4% 74.4% 76.3% 93.4% 93.8% 
+No. Rooms 2.34 2.51 2.25 1.98 2.58 4.01 2.44 3.09 2.66 2.52 2.46 3.14 2.43 3.03 
+Brick Wall 72.8% 93.7% 61.9% 59.8% 82.6% 95.8% 79.4% 94.3% 96.5% 72.3% 95.4% 99.1% 69.6% 87.5% 
+RCC Roof 27.9% 57.3% 12.5% 12.6% 38.2% 90.0% 32.8% 57.9% 66.0% 17.5% 59.5% 81.6% 16.4% 24.0% 
+Tapwater 27.5% 51.5% 14.9% 18.3% 34.0% 56.2% 31.1% 44.5% 56.0% 17.6% 54.5% 59.5% 16.7% 23.0% 
+Flush Toilet 21.5% 57.0% 2.9% 10.8% 28.5% 72.2% 24.0% 45.1% 62.3% 3.4% 57.8% 73.2% 3.2% 4.6% 
+Electricity 91.2% 97.3% 88.0% 87.4% 94.1% 95.4% 93.6% 96.3% 97.3% 91.8% 97.8% 96.0% 90.9% 96.7% 
+Gas 34.7% 80.5% 10.7% 19.7% 45.2% 84.8% 40.5% 62.7% 86.5% 14.6% 84.7% 90.7% 13.2% 22.5% 
+Source: Analysis of PSLM 2010-11 Data 
+TABLE 3: Household Facilities 
+TABLE 424: Chief Earner Occupation Profile 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+Professionals 6.0% 10.4% 3.7% 1.7% 8.5% 36.4% 5.9% 17.8% 12.0% 5.8% 7.6% 22.4% 4.9% 11.2% 
+Assoc_Professionals 4.7% 7.2% 3.4% 2.4% 6.4% 10.4% 5.6% 9.5% 8.9% 4.5% 7.8% 11.5% 4.2% 6.6% 
+Clerks_Sales 18.4% 29.0% 12.9% 14.5% 21.5% 20.7% 20.5% 25.3% 32.2% 13.6% 31.8% 33.1% 13.5% 14.0% 
+Skilled_Workers 35.7% 25.2% 41.2% 36.3% 36.0% 13.7% 38.5% 26.6% 23.6% 45.2% 27.1% 15.3% 45.6% 42.7% 
+Unskilled_Workers 26.7% 22.0% 29.2% 39.1% 17.4% 2.9% 20.2% 7.0% 16.3% 18.1% 20.4% 6.7% 20.0% 7.5% 
+Remittance_HH 5.8% 3.5% 7.0% 4.2% 7.1% 7.9% 6.6% 8.9% 4.1% 9.3% 2.8% 7.1% 8.9% 11.5% 
+None 2.7% 2.8% 2.6% 1.8% 3.2% 7.9% 2.7% 4.9% 2.9% 3.4% 2.5% 3.8% 2.9% 6.5% 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 26 =====\nP A G E  2 5  
+J A W A I D  A B D U L  G H A N I  
+   
+TABLE 525: Percent of Household Consumption by Major Expense Categories 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+C1_Grain 10.3% 9.5% 10.6% 13.4% 7.9% 2.8% 8.7% 5.2% 8.1% 7.8% 9.2% 5.5% 8.4% 4.7% 
+C2_Sugar_Oil 13.1% 9.6% 14.9% 15.7% 11.3% 4.2% 12.2% 7.9% 8.7% 13.2% 9.6% 6.5% 13.8% 9.7% 
+C3_Veg_Pulse 10.6% 8.6% 11.7% 12.1% 9.7% 3.8% 10.3% 7.1% 8.0% 10.9% 8.8% 6.3% 11.3% 8.3% 
+C4_Tea_Tob 3.2% 2.4% 3.6% 3.6% 2.9% 1.5% 3.1% 2.2% 2.2% 3.4% 2.4% 1.7% 3.5% 2.9% 
+C5_Milk 8.3% 11.7% 6.6% 8.0% 8.6% 7.5% 8.5% 9.1% 12.0% 6.1% 12.3% 11.3% 6.1% 6.0% 
+C6_Meat 5.2% 5.6% 5.0% 4.4% 5.9% 5.4% 5.8% 6.3% 6.2% 5.7% 5.9% 6.8% 5.7% 5.7% 
+C7_Readyfood 4.8% 5.3% 4.6% 3.9% 5.5% 8.0% 5.2% 6.8% 5.7% 5.4% 5.3% 6.9% 5.1% 6.8% 
+C8_Fuel 7.6% 8.7% 7.0% 7.0% 8.1% 7.6% 7.9% 8.5% 8.7% 7.6% 8.6% 8.9% 7.5% 7.8% 
+C9_Transport 6.8% 7.3% 6.6% 5.4% 7.9% 10.6% 7.4% 9.7% 8.1% 7.7% 7.4% 9.7% 7.4% 9.6% 
+C10_Rent_Wages 7.2% 9.4% 6.1% 6.1% 7.9% 17.5% 7.2% 10.2% 9.5% 6.6% 8.8% 11.1% 6.3% 8.8% 
+C11_Apparel 6.4% 5.5% 6.9% 6.7% 6.2% 4.5% 6.5% 5.5% 5.4% 6.9% 5.5% 5.1% 7.0% 6.1% 
+C12_Personal_Care 5.0% 4.7% 5.2% 5.2% 4.8% 4.2% 4.9% 4.5% 4.6% 5.0% 4.7% 4.4% 5.1% 4.6% 
+C13_Edu 2.7% 4.0% 2.1% 1.7% 3.4% 7.8% 3.0% 4.9% 4.4% 2.6% 3.8% 5.9% 2.5% 3.4% 
+C14_Med 3.5% 2.5% 4.1% 3.5% 3.6% 2.4% 3.7% 3.3% 2.5% 4.4% 2.6% 2.2% 4.3% 4.8% 
+C15_Festivals_Recr 3.2% 3.5% 3.0% 2.2% 3.8% 6.5% 3.4% 5.5% 3.9% 3.8% 3.3% 5.4% 3.5% 5.6% 
+C16_Durables 1.9% 1.7% 2.1% 1.1% 2.5% 5.5% 2.3% 3.4% 1.9% 2.9% 1.8% 2.3% 2.6% 5.0% 
+Essential Foods 45.5% 41.8% 47.4% 52.9% 40.3% 19.8% 42.7% 31.5% 39.0% 41.3% 42.2% 31.3% 43.0% 31.7% 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 27 =====\nP A G E  2 6  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+TABLE 626: Percent of Household Consumption by Detailed Expense Categories 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+C1a_Grain 10.3% 9.5% 10.6% 13.4% 7.9% 2.8% 8.7% 5.2% 8.1% 7.8% 9.2% 5.5% 8.4% 4.7% 
+C2a_Sugar 6.2% 4.1% 7.2% 7.5% 5.3% 2.0% 5.7% 3.6% 3.7% 6.4% 4.1% 2.8% 6.7% 4.8% 
+C2b_Oil 6.9% 5.4% 7.7% 8.3% 6.0% 2.2% 6.4% 4.2% 5.0% 6.7% 5.5% 3.7% 7.0% 5.0% 
+C3a_Pulse 1.8% 1.5% 2.0% 2.0% 1.7% 0.6% 1.8% 1.2% 1.4% 1.9% 1.6% 1.1% 2.0% 1.4% 
+C3b_Spice 2.6% 2.2% 2.7% 2.8% 2.4% 1.1% 2.5% 1.8% 2.1% 2.6% 2.3% 1.7% 2.7% 2.0% 
+C3c_Vegetables 6.2% 4.8% 7.0% 7.2% 5.6% 2.1% 6.0% 4.1% 4.5% 6.4% 4.9% 3.5% 6.7% 4.9% 
+C4a_Tobacco 1.6% 1.2% 1.9% 1.8% 1.5% 0.9% 1.6% 1.2% 1.0% 1.8% 1.1% 0.8% 1.9% 1.7% 
+C4b_Tea 1.6% 1.2% 1.7% 1.8% 1.4% 0.6% 1.5% 1.0% 1.1% 1.6% 1.2% 0.9% 1.6% 1.2% 
+C5_Milk 8.3% 11.7% 6.6% 8.0% 8.6% 7.5% 8.5% 9.1% 12.0% 6.1% 12.3% 11.3% 6.1% 6.0% 
+C6_Meat 5.2% 5.6% 5.0% 4.4% 5.9% 5.4% 5.8% 6.3% 6.2% 5.7% 5.9% 6.8% 5.7% 5.7% 
+C7a_Beverages 0.7% 0.8% 0.6% 0.5% 0.8% 1.3% 0.8% 1.0% 0.9% 0.8% 0.8% 1.0% 0.7% 1.0% 
+C7b_Fruits 2.0% 2.0% 1.9% 1.5% 2.3% 2.2% 2.2% 2.6% 2.2% 2.4% 2.1% 2.5% 2.3% 2.8% 
+C7c_Readymade_Food 1.0% 1.3% 0.8% 0.7% 1.1% 3.1% 0.9% 1.8% 1.3% 1.0% 1.1% 1.9% 0.9% 1.7% 
+C7d_Fried_Foods 0.6% 0.9% 0.5% 0.5% 0.8% 1.0% 0.7% 1.0% 1.0% 0.6% 1.0% 1.2% 0.6% 0.7% 
+C7e_Packaged_Foods 0.6% 0.3% 0.7% 0.7% 0.5% 0.3% 0.5% 0.4% 0.3% 0.7% 0.3% 0.3% 0.7% 0.5% 
+C8_Fuel 7.6% 8.7% 7.0% 7.0% 8.1% 7.6% 7.9% 8.5% 8.7% 7.6% 8.6% 8.9% 7.5% 7.8% 
+C9_Transport 6.8% 7.3% 6.6% 5.4% 7.9% 10.6% 7.4% 9.7% 8.1% 7.7% 7.4% 9.7% 7.4% 9.6% 
+C10a_Rent (cash) 1.9% 4.0% 0.8% 1.3% 2.3% 6.4% 2.0% 3.1% 3.9% 1.0% 3.9% 4.1% 0.9% 1.7% 
+C10b_Services 5.1% 5.3% 5.1% 4.7% 5.3% 9.9% 5.0% 6.3% 5.4% 5.2% 4.9% 6.7% 5.1% 5.8% 
+C10c_Taxes 0.2% 0.1% 0.3% 0.1% 0.3% 1.2% 0.2% 0.7% 0.2% 0.4% 0.1% 0.3% 0.2% 1.3% \n\n===== PAGE 28 =====\nP A G E  2 7  
+J A W A I D  A B D U L  G H A N I  
+   
+C11a_Clothing 5.1% 4.4% 5.5% 5.3% 5.0% 3.8% 5.2% 4.5% 4.4% 5.5% 4.5% 4.1% 5.7% 4.9% 
+C11b_Footwear 1.3% 1.0% 1.4% 1.3% 1.2% 0.7% 1.3% 1.0% 1.0% 1.3% 1.0% 0.9% 1.4% 1.1% 
+C12a_Personal_Goods 0.2% 0.2% 0.2% 0.2% 0.2% 0.3% 0.2% 0.2% 0.2% 0.2% 0.2% 0.2% 0.2% 0.2% 
+C12b_Personal_Care 2.1% 2.1% 2.2% 2.1% 2.2% 1.6% 2.2% 2.1% 2.1% 2.2% 2.2% 2.0% 2.2% 2.1% 
+C12c_Laundry 1.7% 1.5% 1.9% 1.9% 1.6% 0.9% 1.6% 1.3% 1.4% 1.7% 1.5% 1.2% 1.7% 1.5% 
+C12d_Personal_Service 1.0% 0.9% 1.0% 1.0% 0.9% 1.3% 0.9% 0.9% 0.9% 0.9% 0.9% 1.0% 0.9% 0.8% 
+C13_Education 2.7% 4.0% 2.1% 1.7% 3.4% 7.8% 3.0% 4.9% 4.4% 2.6% 3.8% 5.9% 2.5% 3.4% 
+C14_Medical 3.5% 2.5% 4.1% 3.5% 3.6% 2.4% 3.7% 3.3% 2.5% 4.4% 2.6% 2.2% 4.3% 4.8% 
+C15a_Recreation 0.4% 0.9% 0.2% 0.2% 0.6% 1.0% 0.5% 0.9% 1.0% 0.2% 1.0% 1.3% 0.2% 0.3% 
+C15b_Festivals 2.7% 2.5% 2.8% 1.9% 3.3% 5.5% 2.9% 4.6% 2.8% 3.6% 2.3% 4.1% 3.3% 5.3% 
+C16a_Furniture 0.1% 0.1% 0.1% 0.1% 0.2% 0.3% 0.1% 0.2% 0.1% 0.2% 0.1% 0.2% 0.2% 0.2% 
+C16b_Durables 1.3% 1.1% 1.3% 0.5% 1.7% 4.6% 1.5% 2.6% 1.3% 2.1% 1.1% 1.6% 1.7% 4.1% 
+C16c_HH_Textile 0.2% 0.2% 0.2% 0.1% 0.2% 0.2% 0.2% 0.2% 0.2% 0.2% 0.2% 0.2% 0.2% 0.2% 
+C16d_Chinaware 0.3% 0.3% 0.3% 0.3% 0.3% 0.3% 0.3% 0.3% 0.3% 0.3% 0.3% 0.2% 0.3% 0.3% 
+C16e_Kitchen_Utensils 0.1% 0.1% 0.1% 0.0% 0.1% 0.1% 0.1% 0.1% 0.1% 0.1% 0.1% 0.1% 0.1% 0.1% 
+ 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 
+Rent (Imputed) 17.6% 26.4% 13.0% 12.8% 19.6% 74.9% 17.1% 28.9% 26.8% 14.2% 22.9% 36.2% 13.5% 18.5% 
+Source: Analysis of PSLM 2010-11 Data 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC \n\n===== PAGE 29 =====\nP A G E  2 8  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+TABLE 7: Food (Quantity) Consumed per Month per Household 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+Frsh Milk (Ltr) 38.80 36.21 40.15 31.12 44.74 47.71 42.91 51.50 39.44 48.66 37.44 44.26 46.29 61.89 
+Packed Milk (Ltr) 0.99 1.64 0.65 0.58 1.10 8.00 0.91 1.79 1.55 0.76 1.22 2.36 0.72 0.98 
+Powd. Milk (Kg) 0.04 0.08 0.02 0.02 0.06 0.22 0.04 0.10 0.09 0.03 0.06 0.15 0.03 0.02 
+Beef (Kg) 1.33 1.45 1.27 0.98 1.59 1.88 1.56 1.72 1.58 1.61 1.55 1.63 1.56 1.83 
+Mutton (Kg) 0.34 0.51 0.26 0.08 0.49 2.32 0.34 1.05 0.57 0.44 0.33 1.14 0.35 0.92 
+Chicken (Kg) 1.68 2.10 1.46 1.06 2.09 4.27 1.92 2.73 2.38 1.88 2.13 2.97 1.79 2.38 
+Fruits (Kg) 10.53 12.04 9.74 6.92 13.12 21.12 12.15 16.73 13.46 12.87 11.90 17.22 12.30 16.04 
+Vegetables (Kg) 24.45 23.38 25.01 23.63 25.16 23.57 25.59 23.56 23.47 26.41 23.82 22.63 26.68 24.88 
+Sugar (Kg) 8.58 7.39 9.21 8.72 8.54 6.53 8.78 7.65 7.36 9.43 7.59 6.79 9.52 8.89 
+Beverages (Ltr) 0.20 0.52 0.02 0.01 0.11 7.07 0.05 0.34 0.22 0.04 0.08 0.55 0.03 0.06 
+Wheat (Kg) 50.95 42.75 55.23 56.06 47.54 28.66 49.76 39.29 40.44 52.80 43.28 33.62 53.77 47.43 
+Rice (Kg) 6.39 5.98 6.60 6.57 6.26 5.98 6.46 5.51 5.80 6.60 5.99 5.33 6.75 5.77 
+Daal (Kg) 2.53 2.36 2.61 2.31 2.70 2.41 2.60 3.09 2.37 2.95 2.43 2.23 2.70 4.32 
+Ghee (Kg) 4.87 3.80 5.43 5.24 4.67 2.02 4.97 3.57 3.58 5.48 3.93 2.72 5.60 4.78 
+Oil (Ltr) 1.11 2.18 0.55 0.52 1.49 4.18 1.25 2.37 2.44 0.79 2.16 3.11 0.69 1.30 
+Tea (Kg) 0.45 0.44 0.45 0.43 0.46 0.50 0.46 0.45 0.45 0.47 0.45 0.45 0.47 0.45 
+Cigarettes 112.49 90.54 123.97 115.57 110.76 84.93 115.63 92.69 87.90 127.70 94.31 72.54 128.80 121.62 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 30 =====\nP A G E  2 9  
+J A W A I D  A B D U L  G H A N I  
+   
+TABLE 827: Household Income Profile 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+I1_Salary_CE 48.8% 65.5% 40.1% 50.1% 47.5% 57.5% 46.6% 50.7% 65.4% 34.2% 65.2% 66.0% 35.2% 28.7% 
+I2_Salary_Other 17.2% 18.8% 16.4% 19.5% 15.5% 12.2% 16.6% 11.7% 18.2% 13.6% 20.4% 12.8% 14.2% 10.1% 
+I3_Remittances 8.8% 5.3% 10.6% 6.5% 10.6% 10.2% 10.1% 12.2% 6.1% 13.9% 4.8% 9.0% 13.4% 16.7% 
+I4_Annual_Income 14.9% 2.8% 21.2% 14.0% 15.9% 4.4% 16.8% 12.8% 3.1% 25.4% 2.9% 3.5% 25.4% 26.0% 
+I5_Rent 2.3% 1.9% 2.5% 1.0% 3.2% 6.8% 2.4% 5.9% 2.2% 3.8% 1.5% 4.1% 3.0% 8.4% 
+I6_Gift 1.7% 1.0% 2.0% 2.1% 1.4% 1.1% 1.4% 1.2% 0.9% 1.7% 0.8% 0.9% 1.8% 1.5% 
+I7_Loan_Assetsale 6.4% 4.7% 7.3% 6.8% 6.0% 7.7% 6.0% 5.7% 4.1% 7.3% 4.3% 3.7% 7.1% 8.6% 
+ 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 
+Source: Analysis of PSLM 2010-11 Data 
+TABLE 928: Household Asset Profile 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+A1_Agri_Land 5.0% 2.6% 6.2% 3.4% 6.2% 7.5% 5.4% 9.3% 3.1% 8.5% 2.3% 5.0% 7.3% 15.4% 
+A2_Residence 60.0% 58.0% 61.0% 63.6% 57.3% 52.3% 58.2% 53.9% 58.2% 56.6% 58.5% 57.4% 57.9% 48.9% 
+A3_Other_Prop 1.7% 2.0% 1.5% 1.0% 2.1% 5.5% 1.8% 3.1% 2.2% 2.0% 1.8% 3.3% 1.9% 2.9% 
+A4_Animals 8.3% 0.7% 12.2% 9.1% 7.8% 1.1% 8.6% 4.9% 0.7% 13.1% 0.7% 0.6% 13.4% 11.0% 
+A5_Durables 14.4% 23.0% 9.9% 14.7% 14.0% 21.5% 13.8% 14.5% 20.6% 9.0% 21.8% 17.8% 8.8% 9.9% 
+A6_Savings 10.7% 13.7% 9.1% 8.3% 12.7% 12.0% 12.3% 14.3% 15.2% 10.8% 14.9% 15.9% 10.6% 11.8% 
+ 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 100% 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 31 =====\nP A G E  3 0  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+TABLE 10: Household Durable Ownership 
+2010-11 
+NATIONAL M-CLASS 
+REGION CLASS CLASS REGION URBAN RURAL 
+ All Pk Urban Rural LC MC UC LMC UMC URBAN RURAL LMC UMC LMC UMC 
+Car 4.0% 7.7% 2.1% 0.4% 4.9% 64.7% 2.1% 15.5% 6.8% 3.5% 2.1% 18.2% 2.1% 11.6% 
+Air Conditioner 4.7% 11.0% 1.3% 0.2% 6.2% 66.3% 2.7% 19.2% 11.5% 2.3% 5.1% 26.9% 1.3% 8.3% 
+Air Cooler 6.1% 10.0% 4.1% 1.5% 9.2% 27.4% 6.3% 19.7% 12.2% 6.9% 8.8% 20.5% 4.8% 18.5% 
+Computer 7.2% 15.5% 2.9% 0.8% 10.5% 68.0% 6.1% 26.9% 17.9% 5.0% 10.5% 35.8% 3.4% 14.1% 
+Motor Cycle 24.1% 33.2% 19.3% 10.1% 35.1% 37.3% 30.5% 52.0% 42.8% 29.3% 36.5% 57.9% 26.8% 43.6% 
+Fridge 37.0% 60.3% 24.8% 15.1% 53.0% 90.9% 46.6% 76.5% 72.0% 38.8% 65.3% 88.2% 35.1% 59.7% 
+Sewing Machine 52.1% 63.0% 46.4% 39.7% 61.8% 63.6% 60.3% 67.4% 67.1% 57.8% 67.0% 67.4% 56.1% 67.5% 
+Washing Machine 43.5% 70.5% 29.4% 25.0% 57.1% 89.7% 52.2% 75.4% 78.1% 41.6% 74.5% 86.7% 38.5% 59.1% 
+Television 55.1% 80.7% 41.7% 38.3% 67.5% 91.3% 63.6% 82.0% 87.1% 53.0% 84.8% 92.4% 50.5% 67.0% 
+Mobile 77.9% 89.6% 71.8% 67.5% 85.8% 96.0% 84.1% 91.8% 94.3% 79.4% 93.5% 96.1% 78.3% 85.6% 
+Tractor 2.5% 0.9% 3.3% 0.8% 3.7% 6.0% 3.0% 6.3% 1.1% 5.6% 0.6% 2.5% 4.5% 11.8% 
+Source: Analysis of PSLM 2010-11 Data \n\n===== PAGE 32 =====\nP A G E  3 1  
+J A W A I D  A B D U L  G H A N I  
+References 
+Ablett, J., et. al. (2007). The ‘Bird of Gold’: The Rise of 
+India’s Consumer Market. McKinsey Global 
+Institute. 
+Allen, J., & Rigby, D. (2005). The Consumer of 2020. In 
+The World Economic Forum Annual Meeting 
+(January 26-30): Global Agenda. 
+Banerjee, A. V., & Duflo, E. (2007). The economic lives 
+of the poor. The Journal of Economic Perspectives, 
+21(1), 141. 
+Banerjee, A. V., & Duflo, E. (2008). What is Middle Class 
+about the Middle Classes around the World? The 
+Journal of Economic Perspectives, 22(2), 3. 
+Chun, N. (2010). Middle class size in the Past, Present, 
+and Future: A description of trends in Asia. Asian 
+Development Bank No. 217. 
+Coleman, R. P. (1983). The continuing significance of 
+social class to marketing. Journal of Consumer 
+Research, 10(3): 265-280. 
+Deaton, A. (1997). The Analysis of Household Surveys: A 
+Micro-econometric Approach to Development 
+Policy. World Bank Publications. 
+Deaton, A. (2001). Counting the world's poor: problems 
+and possible solutions. The World Bank Research 
+Observer, 16(2), 125-147. 
+Deaton, A. and Grosh, M. (2000). “Consumption”, pp. 
+99-133 in M. Grosh and P. Glewwe (eds) Designing 
+Household Survey Questionnaires for Developing 
+Countries: Lessons from 15 years of the Living 
+Standards Measurement Study, Volume 1.  The 
+World Bank: Washington, D.C. 
+Deaton, A., and Kozel, V. (2005). Data and dogma: the 
+great Indian poverty debate. The World Bank 
+Research Observer, 20(2), 177-199. 
+Deaton, A., and Heston, A. (2008). Understanding PPPs 
+and PPP-based national accounts. National Bureau 
+of Economic Research. No. w14499. 
+Ghani, J.A. (2006). Note on the socio-economic 
+classification (SEC) of urban Pakistan. Lahore 
+University of Management Sciences. 
+Jolliffe, D. (2002). Whose Education Matters in the 
+Determination of Household Income? Evidence 
+from a Developing Country. Economic 
+Development and Cultural Change, 50(2), 287-312. 
+Kharas, H. (2010). The emerging middle class in 
+developing countries. Paris: OECD Development 
+Centre. 
+Kharas, H., and Gertz, G. (2010). The new global middle 
+class: a cross-over from West to East. Brookings 
+Institution Press, Washington, DC. 
+Levedahl, J. W. (1980). The impact of permanent and 
+transitory income on household automobile 
+expenditure. Journal of Consumer Research, 7(1), 
+55-66. 
+Loeb, B. S. (1955). The use of Engel's laws as a basis for 
+predicting consumer expenditures. The Journal of 
+Marketing, 20(1): 20-27. 
+McKenzie, D. J. (2005). Measuring inequality with asset 
+indicators. Journal of Population Economics, 18(2), 
+229-260. 
+Meyer, C. J., & Birdsall, N. (2012). New Estimates of 
+India’s Middle Class. CGD Note, Center for Global 
+Development, Washington, DC. 
+Ravallion, M. (2010). The developing world’s bulging 
+(but vulnerable) middle class. World Development, 
+38(4), 445-454. 
+Sorensen, A. B. (2000). Toward a Sounder Basis for 
+Class Analysis. American Journal of Sociology, 105
+(6), 1523-1558. 
+Taylor, P., Morin, R., D’Vera Cohn, R. F., Kochhar, R., & 
+Clark, A. (2008). Inside the middle class: Bad times 
+hit the good life. Pew Research Center. 
+Thurow, L. (1987). A Surge in Inequality. Scientific 
+American. 256, pp. 30-37. 
+Zukin, S., & Maguire, J. S. (2004). Consumers and 
+Consumption. Annual Review of Sociology, 30: 173-
+197. 
+ 
+ 
+ 
+ \n\n===== PAGE 33 =====\nP A G E  3 2  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+________________________________ 
+1In this paper all $ amounts are given in terms of 2005 
+PPP dollars. The conversion rate for purchasing power 
+parity (PPP) 2005 dollars was Rs. 17.60 in 2001-02, Rs. 
+41.50 in 2010-11, and Rs 50 in 2013-14. Thus the M-
+class was defined to be monthly expenditures (for a 6 
+person household) of Rs. 6,400 -32,100 in 2002, and Rs. 
+15,100 to Rs. 75,700 in 2011. 
+2Aggregate national consumption increased from $98 
+billion (2005 ppp) to $158 billion, while M-class 
+consumption increased from $43b to $98b (based on 
+our analysis of household data from various rounds of 
+Pakistan Social and Living Standards Measurement 
+Survey). Note that $158b (2005 PPP) was equivalent to 
+Rs 6.6 trillion in 2010-11. The increase in real private 
+consumption expenditure as estimated from National 
+Accounts (reported in Pakistan Economic Survey) was 
+fifty percent during the period 2001-11 (from Rs. 2.9 to 
+4.3 trillion at constant 1999-2000 prices). Note that a 
+discrepancy is generally found in estimates of the 
+absolute value of aggregate consumption and 
+consumer (cash) spending estimates as reported by 
+household surveys and in national accounts (Meyer 
+2012, Deaton 2001). However both approaches result 
+in similar estimates of growth in consumer spending. 
+Studies related to M-class, income inequality and 
+poverty estimates tend to utilize household data, rather 
+than those from National Accounts. 
+3Of 21 Asia and Pacific countries studied, the ones with 
+fastest growth during 1990-2008 were Armenia, PRC 
+(China), Viet Nam, Indonesia, and Pakistan (Chun 2010) 
+4Levedahl (1980) differentiates between permanent 
+and transitory income, and suggests that anticipated 
+permanent income helps predict the acquisition of 
+durable goods such as automobiles.  
+5Considerable evidence exists to indicate that asset 
+inequality plays a greater role in subsequent economic 
+growth than does income inequality, thus reinforcing 
+the importance of lifetime wealth as the basis of class. 
+See Deninger 2000. 
+6Engel’s Laws propose that as income increases the 
+percentage spent on food decreases, the share spent 
+on rent, fuel, and clothing remains the same, and the 
+share spent on education, health, comfort and 
+recreation increases (Loeb 1955). Empirical studies 
+have found varying levels of support for these laws. For 
+instance Millican (1967) found expenditures on 
+education to exhibit the greatest elasticity since richer 
+families with children in private schools spend 
+considerably more than the less affluent with children 
+in public schools. At the same time the elasticity of 
+expenditures of food consumed at home is different 
+from food consumed away from home. 
+7Easterly (2001) indicates that a country’s growth rate is 
+strongly correlated with the size and share of aggregate 
+income held by the M-class. Ravaillion (2009) finds that 
+a larger M-class is related to a higher rate of poverty 
+reduction, than under a neutral distribution growth 
+scenario.  
+8U.S. private consumption of $10 trillion accounts for 
+about 20% the world economy Kharas 2010 
+9It is important to note that there are significant 
+differences in what is referred to as M-class in 
+developed countries compared to the developing 
+world. In developing countries households with $2-$10 
+daily per capita consumption (in 2005 purchase power 
+parity dollars) are generally considered as M-class, 
+which is lower than the $13 poverty line in the U.S. 
+(Banerjee and Duflo 2008), and close to the $9.95 (in 
+2005 PPP$) poverty line of Italy and Portugal, the two 
+countries in the European Union with the strictest 
+definition of poverty (Kharas 2010). The key is the 
+distinct patterns of consumption and associated 
+“aspiration” levels of the M-class, together with 
+reasonable certainty in lifetime wealth, and availability 
+of buffer from economic shocks.  
+10Considerable efforts have been made by various 
+international “Expert Groups” to develop standards for 
+national income and expenditure studies. See for 
+instance, “United Nations Canberra Group Handbook 
+on Household Income Statistics” (2011), and Deaton 
+(1997). Typical PSLM consists of separate 
+questionnaires for males and females, each about 18 
+pages long, with about 50 questions related to 
+education and occupation including details for each 
+household member, 170 questions dealing with 
+household expenditures, another 200 questions related 
+to financial assets and wealth. Males are asked about 
+occupation, earnings, assets, and non-food 
+expenditures. Females are asked questions regarding 
+maternal health, children, occupation, education, and 
+food (and personal goods) expenditures. 
+11We shall be using consumption and expenditure 
+interchangeably – both referring to total household 
+cash plus imputed expenditures.  \n\n===== PAGE 34 =====\nP A G E  3 3  
+J A W A I D  A B D U L  G H A N I  
+12The alternative is to take a relativist approach. Studies 
+of M-class in developed countries have generally 
+adopted a relative measure of the interval such as 75% 
+to 125% of the median (Thurow 1987), or 75% to 150% 
+of the median (PEW 2008). Studies of the M-class in 
+developing countries have generally adopted the 
+absolute approach, usually using 2005 purchasing 
+power parity U.S. dollars of $2 as the lower bound. The 
+upper bound has been taken as $10 (Banerjee and 
+Duflo 2008), $13 (Ravaillion 2009), $20 (ADB 2010). The 
+choice of upper bound is relatively inconsequential, 
+given that in most developing countries the percent 
+having daily per capita expenditures of over $10 is 
+usually less than 2%. Note that this definition of 
+developing country M-class of $2-$10 is considerably 
+below that of the developed world; In the U.S. for 
+instance in 2005 the poverty line was defined as $13 
+per day.  
+13The standard used for absolute measures of income 
+and expenditures, is the 2005 purchasing power parity 
+(2005$PPP) U.S. dollar. The 2005$PPP uses the results 
+of the 2005 International Comparison Program of the 
+UN-OECD-World Bank-regional development banks 
+exercise based on prices for 1000 goods and services 
+across 146 countries, and is described as “the most 
+extensive and thorough effort ever to measure PPPs 
+across economies” (Deaton 2009, Kharas 2010a). 
+14India’s National Sample Survey (NSS) for instance 
+reports only expenditures, and is the basis for the 
+Government’s official poverty estimates. 
+15Imputed values include any non-cash consumption 
+such as milk from owned animal, self-produced and 
+consumed vegetables, gifts, and owner-occupied house. 
+16Aggregate consumption includes cash and imputed 
+expenditures.  
+17Annual car production plus imports increased from 
+about 80,000 to 811,000 during 2001-11, while 
+motorcycle production plus imports increased from 
+244,000 to 1,956,000. Source: Pakistan Economic 
+Survey 2011-12, Federal Bureau of Statistics, Islamabad. 
+18Nuclear families are defined to consist exclusively of a 
+household head (HHH), spouse and children; joint 
+families are nuclear families with one or more parents 
+or in-laws of HH; while extended families are all other 
+combinations including married siblings of HHH.  
+19Maximum years of schooling in a household (of any 
+member of the household) is most significantly 
+correlated with household income, compared with 
+other measures of household education (including 
+education of household head, and maximum female 
+education) [Jolliffe 2002]. 
+20Essential foods (with negative e-curve) include grains 
+(wheat, rice, pulses), sugar, cooking oil, vegetables, 
+spices, tea, milk, and tobacco.  
+21Other foods (less essential with positive e-curve) 
+include beverages (soft drinks, but not tea, milk), meat, 
+fruit, readymade and packaged foods. 
+22Coleman (1983) for instance describes the American 
+M-class as “struggling to uplift oneself”, having “an 
+upward gaze”, concerned about appearances, shopping 
+at more expensive stores for clothing with “one of the 
+better brand names”, and providing a college education 
+to their children. Zukin (2004) describes the new M-
+class as exemplifying the consuming self, attending to 
+self-improvement, and with knowledge of status codes 
+legitimizing the display of “good taste”.  The rise of the 
+M-class is thus closely linked with the rise of mass 
+consumption societies, characterized by income levels 
+enough to allow discretionary spending and the luxury 
+of choosing a lifestyle and a pattern of consumption. 
+23CE is Chief Earner. Edu is education in years. Thus 
+Edu_Max is maximum years of education of anyone in 
+household. College_Edu is % of households with 
+anyone having college education (> 12 years). 
+Joint_Family is nuclear+parent(s)/in-law(s)+un-married 
+siblings. Extended_Family is joint family+one or more 
+married siblings.  
+24Occupations are based on the 2-digit Pakistan 
+Standard Classification of Occupations (used in PSLM). 
+Professionals includes managers, college professors. 
+Assoc_Professionals includes nurses, school teachers, 
+trade brokers. Clerks_Sales includes office clerks, 
+cashiers, restaurant workers, shop salesman. 
+Skilled_Workers includes skilled agri and fishery 
+workers, craftsmen, mechanics, factory plant and 
+machine operators. Unskilled_Workers includes labour, 
+street vendors, building caretakers, janitorial workers. 
+Remittance_HH includes households where the 
+occupation of the CE is not given but the major income 
+stream of the household is through remittances. 
+25Details of the 16 major expense categories (C1 
+through C16) are given in a later table in the form of 
+C1a, C2a, C2b etc. Thus, C11_Apparel includes 
+C11a_Clothing and C11b_Footwear. 
+26C1a_Grain includes wheat, rice, maize. C2b_Oil 
+includes cooking oil and ghee. C3a_Pulse includes daal, 
+moong etc. C5_Milk includes powder, milk, butter, ice 
+cream. C6_Meat includes beef, chicken and eggs. \n\n===== PAGE 35 =====\nP A G E  3 4  
+ 
+W O R K I N G  P A P E R  S E R I E S  N O .  2 0 1 4 - 11 
+C7a_Beverages includes soft drinks, squashes. 
+C7c_Readymade_Foods includes snacks, instant drinks. 
+C7d_Fried_Foods includes tandoor, pakora, cake. 
+C7e_Packaged_Foods includes jam, ketchup. C8_Fuel 
+includes electricity, gas, kerosene oil. C9_Transport 
+includes petrol, bus, train, plane, car tax. C10a_Rent 
+includes cash rent, property tax, house repairs. 
+C10b_Services includes servant wages, telephone, 
+internet. C12a_Personal_Goods includes handbags, 
+watches, jewelry. C12b_Personal_Care includes 
+shampoo, soap, hair oil. C12c_Laundry includes 
+household detergents, cleaners. C12d_Personal_Service 
+includes hair cutting, beauty parlor, dry cleaning. 
+C13_Education includes school fees, books. 
+C14_Medical includes medicine, hospital, doctor fees. 
+C15a_Recreation includes holidays, hobbies, 
+newspapers. C15b_Festivals includes ceremonies like 
+birth, death, marriage (excludes dowry). 
+C16c_HH_Textile includes bed sheets, blankets. 
+C16d_Chinaware includes crockery, glassware. 
+C16e_Kitchen_Utensils includes stove, blender, toaster. 
+Imputed_Rent includes total rental value of residence 
+(whether owned or not). 
+27I1_Salary_CE is income from primary employment of 
+Chief Earner. I2_Salary_Other is income from secondary 
+employment of CE or income from employment of any 
+other HH member (includes pension income). 
+I3_Remittances is international and local remittance. 
+I4_Annual_Income includes income from non-monthly, 
+seasonal work e.g. Agricultural income. I5_Rent includes 
+income from boarders, lodgers, insurance, property 
+rent, and profits on savings and investments. I6_Gift 
+includes receipts from zakat, sadqa, inheritance, dowry. 
+I7_Loan_Assetsale includes loan taken and income from 
+sales of durables, property, jewelry.   
+28A1_Agri_Land is expected sale value of agricultural 
+land owned by the HH. A2_Residence is value of 
+completed or under-construction residential buildings 
+owned. A3_Other_Prop is value of all non-agricultural 
+and commercial buildings owned by the hh. A4_Animals 
+is sale value of presently owned animals including cattle, 
+buffalo, poultry, sheep, horses. A5_Durables is 
+estimated market value of durables owned. A6_Savings 
+is value of all savings, and jewelry owned.  \n\n===== PAGE 36 =====\n 
+ 
+KARACHI SCHOOL FOR BUSINESS & LEADERSHIP 
+National Stadium Road, Opp. Liaquat National Hospital, Karachi - 74800, Pakistan   
+UAN: (92 21) 111 11 KSBL (5725)   PABX: (92 21) 34855382  www.ksbl.edu.pk 
+www.ksbl.edu.pk 

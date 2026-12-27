@@ -1,0 +1,25 @@
+quintile,sex,reason,share,n
+Q1 poorest,men,Do not need it,0.5255896844418926,6671
+Q1 poorest,men,Do not know how,0.1735012261036506,6671
+Q1 poorest,men,Cost too high,0.2613758179790306,6671
+Q1 poorest,men,Not available in area,0.10363720551781752,6671
+Q1 poorest,men,Cultural reasons,0.03146246721062672,6671
+Q1 poorest,men,Not allowed,0.0018866725759279848,6671
+Q1 poorest,women,Do not need it,0.3490279084205051,7651
+Q1 poorest,women,Do not know how,0.5654603743828128,7651
+Q1 poorest,women,Cost too high,0.21051902401796077,7651
+Q1 poorest,women,Not available in area,0.06110811487643833,7651
+Q1 poorest,women,Cultural reasons,0.05728457282384779,7651
+Q1 poorest,women,Not allowed,0.07181210781161575,7651
+Q5 richest,men,Do not need it,0.40832367061885544,2230
+Q5 richest,men,Do not know how,0.2647711673962114,2230
+Q5 richest,men,Cost too high,0.17460133954639756,2230
+Q5 richest,men,Not available in area,0.07266743668001352,2230
+Q5 richest,men,Cultural reasons,0.016705322842944202,2230
+Q5 richest,men,Not allowed,0.000255151895893177,2230
+Q5 richest,women,Do not need it,0.35043234501105086,2449
+Q5 richest,women,Do not know how,0.5554259444400403,2449
+Q5 richest,women,Cost too high,0.1606508580844064,2449
+Q5 richest,women,Not available in area,0.073724098256965,2449
+Q5 richest,women,Cultural reasons,0.0346225318148302,2449
+Q5 richest,women,Not allowed,0.023077624416161534,2449

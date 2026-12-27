@@ -1,0 +1,5 @@
+region_name,access,rate,n
+Rural,At least one internet user,0.1302567590741057,11299
+Rural,No internet user,0.32769693072691014,6585
+Urban,At least one internet user,0.12540765804863438,8306
+Urban,No internet user,0.34257687658433644,1582
