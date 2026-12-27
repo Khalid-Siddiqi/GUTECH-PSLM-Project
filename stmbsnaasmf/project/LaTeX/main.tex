@@ -1,0 +1,441 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{xcolor}
+
+\graphicspath{{figures/}}
+
+\definecolor{navy}{HTML}{1F4E79}
+\definecolor{amber}{HTML}{C47B2B}
+\definecolor{forest}{HTML}{2F6F4E}
+\definecolor{wine}{HTML}{8C3A4A}
+\definecolor{ink}{HTML}{243040}
+\definecolor{mist}{HTML}{F4F7FA}
+\definecolor{line}{HTML}{D5DEE7}
+
+\setbeamercolor{normal text}{fg=ink}
+\setbeamercolor{structure}{fg=navy}
+\setbeamercolor{frametitle}{fg=navy}
+\setbeamercolor{title}{fg=white}
+\setbeamercolor{author}{fg=white}
+\setbeamercolor{institute}{fg=white}
+\setbeamercolor{date}{fg=white}
+\setbeamercolor{block title}{fg=white,bg=navy}
+\setbeamercolor{block body}{fg=ink,bg=mist}
+\setbeamercolor{alerted text}{fg=wine}
+\setbeamercolor{itemize item}{fg=amber}
+\setbeamercolor{itemize subitem}{fg=navy}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\raisebox{0.15ex}{\small$\blacktriangleright$}}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+\setbeamerfont{frametitle}{series=\bfseries,size=\large}
+\setbeamerfont{title}{series=\bfseries,size=\LARGE}
+\setbeamersize{text margin left=0.7cm,text margin right=0.7cm}
+
+\setbeamertemplate{frametitle}{%
+  \vspace{0.35cm}%
+  {\color{amber}\rule{0.28cm}{0.28cm}}\hspace{0.28cm}%
+  \insertframetitle\par
+  \vspace{0.08cm}%
+  {\color{line}\rule{\textwidth}{0.6pt}}%
+}
+
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.78\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=0.7cm]{author in head/foot}%
+      \color{navy}\scriptsize The last connected person
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.22\paperwidth,ht=2.6ex,dp=1.1ex,rightskip=0.7cm]{author in head/foot}%
+      \hfill\color{navy}\scriptsize\insertframenumber{} / \inserttotalframenumber
+    \end{beamercolorbox}%
+  }%
+}
+
+\newcommand{\kpi}[2]{%
+  \begin{beamercolorbox}[wd=\linewidth,sep=0.45em,rounded=true]{block body}
+    {\color{navy}\bfseries #1}\\[-0.1em]
+    {\scriptsize #2}
+  \end{beamercolorbox}%
+}
+
+\title{The last connected person}
+\subtitle{Food, phones, and health information in Pakistan}
+\author{Adil \and Khalid Khurshid Siddiqui \and Syed Taloot Munim}
+\institute{Foundations of Data Science}
+\date{Fall 2026}
+
+\begin{document}
+
+% -----------------------------------------------------------------------------
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[navy] (current page.south west) rectangle (current page.north east);
+    \fill[amber] (current page.south west) rectangle ([yshift=0.28cm]current page.south east);
+  \end{tikzpicture}
+  \vspace{1.15cm}
+  {\color{amber}\small FOUNDATIONS OF DATA SCIENCE \quad$\cdot$\quad FALL 2026}\\[0.45cm]
+  {\color{white}\bfseries\fontsize{22}{26}\selectfont The last connected person}\\[0.25cm]
+  {\color{white}\large Food, phones, and health information in Pakistan}\\[0.7cm]
+  {\color{white} Adil \quad$\cdot$\quad Khalid Khurshid Siddiqui \quad$\cdot$\quad Syed Taloot Munim}\\[0.35cm]
+  {\color{white!80}\small HIES 2024--25 Phase 1}
+  \note{Open with the title only. Then say: a national average hides the household that matters.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{A national average hides the household that matters}
+  \begin{columns}[T]
+    \column{0.34\textwidth}
+      \kpi{18.4\%}{of households had moderate or severe food insecurity on a raw FIES score}
+      \vspace{0.35cm}
+      \kpi{8.5\%}{had severe food insecurity}
+      \vspace{0.35cm}
+      \kpi{28.0\%}{of households had no internet user}
+    \column{0.62\textwidth}
+      \vspace{0.15cm}
+      The 18.4\% is real. It is not the story.\\[0.45cm]
+      The story is:
+      \begin{itemize}
+        \item who sits inside that 18.4\%
+        \item who in the house can get online
+        \item whether anyone uses the internet to look up health information
+      \end{itemize}
+      \vspace{0.25cm}
+      {\small\color{navy} We call that household \textbf{the last connected person}: the one adult who holds the line for everyone else.}
+  \end{columns}
+  \note{Do not start with files or cleaning. Start with the household the average conceals.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{The data, in one slide}
+  \begin{columns}[T]
+    \column{0.48\textwidth}
+      \begin{block}{What we used}
+        \begin{itemize}
+          \item HIES 2024--25 Phase 1, cleaned microdata
+          \item 30,123 households and 184,564 people
+          \item Weights reproduce about 40.1 million households
+          \item 2.25 million cleaned consumption rows
+        \end{itemize}
+      \end{block}
+    \column{0.48\textwidth}
+      \begin{block}{Rules that matter}
+        \begin{itemize}
+          \item National shares in this talk are weighted
+          \item FIES uses households with all eight answers
+          \item A raw score of 4 or higher is moderate or severe
+          \item Adult digital rates use people aged 15 and over
+        \end{itemize}
+      \end{block}
+  \end{columns}
+  \vspace{0.35cm}
+  {\small The folder is named PSLM. The microdata are HIES. The raw FIES score is a transparent rule, not the FAO Rasch rate used for SDG reporting.}
+  \note{If asked: Phase 1 already handled keys, labels, and item totals. We added analysis rules only. NLP is out of scope because the survey is coded.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Five linked questions}
+  \begin{enumerate}
+    \item Where is moderate or severe food insecurity concentrated, and what does the food basket look like?
+    \item Who is left out of meaningful digital life: phones, internet, and accounts?
+    \item Do disconnected and food-insecure households also miss health information and care?
+    \item As consumption rises, do the phone and account gaps close, and does the 2011 durable ladder still hold?
+    \item Can a model flag at-risk households, explain the flag, and retrieve similar households?
+  \end{enumerate}
+  \vspace{0.35cm}
+  \begin{columns}[T]
+    \column{0.24\textwidth}\kpi{Big data}{2.25 million consumption rows}
+    \column{0.24\textwidth}\kpi{Networks}{Kinship inside the household}
+    \column{0.24\textwidth}\kpi{Retrieval}{Food baskets as documents}
+    \column{0.24\textwidth}\kpi{Learning}{Food-insecurity risk, with SHAP}
+  \end{columns}
+  \note{Tell the audience the five questions are the spine. Methods appear when they answer one of them.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Hunger is provincial, and the basket gets narrower}
+  \begin{columns}[T]
+    \column{0.52\textwidth}
+      \includegraphics[width=\linewidth]{province.png}
+    \column{0.46\textwidth}
+      \includegraphics[width=\linewidth]{basket.png}\\[-0.1cm]
+      {\scriptsize Food-insecure households recorded 24.2 distinct Part A items. Other households recorded 28.5.}
+  \end{columns}
+  \vspace{0.15cm}
+  {\small Balochistan is 27.2\%. KP is 12.2\%. The provincial gap is larger than the rural--urban gap.}
+  \note{Hunger here is not only less money. It is a thinner diet, tighter housing, and fewer literate adults.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{The telecom gap is not the internet-use gap}
+  \begin{columns}[c]
+    \column{0.58\textwidth}
+      \includegraphics[width=\linewidth]{digital.png}
+    \column{0.40\textwidth}
+      \kpi{60.1\% vs 59.3\%}{Adult men and women used the internet}
+      \vspace{0.28cm}
+      \kpi{81.2\% vs 36.7\%}{Owned a phone}
+      \vspace{0.28cm}
+      \kpi{49.6\% vs 8.3\%}{Had a bank or mobile-money account}
+      \vspace{0.28cm}
+      {\scriptsize The account is financial. It is not a WhatsApp or Facebook account.}
+  \end{columns}
+  \note{This is the centre of the talk. A dashboard that stops at internet use will say the gender gap has almost closed. It has not.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Being online does not mean holding the account}
+  \begin{columns}[c]
+    \column{0.56\textwidth}
+      \includegraphics[width=\linewidth]{online_account.png}
+    \column{0.42\textwidth}
+      Among women who used the internet, \textbf{88.1\%} had no bank or mobile-money account.\\[0.4cm]
+      Among men already online, the figure was \textbf{37.9\%}.\\[0.4cm]
+      For rural women online, \textbf{91.9\%} had no such account.\\[0.4cm]
+      {\small Most adult women used a phone. Only 36.7\% owned one.}
+  \end{columns}
+  \note{The unfinished market is not getting women onto WhatsApp. Many women already use a phone and the internet, often on a device they do not own.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Food insecurity and disconnection travel together}
+  \begin{columns}[c]
+    \column{0.50\textwidth}
+      \includegraphics[width=\linewidth]{fies_internet.png}
+    \column{0.48\textwidth}
+      \includegraphics[width=\linewidth]{joint.png}
+  \end{columns}
+  \vspace{0.1cm}
+  {\small Where no one is online, moderate or severe food insecurity is 33.1\%. Where someone is online, it is 12.8\%. The joint-risk group is 9.2\% of households.}
+  \note{These are associations in one cross-section. Internet use does not, by itself, cause food security.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Inside the household, one person often holds the line}
+  \begin{columns}[c]
+    \column{0.48\textwidth}
+      \includegraphics[width=\linewidth,height=0.62\textheight,keepaspectratio]{08_network_food_insecure_broker.png}
+    \column{0.50\textwidth}
+      \textbf{11.1\%} of households have exactly one adult internet user.\\[0.35cm]
+      In this food-insecure household of six, the only person online is a 15-year-old boy.\\[0.35cm]
+      Broker households have slightly higher food insecurity: 21.2\% versus 18.1\%.\\[0.35cm]
+      {\small This graph is kinship inside the roster. Households are not linked to one another, so this is not a national social network.}
+  \end{columns}
+  \note{A health message or mobile-money prompt that assumes the household is connected never reaches the people who buy food or care for a sick child.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Health information is an unequal extra channel}
+  \begin{columns}[c]
+    \column{0.58\textwidth}
+      \includegraphics[width=\linewidth]{health.png}
+    \column{0.40\textwidth}
+      Among adults online, 13.4\% of men and 8.2\% of women looked up health information.\\[0.4cm]
+      18.6\% of food-secure households had someone who did so. Among food-insecure households, the figure is 12.3\%.\\[0.4cm]
+      {\small Child diarrhoea consultation is already common. Digital health does not replace the clinic visit.}
+  \end{columns}
+  \note{Keep this short. The care-seeking gap is smaller than the food and account gaps.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{Money raises internet use. It does not give women an account.}
+  \begin{columns}[c]
+    \column{0.56\textwidth}
+      \includegraphics[width=\linewidth]{gaps.png}
+    \column{0.42\textwidth}
+      Households are ranked by monthly consumption per person. Each fifth holds about 20\% of the weighted population.\\[0.35cm]
+      From the poorest fifth to the richest fifth:
+      \begin{itemize}
+        \item internet-use gap: 3 points to about zero
+        \item phone-ownership gap: 55 to 28 points
+        \item account gap: 25 to 52 points
+      \end{itemize}
+      {\scriptsize Q1 is the poorest fifth. Q5 is the richest fifth. Relative rupee rank, not a PPP middle class.}
+  \end{columns}
+  \note{If the remaining gaps were mostly a money problem, they would shrink in richer households. The account gap moves the other way.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{The account gap survives a closer look}
+  \begin{columns}[c]
+    \column{0.56\textwidth}
+      \includegraphics[width=\linewidth]{region.png}
+    \column{0.42\textwidth}
+      In the richest fifth:
+      \begin{itemize}
+        \item rural women: 12.8\% have an account
+        \item urban women: 22.5\%
+        \item online women: 78.4\% still have none
+        \item college women: 35.7\%, against 90.8\% of college men
+      \end{itemize}
+      \vspace{0.15cm}
+      {\small Paid work raises women's accounts. Housekeeping, the largest group in the richest fifth, remains at 13.1\%.}
+  \end{columns}
+  \note{Rural location, schooling, and being online change the levels. They leave the same account pattern in place.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{The 2011 durable ladder has moved}
+  \begin{columns}[c]
+    \column{0.62\textwidth}
+      \includegraphics[width=\linewidth]{ladder.png}
+    \column{0.36\textwidth}
+      Ghani's 2011 order was TV, then washer and fridge, then motorcycle, then car and AC.\\[0.35cm]
+      In 2024--25:
+      \begin{itemize}
+        \item motorcycle: 35.5\% in the poorest fifth
+        \item household smartphone: 33.8\% to 83.8\%
+        \item washer and fridge still rise steeply
+        \item computer, AC, and car remain top-fifth goods
+      \end{itemize}
+  \end{columns}
+  \note{A household smartphone is now an early durable. Women's own smartphone ownership is a different number: 51.4\% in the richest fifth.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{The basket changes as consumption rises}
+  \begin{columns}[c]
+    \column{0.68\textwidth}
+      \includegraphics[width=\linewidth]{engel.png}
+    \column{0.30\textwidth}
+      Food falls from 51.2\% of annual consumption in the poorest fifth to 34.2\% in the richest fifth.\\[0.4cm]
+      Essential food falls from 28.7\% to 11.2\%.\\[0.4cm]
+      Transport and education take a larger share. Health stays near 3\%.
+  \end{columns}
+  \note{This is the Ghani Engel pattern inside a relative rank. Do not convert these rupee groups into his PPP classes.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{A model can screen. Retrieval can find similar baskets.}
+  \begin{columns}[c]
+    \column{0.50\textwidth}
+      \includegraphics[width=\linewidth,height=0.46\textheight,keepaspectratio]{11_model_curves.png}\\[-0.05cm]
+      {\scriptsize LightGBM ROC-AUC 0.770, PR-AUC 0.450. Recall 68.3\%, precision 36.7\%.}
+    \column{0.48\textwidth}
+      \includegraphics[width=\linewidth,height=0.46\textheight,keepaspectratio]{retrieval.png}\\[-0.05cm]
+      {\scriptsize Retrieved neighbours were food-insecure 2.15 times as often as the sample.}
+  \end{columns}
+  \vspace{0.15cm}
+  {\small The model is a screening aid, not a targeting list. Features exclude the eight FIES answers. The train-test split keeps PSUs intact.}
+  \note{SHAP points to rooms per person, literacy, fruit items, and smartphone ownership. Read those signals with the raw rates. They do not prove that buying a phone ends hunger.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{What a programme should do}
+  \begin{columns}[T]
+    \column{0.32\textwidth}
+      \begin{block}{Food}
+        Do not allocate only by province, and do not allocate only by ``has a smartphone.'' The joint-risk group is 9.2\% of households.
+      \end{block}
+    \column{0.32\textwidth}
+      \begin{block}{Telecom}
+        Internet-use parity is the wrong success metric. In the richest fifth, 70.7\% of men have an account and 18.5\% of women do.
+      \end{block}
+    \column{0.32\textwidth}
+      \begin{block}{Health}
+        Online health information is uncommon, and lower for women. Build content for the broker, in plain language.
+      \end{block}
+  \end{columns}
+  \vspace{0.45cm}
+  {\color{navy}\textbf{The last connected person is still easy to miss.}} A household can look connected, own a smartphone, and still have no woman with a phone or an account in her own name.
+  \note{Close on the planning implication, then take questions. Backup slides follow if needed.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}{What this does not show}
+  \begin{itemize}
+    \item These are associations in one cross-section, not causal effects.
+    \item FIES rates here are raw-score rates, not FAO Rasch rates.
+    \item Confidence intervals are Kish approximations, not full survey-design variances.
+    \item The classifier is unweighted. The split is one PSU-safe split.
+    \item The consumption rank is a reconstruction, close to the published HIES averages.
+    \item Household graphs are kinship links inside the roster.
+  \end{itemize}
+  \vspace{0.45cm}
+  {\large\color{navy} Thank you.}\\[0.15cm]
+  {\small Adil \quad$\cdot$\quad Khalid Khurshid Siddiqui \quad$\cdot$\quad Syed Taloot Munim}
+  \note{Stop after the limits. Do not add a new finding in the thank-you slide.}
+\end{frame}
+
+% -----------------------------------------------------------------------------
+\begin{frame}[plain]
+  \begin{tikzpicture}[remember picture,overlay]
+    \fill[navy] (current page.south west) rectangle (current page.north east);
+    \fill[amber] (current page.south west) rectangle ([yshift=0.28cm]current page.south east);
+  \end{tikzpicture}
+  \vspace{2.6cm}
+  {\color{white}\bfseries\Large Backup slides}\\[0.3cm]
+  {\color{white} Scoring, questionnaire items, reconstruction, and closer cuts}
+\end{frame}
+
+\begin{frame}{Backup: FIES scoring and weights}
+  \begin{itemize}
+    \item FIES items \texttt{q1} to \texttt{q8} are scored only when all eight answers are present: 27,772 households.
+    \item Raw score 4 or higher is moderate or severe. Raw score 7 or higher is severe.
+    \item Survey weights are merged on \texttt{prcode}.
+    \item Islamabad is split out, because some files code it inside Punjab.
+    \item Skip-pattern blanks stay missing. They are not filled with zero.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Backup: the questionnaire items behind the digital story}
+  \begin{itemize}
+    \item \texttt{s2cq01}: used a cell phone in the last three months
+    \item \texttt{s2cq02}: owns a cell phone, a smartphone, both, or neither
+    \item \texttt{s2cq05}: used the internet
+    \item \texttt{s2cq15}: bank account, Easypaisa / JazzCash / Omni, both, or none
+    \item \texttt{s2cq092}: looked up health information on injury, disease, or nutrition
+  \end{itemize}
+  \vspace{0.35cm}
+  {\small Used a phone is not the same as owns a phone. The account item is a bank or mobile-money account.}
+\end{frame}
+
+\begin{frame}{Backup: consumption rank}
+  \begin{itemize}
+    \item Part A food is fortnightly and multiplied by 26.
+    \item Parts B and C are monthly and multiplied by 12.
+    \item Parts D and E are yearly. House rent is yearly in this round.
+    \item Quintiles split the weighted population into five groups of about 20\% each.
+    \item Reconstructed monthly consumption per person is Rs 13,552, against the published HIES figure of Rs 13,240.
+    \item This is not the official PBS quintile, and it is not a 2005 PPP middle class.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Backup: why adults stayed offline}
+  \begin{columns}[c]
+    \column{0.58\textwidth}
+      \includegraphics[width=\linewidth]{reasons.png}
+    \column{0.40\textwidth}
+      Among people offline, the larger reasons were need, skill, and cost.\\[0.35cm]
+      Coverage failure was cited by 9.8\%.\\[0.35cm]
+      In the richest fifth, 55.5\% of offline women said they did not know how to use the internet. Among offline men, that share was 26.5\%.
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Backup: model and retrieval details}
+  \begin{itemize}
+    \item Target: raw FIES score of 4 or higher. The eight FIES answers are excluded from the features.
+    \item Split by PSU: 20,807 training households and 6,965 test households.
+    \item Logistic regression: ROC-AUC 0.751, PR-AUC 0.411.
+    \item LightGBM: ROC-AUC 0.770, PR-AUC 0.450.
+    \item Retrieval: each household food basket is a TF-IDF document. Over 200 queries, precision at 10 for food insecurity was 41.5\%, against a 19.3\% base rate.
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Backup: what moved the food-insecurity prediction}
+  \includegraphics[height=0.62\textheight]{shap.png}\\[0.2cm]
+  {\small Read these signals with the raw rates. They do not prove that buying a phone ends hunger.}
+\end{frame}
+
+\begin{frame}{Backup: online exclusion by consumption fifth}
+  \includegraphics[width=0.74\textwidth]{online_exclusion.png}
+\end{frame}
+
+\end{document}
