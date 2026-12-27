@@ -1,6 +1,6 @@
 # Response to the Google Deep Review (25 December 2026)
 
-Review file: `main - Deep Review Report.pdf`. The paper before these changes is kept as `main_v4_8pages.tex` / `.pdf` (8 pages). The revised paper is `main.pdf` (9 pages). Nothing was cut. Every new number comes from `../analysis.py`.
+Review file: `main - Deep Review Report.pdf`. The paper before these changes is kept as `main_v4_8pages.tex` / `.pdf` (8 pages). The revised paper is `Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.pdf` (was `main.pdf`) (9 pages). Nothing was cut. Every new number comes from `../analysis.py`.
 
 ## Main weaknesses
 

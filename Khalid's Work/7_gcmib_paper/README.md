@@ -1,6 +1,6 @@
 # Experiment 7: conference paper for GCMIB 2027 (Lahore, 26 January 2027)
 
-**Paper:** [`paper/main.pdf`](paper/main.pdf), *Consumer Segmentation of Pakistani Households Using World Bank Poverty Lines and Machine Learning: Evidence from HIES 2024-25*. It is 9 pages in ICLBM proceedings format (IEEE two-column conference layout, numbered references, 36 references, all checked against Crossref, the publisher or the source document). Earlier versions are kept as `paper/main_v1_article_style.tex` (article style), `paper/main_v2_before_review.tex` (before the first external review), `paper/main_v3_before_review2.pdf` (before the second and third reviews, 24 December 2026; PDF only) and `paper/main_v4_8pages.tex`/`.pdf` (before the Google Deep Review of 25 December 2026). What changed for each Deep Review comment is listed in `paper/deep_review_response.md`.
+**Paper:** [`paper/Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.pdf`](paper/Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.pdf), *Consumer Segmentation of Pakistani Households Using World Bank Poverty Lines and Machine Learning: Evidence from HIES 2024-25*. It is 9 pages in ICLBM proceedings format (IEEE two-column conference layout, numbered references, 36 references, all checked against Crossref, the publisher or the source document). Earlier versions are kept as `paper/main_v1_article_style.tex` (article style), `paper/main_v2_before_review.tex` (before the first external review), `paper/main_v3_before_review2.pdf` (before the second and third reviews, 24 December 2026; PDF only) and `paper/main_v4_8pages.tex`/`.pdf` (before the Google Deep Review of 25 December 2026). What changed for each Deep Review comment is listed in `paper/deep_review_response.md`.
 **Track:** Marketing Strategies and Consumer Insights, under the topics *Consumer Behavior, Market Segmentation and Insights* and *Marketing Analytics and Data-Driven Decision Making*.
 
 **Unit:** the household. Every share is % of households, weighted by the household weight. **Money:** 2023 PPP dollars, $1 = Rs 67.96.
@@ -57,20 +57,23 @@ These are **not** the $3/$6/$10/$20 lines or the MAC (≥ $6) definition used in
 | `analysis.py` | Computes every number, table and figure (about 12 minutes) |
 | `figures/` | Figures (PDF for LaTeX, PNG for viewing); the paper uses fig2–fig4 |
 | `tables/` | CSV results, `numbers.csv` (every number in the text) and `run_log.txt` |
-| `paper/main.tex` | The paper. Numbers come from `paper/numbers.tex` via `\V{name}`, and tables from `paper/tab_*.tex` |
+| `paper/Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.tex` | The paper. Numbers come from `paper/numbers.tex` via `\V{name}`, and tables from `paper/tab_*.tex` |
 | `paper/refs.bib` | References |
-| `abstract/GCMIB2027_Abstract_Siddiqui_Ghani.docx` | Abstract for submission, in the layout of ICLBM's abstract template. Rebuild with `node abstract/make_abstract.js <this folder> <output.docx>` (needs `npm install docx`); it takes the text from `paper/main.tex` and the numbers from `tables/numbers.csv` |
+| `word/Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.docx` | **The paper for submission**, in ICLBM's Word paper template (`word/ICLBM_Sample_Paper.docx`, their `Sample_Paper.doc` saved as .docx): A4, two columns, Calibri, 9 pages. Built by `word/make_word.py` from the LaTeX source, `numbers.tex`, the `tab_*.tex` tables, the figure PDFs and the .aux/.bbl, so its text and numbers are the same as the PDF |
+| `abstract/GCMIB2027_Abstract_Siddiqui.docx` | Abstract for submission, in the layout of ICLBM's abstract template. Rebuild with `node abstract/make_abstract.js <this folder> <output.docx>` (needs `npm install docx`); it takes the text from `paper/Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.tex` and the numbers from `tables/numbers.csv` |
 
 ## Rebuilding
 
 ```
 python analysis.py
 cd paper
-pdflatex main && bibtex main && pdflatex main && pdflatex main
+pdflatex Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25 && bibtex Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25 && pdflatex Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25 && pdflatex Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25
+cd ../word
+python make_word.py          # Word version; run LaTeX first (it reads the .aux and .bbl)
 ```
 
-Never type a number into `main.tex` by hand. Change `analysis.py` and rebuild.
+Never type a number into `Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.tex` by hand. Change `analysis.py` and rebuild.
 
-**Authors:** Khalid Khurshid Siddiqui (corresponding author) and Jawaid Abdul Ghani (supervisor), Al-Ghazali University.
+**Author:** Khalid Khurshid Siddiqui, Al-Ghazali University (sole author).
 
-**Before submitting:** move the text into the conference template if they require their Word file (`Sample_Paper.doc`).
+**Submission:** ICLBM asks for the full paper in Word (4-10 pages), so submit the .docx in `word/`. Their registration fee covers 6 pages; each further page is US$20.

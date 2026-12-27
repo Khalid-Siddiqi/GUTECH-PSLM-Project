@@ -5,10 +5,10 @@ const { Document, Packer, Paragraph, TextRun, AlignmentType, BorderStyle, Footer
 
 const PAPER = process.argv[2];                       // .../7_gcmib_paper
 const OUT = process.argv[3];
-// numbers from the analysis, and the abstract and keywords from main.tex, so the two never disagree
+// numbers from the analysis, and the abstract and keywords from Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.tex, so the two never disagree
 const nums = Object.fromEntries(fs.readFileSync(path.join(PAPER, 'tables/numbers.csv'), 'utf8').trim().split(/\r?\n/).slice(1)
   .map(l => { const i = l.indexOf(','); return [l.slice(0, i), l.slice(i + 1).replace(/^"|"$/g, '')]; }));
-const tex = fs.readFileSync(path.join(PAPER, 'paper/main.tex'), 'utf8');
+const tex = fs.readFileSync(path.join(PAPER, 'paper/Consumer_Segmentation_of_Pakistani_Households_HIES_2024-25.tex'), 'utf8');
 const clean = s => s.replace(/\\V\{(\w+)\}/g, (_, k) => { if (!(k in nums)) throw new Error('missing ' + k); return nums[k]; })
   .replace(/\$\\kappa\$/g, '\u03ba').replace(/\\%/g, '%').replace(/--/g, '\u2013').replace(/\\\$/g, '$').replace(/~/g, ' ').replace(/\s+/g, ' ').trim();
 const abstract = clean(tex.split('\\begin{abstract}')[1].split('\\end{abstract}')[0]);
@@ -30,12 +30,11 @@ const doc = new Document({
       new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 0, after: 200 },
         children: [new TextRun({ text: title, font: TNR, size: 28, bold: true })] }),
       new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 }, children: [
-        sup('1', { font: CAL, size: 20, bold: true }), new TextRun({ text: 'KHALID KHURSHID SIDDIQUI, ', font: CAL, size: 20, bold: true }),
-        sup('2', { font: CAL, size: 20, bold: true }), new TextRun({ text: 'JAWAID ABDUL GHANI', font: CAL, size: 20, bold: true })] }),
+        new TextRun({ text: 'KHALID KHURSHID SIDDIQUI', font: CAL, size: 20, bold: true })] }),
       new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 0 }, children: [
-        sup('1,2', { font: CAL, size: 18 }), new TextRun({ text: 'Al-Ghazali University, Karachi, Pakistan', font: CAL, size: 18 })] }),
+        new TextRun({ text: 'Al-Ghazali University, Karachi, Pakistan', font: CAL, size: 18 })] }),
       new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 120 }, border: rule, children: [
-        new TextRun({ text: 'Email: ', font: CAL, size: 18 }), sup('1', { font: CAL, size: 18 }),
+        new TextRun({ text: 'Email: ', font: CAL, size: 18 }),
         new TextRun({ text: 'khalid.siddiqui@agu.edu.pk', font: CAL, size: 18 })] }),
       new Paragraph({ alignment: AlignmentType.JUSTIFIED, spacing: { before: 200, after: 200, line: 240 }, children: [
         new TextRun({ text: 'Abstract: ', bold: true }), new TextRun({ text: abstract })] }),
