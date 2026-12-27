@@ -1,0 +1,9 @@
+AISP c=0.3: [(['Washing machine', 'Dryer', 'Iron', 'Water filter', 'Refrigerator', 'Microwave', 'Geyser', 'Cooking range', 'Air conditioner', 'LCD/LED television', 'Smartphone', 'Car', 'UPS', 'Table', 'Chair', 'Knitting machine', 'Laptop or computer', 'Heater', 'Air cooler', 'Motorcycle'], np.float64(0.519)), (['Sewing machine', 'Tractor/trolley'], np.float64(0.503)), (['Watch', 'Turbine', 'Stove'], np.float64(0.353))] unscalable: ['Donkey pump', 'Television (CRT)', 'Solar panel', 'Bicycle', 'Freezer', 'Animal cart', 'Radio']
+AISP c=0.4: [(['Washing machine', 'Dryer', 'Iron', 'Water filter', 'Refrigerator', 'Microwave', 'Geyser', 'Cooking range', 'Air conditioner', 'LCD/LED television', 'Smartphone', 'Car', 'UPS', 'Table', 'Chair', 'Laptop or computer', 'Heater', 'Air cooler'], np.float64(0.555)), (['Motorcycle', 'Tractor/trolley'], np.float64(0.842)), (['Stove', 'Knitting machine'], np.float64(0.53)), (['Watch', 'Turbine'], np.float64(0.467))]
+main scale H=0.519 (SE 0.004), HT=0.710, mono viol 0/211, IIO viol 45/2119
+                   index    rho  rho_u  rho_r  kappa  same_q
+0       Main-scale count  0.607  0.582  0.555  0.618  38.757
+1     Count of all goods  0.590  0.545  0.551  0.575  37.932
+2  First principal comp.  0.607  0.573  0.561  0.574  37.891
+
+wrote 159 numbers

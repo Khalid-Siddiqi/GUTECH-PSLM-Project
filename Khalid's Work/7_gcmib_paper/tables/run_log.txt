@@ -1,0 +1,68 @@
+            cls       range   hh_m  pct_hh  se_hh  pct_pop  hhsize    pcc  cons_bn  pct_urban      n  pct_cons
+0  Extreme poor       <3.37   6.80   16.96   0.31    21.50    7.58   2.65    49.94      20.01   5874      8.67
+1          Poor   3.37-4.72   8.71   21.70   0.30    24.20    6.67   4.02    85.23      31.13   6842     14.79
+2    Vulnerable   4.72-9.33  16.37   40.80   0.40    38.73    5.67   6.49   219.92      43.70  11899     38.16
+3  Middle class  9.33-31.49   7.62   18.99   0.38    14.62    4.60  13.96   178.59      60.60   5143     30.99
+4      Affluent      >31.49   0.62    1.54   0.16     0.96    3.72  50.82    42.57      79.91    365      7.39
+check: rebuilt Section 6A total vs exp_total, max abs diff Rs 0.01
+interview years: {2025: 20663, 2024: 9460}
+FPI cells: {'count': 40.0, 'mean': 1.008, 'std': 0.048, 'min': 0.916, '25%': 0.973, '50%': 1.015, '75%': 1.04, 'max': 1.15} items 42
+check: non-cash = wages + own production + gifts in kind, max abs diff Rs 0.01
+            cls  full  cash_only  noncash_pct
+0  Extreme poor  17.0       31.7         19.0
+1          Poor  21.7       21.6         18.4
+2    Vulnerable  40.8       32.7         17.6
+3  Middle class  19.0       13.0         17.4
+4      Affluent   1.5        0.9         28.1
+KNN: {'level': {'k': '15--25', 'acc': 84.56811622683034, 'kappa': np.float64(0.7841608179644386), 'f1': 0.7818943701570369, 'within1': np.float64(99.7797640233953), 'recall': [np.float64(88.078363888244), np.float64(82.86182553615211), np.float64(89.87616047888572), np.float64(75.85493528287043), np.float64(36.700282925267935)]}, 'shares': {'k': '51--101', 'acc': 48.19778792377223, 'kappa': np.float64(0.22259935002701536), 'f1': 0.3401349725314592, 'within1': np.float64(88.46017387042126), 'recall': [np.float64(35.427755987757585), np.float64(17.19463767211243), np.float64(78.63965196749452), np.float64(33.38623184396283), np.float64(1.8228890092718866)]}, 'clr': {'k': '25--51', 'acc': 46.70412136893204, 'kappa': np.float64(0.20053706518983117), 'f1': 0.32864096109095603, 'within1': np.float64(87.67988102053282), 'recall': [np.float64(34.33719764231294), np.float64(20.543816730257646), np.float64(76.34738813661134), np.float64(27.609451475880654), np.float64(1.625916337203335)]}}
+                              Extreme poor  Poor  Vulnerable  Middle class  Affluent   All   MC+  Vuln+  mcp_without_m  vuln_without_m  se_all
+Mobile phone                          93.1  96.2        97.7          98.6      99.9  96.8  98.7   98.1            0.1             0.4     0.1
+Smartphone                            40.3  59.5        76.9          89.5      97.2  69.6  90.1   81.3            0.8             3.8     0.4
+Internet user                         44.8  64.2        79.7          90.5      97.2  72.7  91.0   83.5            0.7             3.3     0.4
+Bank or mobile-money account          45.4  59.2        71.9          85.6      95.5  67.6  86.3   76.7            1.1             4.6     0.4
+Washing machine                       26.3  48.9        70.1          86.2      92.8  61.5  86.7   75.6            1.1             4.9     0.5
+Refrigerator                          21.7  44.7        68.4          86.8      92.9  59.2  87.3   74.7            1.0             5.2     0.5
+Motorcycle                            36.4  49.1        61.5          73.4      65.7  56.9  72.8   65.3            2.2             6.3     0.4
+Television                            21.9  39.0        58.1          78.2      92.8  52.2  79.3   65.2            1.7             6.9     0.5
+Air cooler                             4.8  10.9        21.6          35.8      34.3  19.3  35.7   26.3            5.3            12.8     0.3
+Solar panel                           25.5  24.8        22.2          23.3      32.0  23.7  23.9   22.8            6.3            12.7     0.3
+Microwave                              0.3   1.5         9.1          36.4      63.8  12.0  38.5   19.0            5.1            14.9     0.4
+Geyser                                 0.6   1.2         5.3          22.0      38.4   7.3  23.2   11.3            6.3            15.5     0.3
+Laptop or computer                     0.9   2.5         7.7          26.2      41.9   9.5  27.4   14.3            6.0            15.1     0.3
+Air conditioner                        0.2   1.1         6.4          32.6      66.0  10.1  35.1   16.0            5.3            15.3     0.4
+Car                                    0.2   1.1         4.0          20.2      59.1   6.6  23.1   10.4            6.3            15.7     0.3
+                 y2010  y2024  change_pts
+Mobile phone      77.9   96.8        18.9
+Television        55.1   52.2        -2.9
+Sewing machine    52.1   49.8        -2.3
+Washing machine   43.5   61.5        18.0
+Refrigerator      37.0   59.2        22.2
+Motorcycle        24.1   56.9        32.8
+Computer           7.2    9.5         2.3
+Air cooler         6.1   19.3        13.2
+Air conditioner    4.7   10.1         5.4
+Car                4.0    6.6         2.6
+AISP scales: [(['Smartphone', 'Laptop or computer', 'Microwave', 'Refrigerator', 'Washing machine', 'Air conditioner', 'Geyser', 'Car', 'Television', 'Air cooler', 'Motorcycle', 'Sewing machine'], np.float64(0.4946255932480238))]
+                 item  own_pct    H_i  p_given_prev
+0          Smartphone   69.613  0.543           NaN
+1     Washing machine   61.464  0.571        75.264
+2        Refrigerator   59.227  0.593        84.177
+3          Motorcycle   56.882  0.383        71.372
+4          Television   52.177  0.526        65.798
+5           Microwave   11.998  0.681        20.994
+6     Air conditioner   10.100  0.681        54.282
+7  Laptop or computer    9.458  0.564        44.050
+8                 Car    6.630  0.595        31.740 
+H = 0.551; without motorcycle 0.628; perfect patterns 49.2%
+observables -> segment: {'acc': 59.57532411490614, 'kappa': np.float64(0.4217491035445263), 'f1': 0.50986725465989, 'within1': np.float64(95.20064399964403), 'recall': [np.float64(60.584811159545914), np.float64(31.796372491552198), np.float64(75.90145386338523), np.float64(58.74827115983297), np.float64(17.51751521276632)]}
+PCA index: {'acc': 44.5625105528295, 'kappa': np.float64(0.2314488167954163), 'f1': 0.38619329698047333, 'within1': np.float64(88.32830489779245), 'recall': [np.float64(43.48942105497298), np.float64(31.244349300288647), np.float64(51.5925036205122), np.float64(47.70044965330803), np.float64(19.070920701312215)]} GB ranked: {'acc': 58.94246058596625, 'kappa': np.float64(0.43080935430763534), 'f1': 0.5427097872762167, 'within1': np.float64(96.10509307842099), 'recall': [np.float64(61.67919208063438), np.float64(42.96720131941975), np.float64(64.71426579245954), np.float64(64.05284048452566), np.float64(37.95227871665526)]}
+importance: {'hhsize': 0.1478, 'own_refrigerator': 0.0126, 'max_school': 0.0114, 'own_motorcycle': 0.0104, 'province': 0.0096, 'own_washing_machine': 0.0084, 'own_car': 0.0082, 'head_age': 0.0073}
+adjusted MC - vulnerable gaps (adjusted, raw): {'Refrigerator': (np.float64(20.883202248722), np.float64(18.384853998454815)), 'Washing machine': (np.float64(17.887067290114857), np.float64(16.06087530327447)), 'Air conditioner': (np.float64(28.786037470785544), np.float64(26.15110121164922)), 'Laptop or computer': (np.float64(22.251998498271874), np.float64(18.4756532861346)), 'Car': (np.float64(23.38707297378344), np.float64(16.192383357618954))}
+                 item  own_pct  owners_m    auc  auc_logit  auc_cons  auc_nodur  auc_income  ap_logit  t_own  la_own_m  expected_m  la_poor_pct     ap  ap_cons  ap_nodur  base_rate  brier  brier_ref  calib  la40_m  lookalike_m  la60_m  la_cons_m  la_nodur_m  la_vuln_pct  la_mcp_pct  la_rural_pct  nonowners_m
+0        Refrigerator   59.227    23.759  0.924      0.923     0.928      0.861       0.771     0.943  0.906     0.395       4.274       46.183  0.943    0.947     0.888      0.592  0.107      0.241  0.999   4.282        3.494   2.702      3.314       4.887       43.553      10.264        56.210       16.356
+1     Washing machine   61.464    24.657  0.913      0.910     0.915      0.855       0.752     0.938  0.906     0.527       4.538       44.186  0.939    0.941     0.890      0.615  0.112      0.237  1.002   4.205        3.380   2.730      3.265       5.297       43.564      12.250        59.390       15.459
+2     Air conditioner   10.100     4.052  0.952      0.951     0.955      0.895       0.876     0.745  0.593     0.544       1.807        1.920  0.740    0.759     0.491      0.101  0.046      0.091  0.992   1.140        0.776   0.524      0.782       0.781       37.041      61.039        23.307       36.064
+3  Laptop or computer    9.458     3.794  0.908      0.909     0.911      0.895       0.803     0.546  0.341     1.607       2.317        2.129  0.541    0.545     0.444      0.095  0.059      0.086  0.984   1.180        0.662   0.325      0.691       0.590       20.802      77.069        21.890       36.321
+4                 Car    6.630     2.660  0.923      0.922     0.940      0.875       0.861     0.559  0.378     0.965       1.567        6.298  0.557    0.653     0.357      0.066  0.041      0.062  0.979   0.881        0.575   0.278      0.489       0.243       28.927      64.775        36.093       37.456
+
+wrote 783 numbers

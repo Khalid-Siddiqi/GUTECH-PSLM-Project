@@ -1,0 +1,195 @@
+# Round specification: HIES 2024-25 (Pakistan Bureau of Statistics)
+#
+# Says WHERE each concept in concepts.yaml is found in this round's raw files, and HOW to read it.
+# It contains no data. Every rule here reproduces the household master file built in
+# "Khalid's Work/0_household_master/build_household_master.ipynb" (Nov 2026).
+#
+# Source types (the full list is in DESIGN.md, section 4):
+#   column       a variable in a household-level file           (file, var; optional codes = "yes" values, labels)
+#   derive       computed from another concept of the same round (from, op, by, mod, labels)
+#   count_persons number of person rows meeting a condition     (where = a person-level binary concept)
+#   any_person   household has at least one person meeting a condition (file, var, codes)
+#   item_count   household owns > 0 of the listed items          (file, item_var, items, var)
+#   item_sum     sum of a money variable over the listed items   (file, item_var, items, var, period)
+#   sum_of       sum of several item_sum parts                     (parts, period)
+#   module       computed by a named module defined under `modules:` below
+# period: year = yearly amount (divided by 12); month = monthly amount.
+
+schema_version: "0.1"
+
+round:
+  id: hies_2024_25
+  name: HIES 2024-25
+  survey: HIES
+  publisher: Pakistan Bureau of Statistics (PBS)
+  fieldwork: {start: 2024-09, end: 2025-06}        # report preface; the acknowledgements give Aug 2025 as the end
+  raw_format: stata
+  coverage: Pakistan excluding AJK and Gilgit-Baltistan (public microdata)
+  expected_households: 30123
+  documents:
+    report: HIES-2024-25-Report-Final-2.pdf
+    questionnaires: [Male-Questionnaire-HIES-2024-25-English.pdf, Female-Questionnaire-HIES-2024-25-English.pdf]
+    manual: Manual-of-Instruction-HIES-2024-25.pdf
+
+ids:
+  household: hhcode          # present in every file except weight.dta
+  psu: prcode
+  person: idc                # person number within the household
+
+# ------------------------------------------------------------------------------------------------ concepts
+concepts:
+  hh.id:          {source: column, file: section_info.dta, var: hhcode}
+  design.psu:     {source: column, file: section_info.dta, var: prcode}
+  design.stratum: {source: derive, from: design.psu, op: floor_div, by: 100000}          # first 3 digits of prcode
+  design.weight:  {source: column, file: weight.dta, var: weight, join_on: prcode}       # weights are given per PSU
+  geo.province:
+    source: derive
+    from: design.psu
+    op: floor_div
+    by: 10000000                                                                           # first digit of prcode
+    labels: {1: kp, 2: punjab, 3: sindh, 4: balochistan, 6: islamabad}
+    note: The raw `province` variable counts Islamabad in Punjab, as PBS tables do; the first digit of prcode separates it.
+  geo.division:
+    source: derive
+    from: design.psu
+    op: floor_div
+    by: 1000000                                                                            # first two digits of prcode
+    labels: {11: Malakand, 12: Hazara, 13: Mardan, 14: Peshawar, 15: Kohat, 16: Bannu, 17: Dera Ismail Khan,
+             21: Rawalpindi, 22: Sargodha, 23: Faisalabad, 24: Gujranwala, 25: Lahore, 26: Sahiwal, 27: Multan,
+             28: Dera Ghazi Khan, 29: Bahawalpur, 31: Larkana, 32: Sukkur, 33: Hyderabad, 34: Mirpur Khas, 35: Karachi,
+             36: Shaheed Benazirabad, 41: Quetta, 42: Zhob, 43: Sibi, 44: Nasirabad, 45: Kalat, 46: Mekran, 47: Rakhshan,
+             48: Loralai, 61: Islamabad}
+    note: "Coding-Scheme-HIES-2024-25-RUralUrban.xlsx: digits 1-3 of prcode are the division (x10) for urban PSUs and the district for rural PSUs, so digits 1-2 give the division for both. 31 divisions in the public data (AJK and GB excluded)."
+  geo.region:     {source: column, file: section_info.dta, var: region, labels: {1: rural, 2: urban}}
+  survey.quarter: {source: derive, from: design.psu, op: floor_div_mod, by: 1000, mod: 10}  # 5th digit of prcode
+
+  person.member:        {source: column, file: plist_roster.dta, var: s1aq10, codes: [1]}
+  person.sex:           {source: column, file: plist_roster.dta, var: s1aq03, labels: {1: male, 2: female}}
+  person.age:           {source: column, file: plist_roster.dta, var: s1aq51}
+  person.relation_head: {source: column, file: plist_roster.dta, var: s1aq02, labels: {1: head}}
+  hh.size:              {source: count_persons, where: person.member}
+
+  # consumption: see modules.consumption
+  cons.total:            {source: module, module: consumption}
+  cons.bought:           {source: module, module: consumption}
+  cons.wages_in_kind:    {source: module, module: consumption}
+  cons.own_production:   {source: module, module: consumption}
+  cons.gifts:            {source: module, module: consumption}
+  cons.imputed_rent:     {source: module, module: consumption}
+  cons.coicop_division:  {source: module, module: consumption}
+
+  # income from work and pensions: see modules.work_income
+  income.work_wage:     {source: module, module: work_income}
+  income.work_business: {source: module, module: work_income}
+  income.work_farm:     {source: module, module: work_income}
+  income.work_other:    {source: module, module: work_income}
+  income.pension:       {source: module, module: work_income}
+
+  # transfers received, Section 8A (yearly amounts)
+  income.remit_domestic:       {source: item_sum, file: sec_8a.dta, item_var: code, items: [802], var: c02, period: year}
+  income.remit_abroad:         {source: item_sum, file: sec_8a.dta, item_var: code, items: [805, 806, 807, 808], var: c02, period: year}
+  income.bisp_govt:            {source: item_sum, file: sec_8a.dta, item_var: code, items: [820, 821], var: c02, period: year}
+  income.assistance:           {source: item_sum, file: sec_8a.dta, item_var: code, items: [812, 813], var: c02, period: year}
+  income.boarders_gifts_sold:  {source: item_sum, file: sec_8a.dta, item_var: code, items: [817, 819], var: c02, period: year}
+  income.zakat:                {source: item_sum, file: sec_8a.dta, item_var: code, items: [811], var: c02, period: year}
+
+  # property income (yearly amounts)
+  income.rent:
+    source: sum_of
+    period: year
+    parts:
+      - {file: sec_9a.dta, item_var: code, items: [901, 902, 903, 904], var: s9aq04}       # land and buildings let out
+      - {file: sec_11ab_nonagri.dta, item_var: code, items: [288, 289], var: s11a}          # business assets let out
+      - {file: sec_10a_agrisheet.dta, item_var: code, items: [197], var: s10c1}             # farm equipment let out
+  income.profit: {source: item_sum, file: sec_9b.dta, item_var: code, items: [953, 960, 970], var: c02, period: year}
+
+  # durable goods, Section 7: number owned now (s7m_b) > 0
+  asset.television:      {source: item_count, file: sec_7.dta, item_var: itc, items: [702], var: s7m_b}
+  asset.lcd_led:         {source: item_count, file: sec_7.dta, item_var: itc, items: [703], var: s7m_b}
+  asset.refrigerator:    {source: item_count, file: sec_7.dta, item_var: itc, items: [704], var: s7m_b}
+  asset.freezer:         {source: item_count, file: sec_7.dta, item_var: itc, items: [705], var: s7m_b}
+  asset.washing_machine: {source: item_count, file: sec_7.dta, item_var: itc, items: [706], var: s7m_b}
+  asset.air_conditioner: {source: item_count, file: sec_7.dta, item_var: itc, items: [708], var: s7m_b}
+  asset.air_cooler:      {source: item_count, file: sec_7.dta, item_var: itc, items: [709], var: s7m_b}
+  asset.fan:             {source: item_count, file: sec_7.dta, item_var: itc, items: [710], var: s7m_b}
+  asset.sewing_machine:  {source: item_count, file: sec_7.dta, item_var: itc, items: [714], var: s7m_b}
+  asset.solar_panel:     {source: item_count, file: sec_7.dta, item_var: itc, items: [724], var: s7m_b}
+  asset.bicycle:         {source: item_count, file: sec_7.dta, item_var: itc, items: [727], var: s7m_b}
+  asset.motorcycle:      {source: item_count, file: sec_7.dta, item_var: itc, items: [728], var: s7m_b}
+  asset.scooter:         {source: item_count, file: sec_7.dta, item_var: itc, items: [729], var: s7m_b}
+  asset.car:             {source: item_count, file: sec_7.dta, item_var: itc, items: [730], var: s7m_b}
+  asset.tractor:         {source: item_count, file: sec_7.dta, item_var: itc, items: [733], var: s7m_b}
+
+  # digital access
+  digital.mobile_any:     {source: any_person, file: sec_02c_ict.dta, var: s2cq02, codes: [1, 2, 3]}   # 1 mobile, 2 smartphone, 3 both
+  digital.smartphone_any: {source: any_person, file: sec_02c_ict.dta, var: s2cq02, codes: [2, 3]}
+  digital.internet_home:
+    source: column
+    file: sec_05m1_housingchar.dta
+    var: s5m1q111a
+    codes: [1]
+    note: In this round, households with internet are 99.9% (weighted) the same as households where a member owns a smartphone; home internet is mostly mobile data.
+  digital.desktop: {source: column, file: sec_05m1_housingchar.dta, var: s5m1q115a, codes: [1]}
+  digital.laptop:  {source: column, file: sec_05m1_housingchar.dta, var: s5m1q116a, codes: [1]}
+  digital.tablet:  {source: column, file: sec_05m1_housingchar.dta, var: s5m1q117a, codes: [1]}
+
+# ------------------------------------------------------------------------------------------------ modules
+modules:
+
+  consumption:
+    file: sec_6a_consum_exp.dta
+    item_var: itc
+    item_min: 10000                     # codes below 10000 are page and section totals, not items
+    vars: {bought: v1, wages_in_kind: v2, own_production: v3, gifts: v4}
+    coicop_division: {op: floor_div, by: 10000}       # first 1-2 digits of the item code
+    imputed_rent_items: [42101]
+    # Recall period of each item, by questionnaire part. Rules are checked in this order; the first match wins.
+    # match keys: div100 = item code // 100 in list; div1000 = item code // 1000 in list;
+    #             ranges = inclusive [low, high] ranges; codes = exact codes.
+    recall:
+      - part: A
+        days: 14
+        match:
+          div100: [112, 113, 114, 116, 117, 122]
+          ranges: [[11801, 11810], [11901, 11908]]
+      - part: B
+        months: 1
+        match:
+          div100: [111, 115, 121, 561, 1211, 1212, 1213]
+          ranges: [[11909, 11912], [110000, 110999]]
+      - part: C
+        months: 1
+        match:
+          div1000: [22, 45]
+          div100: [441, 442]
+      - part: E
+        months: 12
+        match:
+          div1000: [51]
+          div100: [522, 911]
+          ranges: [[53103, 53107], [54104, 54107]]
+          codes: [55101, 55201, 71101, 82101, 123102, 123103]
+      - part: D
+        months: 12
+        match: default
+
+  work_income:
+    file: sec_1b_emp_income.dta
+    level: person
+    vars:
+      main_job_year: s1bq08          # cash earned last year, main job
+      main_job_month: s1bq06         # cash earned last month, used when the yearly figure is missing ...
+      months_worked: s1bq07          # ... multiplied by months worked (missing = 12, limited to 1-12)
+      second_job_year: s1bq10
+      other_work_year: s1bq11
+      wages_in_kind_sold_year: s1bq12
+      pension_year: s1bq13
+    status:
+      main: {var: s1bq02, groups: {wage: [4, 5], business: [1, 2, 3, 6], farm: [7, 8, 9, 10]}}
+      second: {var: s1bq91, groups: {wage: [4, 5], business: [1, 2, 3, 6], farm: [7, 8, 9, 10]}}
+    rules:
+      - main job earnings go to the group of the main status; other statuses (student, pensioner, landlord, ...) go to income.work_other
+      - second job earnings go to the group of the second-job status, or of the main status if that is missing
+      - other work goes to the main-status group, or to wages if the main status is not a work status
+      - wages in kind sold go to wages; pensions (s1bq13) go to income.pension
+      - negative or missing amounts count as 0; household total = sum over members, divided by 12

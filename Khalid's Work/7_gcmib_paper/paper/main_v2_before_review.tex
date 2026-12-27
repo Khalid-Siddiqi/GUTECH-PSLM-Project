@@ -1,0 +1,419 @@
+% GCMIB 2027 (Lahore, 26 January 2027), ICLBM. Track: Marketing Strategies and Consumer Insights.
+% Format: ICLBM proceedings style (IEEE two-column conference layout, numbered references).
+%
+% Build:  pdflatex main && bibtex main && pdflatex main && pdflatex main
+% Every number comes from numbers.tex and the tab_*.tex files written by ../analysis.py. Do not type numbers by hand.
+% The earlier article-style version is kept as main_v1_article_style.tex.
+
+\documentclass[conference,a4paper,10pt]{IEEEtran}
+\usepackage{cite}
+\usepackage{graphicx,booktabs,amsmath}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\graphicspath{{../figures/}}
+\renewcommand{\IEEEkeywordsname}{Keywords}
+
+\input{numbers}
+\newcommand{\V}[1]{\csname n@#1\endcsname}   % a number computed by analysis.py
+
+\begin{document}
+
+\title{CONSUMER SEGMENTATION OF PAKISTANI HOUSEHOLDS USING WORLD BANK POVERTY LINES AND MACHINE LEARNING: EVIDENCE
+FROM HIES 2024--25}
+
+\author{\IEEEauthorblockN{\textsuperscript{1}KHALID KHURSHID SIDDIQUI, \textsuperscript{2}JAWAID ABDUL GHANI}
+\IEEEauthorblockA{\textsuperscript{1,2}Al-Ghazali University, Karachi, Pakistan\\
+E-mail: \textsuperscript{1}khalid.siddiqui@agu.edu.pk}}
+
+\maketitle
+
+\begin{abstract}
+Pakistan is commonly described as a low-income market, a view that rests largely on national averages and cash income.
+This study examines the size and characteristics of Pakistan's consumer segments using household microdata from the
+Household Integrated Economic Survey (HIES) 2024--25, covering \V{nsample} households that represent \V{hhM} million
+households. Monthly consumption per person, including imputed rent, own production and in-kind receipts, was converted
+to 2023 purchasing power parity (PPP) dollars, and households were classified into five segments using the World Bank's
+international poverty lines. Weighted K-means clustering and K-nearest neighbours (KNN) classification were used to
+validate the segments, Mokken scaling was applied to durable ownership, and gradient boosting models were used to
+estimate latent demand. The results show that \V{aboveHH}\% of households (\V{aboveHHM} million) consume above the World
+Bank poverty line for lower-middle-income countries and account for \V{aboveCons}\% of household consumption, while
+\V{mcpHH}\% are middle class or affluent. Two of the four K-means boundaries fall within 1\% of the World Bank lines,
+and KNN recovers the segment of \V{knnAcc}\% of households from their spending pattern. Durable ownership forms a
+strong cumulative scale (H = \V{H}), and \V{fridgeLook} million non-owning households resemble refrigerator owners. The
+study provides practical implications for segment-based targeting in Pakistan's consumer market.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Consumer Behaviour, Durable Goods, Machine Learning, Market Segmentation, Pakistan.
+\end{IEEEkeywords}
+
+% =====================================================================================================================
+\section{Introduction}
+
+Pakistan is the world's fifth most populous country and is classified by the World Bank as a lower-middle-income
+economy. In business and policy discussions it is often treated as a single low-income market. National averages,
+however, conceal the distribution of purchasing power across households, and it is this distribution that determines
+which products can be sold, to whom and through which channels. A country with a low average income can still contain
+millions of households that purchase refrigerators, washing machines, smartphones and cars.
+
+Market segmentation divides a heterogeneous market into groups of consumers who respond in similar ways to a marketing
+mix \cite{smith1956,wedel2000}. In emerging economies, segmentation is usually based on income or socio-economic
+classifications, and the size of the middle class depends heavily on the thresholds chosen
+\cite{banerjee2008,ravallion2010,kharas2010}. Most estimates also rely on cash income, which omits the value of owner-occupied
+housing and home-produced food. These omissions are large in Pakistan, where most households own their homes and many
+rural households consume their own produce.
+
+Recent studies of household consumption in Pakistan have estimated demand systems and food consumption patterns
+\cite{shamim2007,hayat2023}, and Ghani \cite{ghani2014} described how Pakistan's middle class consumes, earns and saves
+using data for 2010--11. However, no recent study has measured Pakistan's consumer segments with internationally
+comparable thresholds, validated them with data-driven methods, or estimated the latent demand for durable goods within
+each segment. This study addresses this gap using the most recent nationally representative household survey, HIES
+2024--25 \cite{pbs2025}.
+
+This study aims to (1) estimate the size and consumption of Pakistan's consumer segments, defined by the World Bank's
+international poverty lines; (2) examine whether these segments are supported by data-driven methods, using K-means
+clustering and KNN classification; (3) analyse durable ownership in each segment and the order in which households
+acquire durable goods; and (4) estimate the number of non-owning households that resemble current owners of selected
+durable goods.
+
+% =====================================================================================================================
+\section{Literature Review}
+
+\subsection{Definition of the Middle Class}
+The middle class is usually defined by consumption or income per person per day, but the thresholds vary widely.
+Banerjee and Duflo \cite{banerjee2008} studied households living on \$2--10 per day, while Ravallion \cite{ravallion2010}
+described the \$2--13 range as the developing world's vulnerable middle class. Kharas \cite{kharas2010} used a lower
+bound of \$10 per day for the global middle class. L\'opez-Calva and Ortiz-Juarez \cite{lopezcalva2014} defined the
+middle class by a low probability of falling back into poverty, which places a large ``vulnerable'' group between the
+poor and the middle class. The World Bank now publishes a family of international lines: \$3.00 per day for extreme
+poverty, \$4.20 and \$8.30 for poverty in lower- and upper-middle-income countries \cite{wb2025lines}, and a \$28
+prosperity standard \cite{wbpgap}, all in 2021 PPP dollars. These official lines are used in this study because they
+are internationally comparable.
+
+For Pakistan, Durr-e-Nayab \cite{nayab2011} estimated the middle class using a multidimensional index, and Ghani
+\cite{ghani2014} analysed the consumption, income, savings and durable ownership of the middle class using PSLM 2010--11.
+
+\subsection{Market Segmentation in Emerging Markets}
+Segmentation research recommends that segments be measurable, substantial and accessible \cite{wedel2000}. Clustering
+methods are the most common statistical tools for identifying segments. Prahalad \cite{prahalad2004} argued that
+low-income markets in developing countries are large and profitable when firms adapt products, pack sizes and payment
+terms to the needs of these consumers.
+
+\subsection{Order of Acquisition of Durable Goods}
+Households tend to acquire durable goods in a predictable order. Paroush \cite{paroush1965} showed that ownership
+patterns form a cumulative scale, and Kasulis et al. \cite{kasulis1979} used acquisition patterns to predict the next
+durable good a household is likely to buy. Mokken scaling \cite{mokken1971} provides a test of such cumulative
+patterns through Loevinger's coefficient $H$.
+
+\subsection{Household Consumption Studies in Pakistan}
+Shamim and Ahmad \cite{shamim2007} estimated Engel curves for urban and rural households using HIES 2001--02 and found
+that durables, poultry and fruit behave as luxuries in rural areas. Hayat et al. \cite{hayat2023} estimated food demand
+elasticities using HIES 2018--19. These studies describe how consumption responds to income, but they do not size consumer
+segments as markets or estimate the demand for durable goods within segments.
+
+% =====================================================================================================================
+\section{Methodology}
+
+\subsection{Data}
+The study uses HIES 2024--25, conducted by the Pakistan Bureau of Statistics between October 2024 and June 2025
+\cite{pbs2025}. The survey covers the four provinces and Islamabad. The sample of \V{nsample} households carries weights
+that sum to \V{hhM} million households and \V{popM} million people. The household is the unit of analysis, because it
+is the unit that purchases durable goods. All shares are percentages of households, weighted by the household weight.
+Population shares are reported where they differ.
+
+\subsection{Measurement of Consumption}
+Household consumption is the sum of about 285 items recorded in Section 6A of the survey, converted to monthly values.
+It includes purchases, wages received in kind, own production, gifts, and the imputed rent of owner-occupied homes,
+following standard guidelines for consumption aggregates \cite{deaton1997,deaton2002}. Consumption is divided by
+household size and converted to dollars per person per day at \$1 = Rs \V{rate}. This rate is the World Bank's 2023 PPP
+conversion factor for private consumption, adjusted to the survey period by Pakistan's consumer price index
+\cite{wdi}. All monetary values in this paper are in 2023 PPP dollars.
+
+\subsection{Definition of Segments}
+The World Bank lines are available only in 2021 PPP dollars, which is the latest PPP round used by the World Bank.
+Because the currency of this study is 2023 PPP dollars, the lines were converted using US consumer price inflation
+between 2021 and 2023, a factor of \V{usInfl} \cite{bls}. Households were classified into five segments: extreme poor
+(below \$\V{lineA}), poor (\$\V{lineA}--\V{lineB}), vulnerable (\$\V{lineB}--\V{lineC}), middle class
+(\$\V{lineC}--\V{lineD}) and affluent (above \$\V{lineD}). These correspond to the World Bank lines of \$3.00, \$4.20,
+\$8.30 and \$28 in 2021 PPP dollars.
+
+\subsection{Validation of Segments}
+Two methods were used to examine whether the segments are supported by the data. First, a weighted K-means model
+\cite{lloyd1982} with five clusters was fitted to log consumption per person, independently of the World Bank lines.
+The boundary between two clusters lies halfway between their centres on the log scale. Second, a KNN classifier
+\cite{cover1967} was trained on 75\% of households to predict each household's segment and tested on the remaining
+25\%. The classifier was estimated twice, first with log spending per person in 12 consumption categories and then
+with the budget shares of the same categories. The number of neighbours was selected on a validation sample, and
+accuracy was weighted by household weights. Standard errors of the main shares account for the stratified and
+clustered survey design \cite{wolter2007}.
+
+\subsection{Durable Ownership and Adoption Ladder}
+Ownership was measured as the share of households owning at least one unit of each durable good in Section 7 of the
+survey, a laptop or desktop computer, and, for any household member, a smartphone, internet use in the last three
+months and a bank or mobile-money account. Ownership in 2024--25 was compared with the 2010--11 figures reported by
+Ghani \cite{ghani2014}.
+
+For nine durable goods ordered by ownership, a Guttman error occurs when a household owns a less common good $j$ but
+not a more common good $i$. Loevinger's coefficient is
+\begin{equation}
+H = 1 - \frac{\sum_{i<j} F_{ij}}{\sum_{i<j} p_j (1-p_i)},
+\end{equation}
+where $F_{ij}$ is the weighted share of households making the error and $p_j(1-p_i)$ is the share expected if ownership
+were independent. Values of $H \geq 0.5$ indicate a strong scale \cite{mokken1971}.
+
+\subsection{Look-alike Demand Model}
+For five durable goods (refrigerator, washing machine, air conditioner, laptop or computer, and car), a gradient
+boosting classifier \cite{friedman2001,pedregosa2011} was used to predict ownership from 31 household characteristics.
+These include consumption per person, household size and composition, location, province, the head's education, age
+and sex, the number of earners, remittances, business and home ownership, digital and financial access, and ownership
+of the other durables. Predictions were obtained by five-fold cross-validation, so that each household was scored by a
+model that did not use it in training. A non-owner with a predicted probability of at least 0.5 was classified as a
+look-alike household, following the logic of audience extension in online advertising \cite{shen2015}. Model
+performance was measured by the weighted area under the ROC curve (AUC) and compared with a logistic model that uses
+consumption alone.
+
+% =====================================================================================================================
+\section{Results}
+
+\subsection{Size of Consumer Segments}
+Table~\ref{tab:segments} and Fig.~\ref{fig:segments} present the five segments. Of all households, \V{aboveHH}\% (95\%
+CI: \V{aboveLo}--\V{aboveHi}), or \V{aboveHHM} million, consume above the World Bank poverty line for lower-middle-income
+countries. These households account for \V{aboveCons}\% of household consumption, or \$\V{aboveConsBn} billion per year.
+The middle class and affluent segments together contain \V{mcpHH}\% of households (95\% CI: \V{mcpLo}--\V{mcpHi}), or
+\V{mcpHHM} million, and account for \V{mcpCons}\% of consumption. The vulnerable segment is the largest, with \V{hhM3}
+million households (\V{hh3}\%) and \$\V{consBn3} billion of annual consumption.
+
+\begin{table*}[t]
+\centering
+\caption{Consumer Segments in Pakistan, HIES 2024--25}
+\label{tab:segments}
+\small
+\input{tab_segments}
+
+\vspace{3pt}
+\footnotesize
+Note: Lines in 2023 PPP dollars per person per day: \$\V{lineA}, \V{lineB}, \V{lineC} and \V{lineD} (World Bank lines
+of \$3.00, 4.20, 8.30 and 28 in 2021 PPP). HH = households; Size = average household size; \$/day = consumption per
+person per day; \% cons.\ = share of total household consumption (\$\V{totConsBn} billion per year).
+\end{table*}
+
+The share of the population in the upper segments is smaller than the share of households, because better-off
+households are smaller. A middle-class household has \V{size4} members on average, compared with \V{size1} in an
+extreme-poor household. The middle class and affluent segments therefore contain \V{mcpHH}\% of households but
+\V{mcpPop}\% of the population.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig1_segments}
+\caption{Share of households, people and consumption in each segment.}
+\label{fig:segments}
+\end{figure}
+
+Table~\ref{tab:sens} and Fig.~\ref{fig:sens} show the share of households at or above each World Bank line. The middle
+class and affluent segments make up \V{mcpUrban}\% of urban and \V{mcpRural}\% of rural households. However,
+\V{mcpRuralShare}\% of these households and \V{aboveRuralShare}\% of all households above the lower-middle-income line
+live in rural areas. By province, the share of middle-class and affluent households is \V{mcpislamabad}\% in Islamabad,
+\V{mcppunjab}\% in Punjab, \V{mcpsindh}\% in Sindh, \V{mcpkp}\% in Khyber Pakhtunkhwa and \V{mcpbalochistan}\% in
+Balochistan.
+
+\begin{table}[t]
+\centering
+\caption{Households at or above each World Bank line}
+\label{tab:sens}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{tab_sensitivity}
+
+\vspace{3pt}
+\raggedright
+Note: Lines are converted from 2021 to 2023 PPP dollars by US CPI inflation (\V{usInfl}). LMIC/UMIC = lower/upper-middle-income
+countries.
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig2_sensitivity}
+\caption{Share of households (solid) and people (dashed) at or above each line. Dotted lines mark the World Bank lines.}
+\label{fig:sens}
+\end{figure}
+
+The measurement of consumption has a large effect on these results. Non-cash consumption accounts for \V{imputedShare}\%
+of total consumption, of which imputed rent accounts for \V{imputedRentShare} percentage points. If only cash purchases
+were counted, \V{extCash}\% of households would fall in the extreme-poor segment instead of \V{hh1}\%, and the share
+above the lower-middle-income line would fall from \V{aboveHH}\% to \V{aboveCash}\%.
+
+\subsection{Validation of Segments}
+The K-means model, estimated without reference to the World Bank lines, placed its four boundaries at \$\V{km1},
+\$\V{km2}, \$\V{km3} and \$\V{km4} per person per day. The first boundary differs from the World Bank extreme poverty
+line (\$\V{lineA}) by \V{kmGapA}\%, and the third boundary differs from the upper-middle-income line (\$\V{lineC}) by
+\V{kmGapC}\%. The share of households above the third K-means boundary (\V{mcpKM}\%) is close to the share in the middle
+class and affluent segments (\V{mcpHH}\%).
+
+The KNN classifier trained on spending per person in 12 categories assigned \V{knnAcc}\% of test households to the
+correct segment and \V{knnWithin}\% to the correct or an adjacent segment. A model that always predicts the largest
+segment would be correct for \V{knnBase}\%. When only budget shares were used, accuracy fell to \V{knnShAcc}\%, with
+\V{knnShWithin}\% within one segment. This indicates that segments differ mainly in the amount spent on each category
+and less in the composition of spending.
+
+\subsection{Consumption Patterns}
+Table~\ref{tab:budget} reports budget shares by segment. The share of food falls from \V{food1}\% in the extreme-poor
+segment to \V{food5}\% in the affluent segment. The shares of housing, transport, education, restaurants and
+furnishings rise with consumption.
+
+\begin{table}[t]
+\centering
+\caption{Budget Shares by Segment (\% of Consumption)}
+\label{tab:budget}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{tab_budget}
+\end{table}
+
+\subsection{Durable Ownership}
+Fig.~\ref{fig:own} shows ownership by segment. Mobile phones are owned by \V{mobileAll}\% of households. In the
+vulnerable segment, \V{smart3}\% of households own a smartphone, \V{wm3}\% a washing machine and \V{fridge3}\% a
+refrigerator, and \V{bank3}\% have a bank or mobile-money account. In the middle class, ownership of these items ranges
+from \V{bank4}\% to \V{smart4}\%. Air conditioners (\V{ac4}\%), laptops or computers (\V{pc4}\%) and cars (\V{car4}\%) are
+owned by a minority of middle-class households and by a majority of affluent households for air conditioners
+(\V{ac5}\%) and cars (\V{car5}\%). Ownership of solar panels is similar across segments (\V{solar1}--\V{solar5}\%).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig3_ownership}
+\caption{Ownership of durable goods and digital and financial access by segment (\% of households).}
+\label{fig:own}
+\end{figure}
+
+Ownership has increased considerably since 2010--11 (Fig.~\ref{fig:diff}). The share of households owning a motorcycle
+increased from \V{motoTen}\% to \V{motoNow}\%, a refrigerator from \V{fridgeTen}\% to \V{fridgeNow}\%, a washing machine
+from \V{wmTen}\% to \V{wmNow}\%, and a mobile phone from \V{mobileTen}\% to \V{mobileNow}\%. Television ownership
+decreased slightly, from \V{tvTen}\% to \V{tvNow}\%.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig4_diffusion}
+\caption{Durable ownership in Pakistan, 2010--11 \cite{ghani2014} and 2024--25 (\% of households). Labels show the change
+in percentage points.}
+\label{fig:diff}
+\end{figure}
+
+\subsection{Adoption Ladder}
+Table~\ref{tab:ladder} reports the results of the Mokken scale analysis. The scale coefficient is $H = \V{H}$, which
+indicates a strong scale, and \V{perfect}\% of households have a perfectly cumulative ownership pattern. The order of
+acquisition runs from smartphone, washing machine, refrigerator and television to microwave, air conditioner, laptop and
+car. The motorcycle has the lowest item coefficient ($H_i = \V{HiMoto}$), while the other items range from \V{HiMin} to
+\V{HiMax}. Without the motorcycle, $H$ increases to \V{Hnomoto}. The average number of ladder items owned increases
+from \V{rung1} in the extreme-poor segment to \V{rung3} in the vulnerable segment, \V{rung4} in the middle class and
+\V{rung5} in the affluent segment.
+
+\begin{table}[t]
+\centering
+\caption{Durable Adoption Ladder (Mokken Scale Analysis)}
+\label{tab:ladder}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{tab_ladder}
+
+\vspace{3pt}
+\raggedright
+Note: $H_i$ = item scalability; last column = \% owning the item among households owning the item one rung below.
+\end{table}
+
+\subsection{Latent Demand}
+Table~\ref{tab:look} reports the look-alike models. The AUC ranges from \V{aucMin} to \V{aucMax}, compared with
+\V{aucIncMin}--\V{aucIncMax} for the models based on consumption alone. The average predicted probability is between
+\V{carCalib} and \V{wmCalib} times the observed ownership rate. Among non-owners, \V{fridgeLook} million households
+resemble refrigerator owners and \V{wmLook} million resemble washing machine owners (Fig.~\ref{fig:look}); \V{fridgeLookVuln}\%
+and \V{wmLookVuln}\% of these households, respectively, are in the vulnerable segment. For air conditioners, laptops
+and cars, the numbers of look-alike households are \V{acLook}, \V{pcLook} and \V{carLook} million, and
+\V{acLookMCP}--\V{pcLookMCP}\% of them are in the middle class or affluent segments.
+
+\begin{table}[t]
+\centering
+\caption{Look-alike Demand Models (Million Households)}
+\label{tab:look}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tab_lookalike}
+
+\vspace{3pt}
+\raggedright
+Note: AUC$_{\mathrm{inc}}$ = model using consumption only. Look-alike = non-owners with predicted probability
+$\geq 0.5$. Expected = sum of predicted probabilities among non-owners.
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig5_lookalike}
+\caption{Owners, look-alike non-owners and other non-owners of five durable goods (million households).}
+\label{fig:look}
+\end{figure}
+
+\subsection{Income Sources and Wealth}
+Remittances from abroad are received by \V{remit4}\% of middle-class households and \V{remit5}\% of affluent households,
+compared with \V{remit1}\% of extreme-poor households, and they account for \V{remitShareMCP}\% of the income of the
+middle class and affluent segments. A non-farm business is run by \V{bizMCP}\% of these households. The Benazir Income
+Support Programme reaches \V{bisp1}\% of extreme-poor households and \V{bisp4}\% of middle-class households. The median
+value of household assets is \$\V{assetMedAll} thousand, ranging from \$\V{assetMed1} thousand in the extreme-poor
+segment to \$\V{assetMed3} thousand in the vulnerable segment, \$\V{assetMed4} thousand in the middle class and
+\$\V{assetMed5} thousand in the affluent segment.
+
+% =====================================================================================================================
+\section{Discussion and Implications}
+
+\subsection{Discussion of Key Findings}
+This study examined the size and characteristics of Pakistan's consumer segments using the World Bank's international
+lines. Several findings emerged. First, a majority of Pakistani households consume above the World Bank poverty line for
+lower-middle-income countries, and the vulnerable segment is the largest segment by both households and consumption.
+This is consistent with Ravallion \cite{ravallion2010} and L\'opez-Calva and Ortiz-Juarez \cite{lopezcalva2014}, who
+identified a large vulnerable group between the poor and the middle class in developing countries.
+
+Second, the K-means boundaries are close to two of the World Bank lines. This suggests that the international lines are
+also meaningful for segmenting Pakistani households, and not only for measuring poverty. The KNN results show that
+households within a segment have similar spending levels, while the composition of spending changes gradually across
+segments, as predicted by Engel's law \cite{shamim2007}.
+
+Third, durable ownership follows a strong cumulative order, which supports the findings of Paroush \cite{paroush1965}
+and Kasulis et al. \cite{kasulis1979} in a large emerging market. The motorcycle does not fit this order well, which may
+reflect its use as a means of transport for work, particularly in rural areas. Fourth, the increase in ownership of
+refrigerators, washing machines and motorcycles since 2010--11 \cite{ghani2014} indicates that the consumer market has
+expanded considerably over the past fourteen years. Finally, excluding non-cash consumption would substantially
+understate the size of the consumer segments.
+
+\subsection{Managerial Implications}
+The results have several implications for marketers. Market size in Pakistan should be estimated at the household level
+and with complete consumption, because cash-based estimates omit \V{imputedShare}\% of consumption. The vulnerable
+segment, with \V{hhM3} million households, is the main market for basic durable goods such as refrigerators and washing
+machines. Because food still accounts for \V{food3}\% of its spending, instalment plans, entry-level models and value
+brands are likely to be effective for this segment. Air conditioners, laptops, microwaves and cars are the next
+purchases for the middle class, where ownership of these goods is between \V{car4}\% and \V{micro4}\%, and look-alike
+models can be used to identify prospective buyers. Smartphones and bank or mobile-money accounts are common in the
+vulnerable and middle-class segments, which supports the use of mobile marketing, e-commerce and digital payments.
+Since about half of the households above the lower-middle-income line live in rural areas, distribution strategies
+should not be limited to large cities. The adoption ladder can also guide cross-selling, since households that own a
+lower-ranked good are the most likely buyers of the next good.
+
+\subsection{Limitations and Future Research}
+This study is based on a single cross-section. The adoption ladder therefore describes ownership patterns rather than
+observed purchase sequences, and look-alike status measures similarity to owners rather than purchase intention.
+Ownership data do not record the quality or age of durable goods. Household surveys tend to under-represent the
+richest households \cite{deaton1997}, so the affluent segment is probably underestimated. Segment sizes also depend on
+the PPP rate and on the conversion of the World Bank's 2021 lines to 2023 dollars. The comparison with 2010--11 relies
+on published figures whose definitions may differ slightly. Future research could use a harmonised series of HIES
+rounds since 2001--02 to analyse how Pakistan's consumer segments and the order of durable acquisition have changed
+over time.
+
+% =====================================================================================================================
+\section{Conclusion}
+This study used HIES 2024--25 to examine Pakistan's consumer segments with the World Bank's international lines,
+measured in 2023 PPP dollars. The results show that \V{aboveHH}\% of households consume above the World Bank poverty
+line for lower-middle-income countries and that \V{mcpHH}\% are middle class or affluent. The segments are supported
+by K-means clustering and KNN classification, durable ownership follows a strong cumulative order, and look-alike models
+identify the households most likely to purchase selected durable goods. These findings indicate that Pakistan should
+be viewed as a segmented consumer market rather than a uniformly low-income one, and they provide a data-driven basis
+for segment-based marketing decisions.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

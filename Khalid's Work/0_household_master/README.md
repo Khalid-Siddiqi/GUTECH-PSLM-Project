@@ -103,6 +103,34 @@ The census % rural figures are rounded to whole numbers in the census releases.
   - [Dawn, 2023 census results](https://www.dawn.com/news/1768626/population-surpasses-240m-new-census-shows).
 - **Households and household size differ slightly between PBS releases** (38.29 or 38.32 million; 6.3 or 6.33 people). Neither difference changes any conclusion.
 
+## Districts and divisions: HIES compared with Census 2023
+
+Script: [`districts_vs_census_2023.py`](districts_vs_census_2023.py). It reads PBS Census 2023 Table 1 for each province ([`census_2023/`](census_2023/), downloaded from [pbs.gov.pk/result-excel](https://pbs.gov.pk/result-excel/)) and the HIES coding scheme. It writes [`tables/districts_hies_vs_census_2023.csv`](tables/districts_hies_vs_census_2023.csv), [`tables/divisions_hies_vs_census_2023.csv`](tables/divisions_hies_vs_census_2023.csv) and the chart below.
+
+![HIES vs census](charts/hies_vs_census_districts_divisions.png)
+
+**How many districts?**
+- **Census 2023:** 136 districts in the four provinces and Islamabad (Punjab 36, KP 35, Balochistan 34, Sindh 30, Islamabad 1), in 30 divisions plus Islamabad.
+- **HIES coding scheme:** the same 136 districts, name for name, plus 20 in AJK and Gilgit-Baltistan (156 in total). AJK and Gilgit-Baltistan are not in the public data.
+- Counts of about 169–173 "districts of Pakistan" include AJK and Gilgit-Baltistan and districts created after the census. Neither the census nor HIES uses those.
+
+**Which geography each household has:**
+- **Rural households** have their district (digits 1–3 of `prcode`). 127 districts have a sample.
+  - Six districts are entirely urban (Lahore and five Karachi districts), so they have no rural sample.
+  - Three were not sampled in 2024-25: North and South Waziristan, and Awaran.
+- **Urban households** have only their division (digits 1–3 of `prcode` = division × 10). This is confirmed by PBS's urban coding sheet, which lists divisions, not districts.
+- **The division is therefore the smallest unit that covers every household.** That is why the analyses use the 31 divisions.
+
+**Do the weighted numbers agree with the census?**
+
+| Level | HIES ÷ census households | Comment |
+|---|---|---|
+| Pakistan | 1.04 | About what population growth from March 2023 to 2024-25 predicts |
+| Divisions | 0.70 (Dera Ismail Khan) to 1.11 (Lahore) | Every Punjab division is 9–11% above the census. Interior Sindh is 4–6% below (Karachi 3% above) and Balochistan 10–13% below. Northern KP is 7–9% above and southern KP (Dera Ismail Khan, Kohat, Bannu) 17–30% below. The pattern is consistent within each province, which suggests it comes from the population figures behind the weights rather than from sampling noise. |
+| Rural districts | median 1.08; 84% within ±20% of the growth-adjusted census | Districts with one or two sample PSUs depart widely: Kurram and Orakzai 0.18, Gwadar 2.6, Lasbela 2.3 |
+
+Sample per rural district: median 128 households; 47 districts have fewer than 100. **District estimates would therefore be rural-only, and most would be too imprecise to publish.** PBS's district-level survey is PSLM-DLS, not HIES.
+
 ## Using the file
 
 ```python

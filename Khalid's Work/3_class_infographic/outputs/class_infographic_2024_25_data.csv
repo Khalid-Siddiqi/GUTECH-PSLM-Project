@@ -1,0 +1,8 @@
+class,range_usd_day,households_m,pct_households,people_per_household,consumption_usd_bn,pct_consumption,consumption_usd_per_household,main_source_pct: Wages & salaries,main_source_pct: Own business,main_source_pct: Farming & livestock,main_source_pct: Remittances,"main_source_pct: Pension, BISP & other",main_source_pct: No cash income,own_pct: Motorcycle,own_pct: Fridge,own_pct: Washing machine,own_pct: TV,own_pct: Solar panel,own_pct: Air conditioner,own_pct: Car,"own_pct: Smartphone &
+internet",own_pct: Laptop or computer
+Lower,< $3,4.64,11.58,7.72,31.68,5.50,6821.23,74.19,9.28,9.37,4.80,2.24,0.13,33.09,17.95,22.16,19.52,25.88,0.15,0.15,36.20,0.67
+Lower-middle,$3–6,17.58,43.81,6.50,182.15,31.61,10363.61,60.27,14.89,11.20,9.70,3.79,0.16,51.20,48.59,52.33,42.08,24.05,1.68,1.41,62.52,3.41
+Middle,$6–10,10.73,26.75,5.39,160.34,27.82,14939.25,50.05,17.79,10.94,14.99,6.09,0.14,65.74,75.42,76.18,64.00,21.91,9.62,5.47,81.80,9.94
+Upper-middle,$10–20,5.56,13.86,4.56,121.50,21.08,21856.33,43.83,18.58,9.62,18.49,9.04,0.44,73.90,86.20,85.92,77.81,22.42,30.99,17.78,89.16,25.65
+Upper,> $20,1.60,4.00,4.09,80.59,13.98,50252.82,42.01,18.75,8.38,15.80,14.02,1.05,69.74,93.39,92.10,89.46,29.43,61.99,51.74,94.75,41.83
+All households,,40.12,100.00,5.98,576.26,100.00,14365.00,56.14,15.68,10.59,12.01,5.36,0.22,56.88,59.23,61.46,52.18,23.68,10.10,6.63,69.61,9.46

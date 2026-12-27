@@ -1,0 +1,193 @@
+item,unit (per person per month),group,sample_households,sample_psus,amount,amount lo,amount hi,% households consuming,% lo,% hi
+Wheat & flour,kg,Karachi,1964,168,5.235,5.019,5.451,98.153,97.518,98.788
+Wheat & flour,kg,Lahore,1374,116,5.175,4.985,5.365,98.301,97.638,98.963
+Wheat & flour,kg,Faisalabad,542,48,6.916,6.626,7.206,98.076,96.844,99.308
+Wheat & flour,kg,Rawalpindi,499,44,5.940,5.546,6.334,96.447,93.189,99.706
+Wheat & flour,kg,Gujranwala,627,56,6.050,5.722,6.378,98.383,97.286,99.480
+Wheat & flour,kg,Multan,429,36,7.785,7.280,8.289,99.306,98.543,100.069
+Wheat & flour,kg,Hyderabad,499,43,5.322,4.905,5.739,99.419,98.777,100.061
+Wheat & flour,kg,Peshawar,854,76,6.376,6.139,6.613,94.277,92.428,96.125
+Wheat & flour,kg,Quetta,522,44,7.095,6.581,7.608,95.816,91.650,99.982
+Wheat & flour,kg,Islamabad,91,8,6.649,5.730,7.567,97.727,93.273,102.182
+Wheat & flour,kg,Other towns,3559,302,6.734,6.564,6.905,98.709,98.268,99.151
+Wheat & flour,kg,All urban,10960,941,6.040,5.950,6.129,98.223,97.888,98.558
+Rice,kg,Karachi,1964,168,1.055,0.990,1.119,93.446,91.376,95.517
+Rice,kg,Lahore,1374,116,0.961,0.921,1.001,96.786,95.819,97.752
+Rice,kg,Faisalabad,542,48,0.619,0.562,0.675,93.627,91.382,95.872
+Rice,kg,Rawalpindi,499,44,0.539,0.492,0.587,90.906,86.687,95.124
+Rice,kg,Gujranwala,627,56,1.393,1.314,1.473,97.711,96.379,99.043
+Rice,kg,Multan,429,36,0.371,0.332,0.411,92.572,89.465,95.678
+Rice,kg,Hyderabad,499,43,1.076,0.602,1.550,98.256,97.231,99.281
+Rice,kg,Peshawar,854,76,0.434,0.377,0.490,94.357,92.567,96.146
+Rice,kg,Quetta,522,44,0.531,0.422,0.640,83.592,77.885,89.298
+Rice,kg,Islamabad,91,8,0.540,0.446,0.634,95.455,88.720,102.189
+Rice,kg,Other towns,3559,302,1.170,1.046,1.295,93.329,92.172,94.486
+Rice,kg,All urban,10960,941,0.973,0.928,1.017,94.297,93.629,94.964
+Pulses,kg,Karachi,1964,168,0.345,0.324,0.366,98.142,97.498,98.787
+Pulses,kg,Lahore,1374,116,0.339,0.320,0.357,96.722,95.819,97.624
+Pulses,kg,Faisalabad,542,48,0.266,0.245,0.288,95.844,94.044,97.645
+Pulses,kg,Rawalpindi,499,44,0.233,0.209,0.256,88.774,84.254,93.294
+Pulses,kg,Gujranwala,627,56,0.250,0.223,0.277,98.052,96.768,99.335
+Pulses,kg,Multan,429,36,0.221,0.202,0.240,94.907,92.536,97.279
+Pulses,kg,Hyderabad,499,43,0.214,0.189,0.238,95.698,92.746,98.649
+Pulses,kg,Peshawar,854,76,0.327,0.305,0.349,96.871,95.562,98.180
+Pulses,kg,Quetta,522,44,0.354,0.319,0.389,99.242,98.526,99.958
+Pulses,kg,Islamabad,91,8,0.224,0.181,0.267,85.322,75.224,95.420
+Pulses,kg,Other towns,3559,302,0.245,0.234,0.256,95.255,94.183,96.327
+Pulses,kg,All urban,10960,941,0.283,0.276,0.290,95.925,95.394,96.456
+"Milk, fresh",litres,Karachi,1964,168,4.511,4.147,4.874,85.142,82.496,87.788
+"Milk, fresh",litres,Lahore,1374,116,9.039,8.592,9.485,96.196,95.056,97.337
+"Milk, fresh",litres,Faisalabad,542,48,8.494,7.684,9.303,96.742,94.861,98.624
+"Milk, fresh",litres,Rawalpindi,499,44,6.521,5.966,7.076,93.732,90.730,96.733
+"Milk, fresh",litres,Gujranwala,627,56,8.720,7.783,9.657,97.011,95.322,98.700
+"Milk, fresh",litres,Multan,429,36,8.381,7.627,9.136,97.685,96.449,98.922
+"Milk, fresh",litres,Hyderabad,499,43,5.363,4.767,5.959,98.626,97.293,99.958
+"Milk, fresh",litres,Peshawar,854,76,4.203,3.815,4.591,82.367,78.132,86.601
+"Milk, fresh",litres,Quetta,522,44,2.030,1.567,2.493,61.983,55.855,68.112
+"Milk, fresh",litres,Islamabad,91,8,6.413,4.405,8.421,90.246,82.704,97.789
+"Milk, fresh",litres,Other towns,3559,302,6.828,6.535,7.120,94.346,93.487,95.206
+"Milk, fresh",litres,All urban,10960,941,6.852,6.679,7.025,92.755,92.060,93.451
+"Milk, packaged",litres,Karachi,1964,168,0.435,0.264,0.605,12.473,9.653,15.293
+"Milk, packaged",litres,Lahore,1374,116,0.100,0.060,0.139,7.193,5.285,9.101
+"Milk, packaged",litres,Faisalabad,542,48,0.011,0.001,0.021,0.989,0.156,1.822
+"Milk, packaged",litres,Rawalpindi,499,44,0.089,0.034,0.144,5.713,2.193,9.233
+"Milk, packaged",litres,Gujranwala,627,56,0.052,0.005,0.098,2.026,0.802,3.250
+"Milk, packaged",litres,Multan,429,36,0.032,-0.003,0.067,2.778,0.432,5.124
+"Milk, packaged",litres,Hyderabad,499,43,0.020,0.001,0.039,3.136,0.724,5.548
+"Milk, packaged",litres,Peshawar,854,76,0.635,0.478,0.791,22.047,17.984,26.110
+"Milk, packaged",litres,Quetta,522,44,0.078,0.027,0.129,7.490,4.189,10.790
+"Milk, packaged",litres,Islamabad,91,8,0.228,-0.014,0.471,12.216,2.765,21.667
+"Milk, packaged",litres,Other towns,3559,302,0.059,0.047,0.070,3.664,3.005,4.324
+"Milk, packaged",litres,All urban,10960,941,0.153,0.116,0.189,6.394,5.630,7.157
+Vegetable ghee,kg,Karachi,1964,168,0.216,0.189,0.242,45.564,41.478,49.650
+Vegetable ghee,kg,Lahore,1374,116,0.482,0.431,0.533,57.449,52.414,62.484
+Vegetable ghee,kg,Faisalabad,542,48,0.721,0.659,0.784,80.979,76.078,85.879
+Vegetable ghee,kg,Rawalpindi,499,44,0.381,0.312,0.451,49.273,42.076,56.471
+Vegetable ghee,kg,Gujranwala,627,56,0.636,0.568,0.703,67.058,61.686,72.431
+Vegetable ghee,kg,Multan,429,36,0.618,0.569,0.667,86.928,83.317,90.538
+Vegetable ghee,kg,Hyderabad,499,43,0.408,0.297,0.520,60.183,50.994,69.372
+Vegetable ghee,kg,Peshawar,854,76,0.880,0.815,0.944,82.544,78.309,86.779
+Vegetable ghee,kg,Quetta,522,44,0.543,0.459,0.627,59.444,53.142,65.745
+Vegetable ghee,kg,Islamabad,91,8,0.375,0.217,0.533,55.682,38.176,73.188
+Vegetable ghee,kg,Other towns,3559,302,0.577,0.541,0.614,67.677,64.393,70.961
+Vegetable ghee,kg,All urban,10960,941,0.487,0.469,0.504,61.735,59.998,63.473
+Cooking oil,litres,Karachi,1964,168,0.968,0.913,1.023,92.100,89.771,94.429
+Cooking oil,litres,Lahore,1374,116,0.516,0.459,0.573,53.691,48.663,58.720
+Cooking oil,litres,Faisalabad,542,48,0.353,0.279,0.426,40.158,32.462,47.853
+Cooking oil,litres,Rawalpindi,499,44,0.648,0.555,0.740,63.892,56.441,71.344
+Cooking oil,litres,Gujranwala,627,56,0.559,0.456,0.663,48.989,42.776,55.202
+Cooking oil,litres,Multan,429,36,0.218,0.163,0.273,32.239,24.404,40.074
+Cooking oil,litres,Hyderabad,499,43,0.531,0.443,0.619,64.017,55.841,72.192
+Cooking oil,litres,Peshawar,854,76,0.352,0.266,0.438,27.328,21.290,33.366
+Cooking oil,litres,Quetta,522,44,0.408,0.339,0.478,41.899,35.578,48.221
+Cooking oil,litres,Islamabad,91,8,0.682,0.447,0.917,68.561,52.697,84.424
+Cooking oil,litres,Other towns,3559,302,0.402,0.366,0.439,45.350,42.122,48.577
+Cooking oil,litres,All urban,10960,941,0.561,0.540,0.583,57.544,55.860,59.228
+Sugar,kg,Karachi,1964,168,1.063,1.014,1.112,94.972,93.070,96.874
+Sugar,kg,Lahore,1374,116,0.890,0.840,0.941,97.574,96.780,98.369
+Sugar,kg,Faisalabad,542,48,1.154,1.045,1.263,97.642,95.912,99.372
+Sugar,kg,Rawalpindi,499,44,1.560,1.466,1.654,97.664,95.930,99.398
+Sugar,kg,Gujranwala,627,56,0.885,0.820,0.950,99.256,98.503,100.009
+Sugar,kg,Multan,429,36,1.185,1.105,1.266,98.843,97.888,99.797
+Sugar,kg,Hyderabad,499,43,1.076,0.979,1.172,98.432,96.771,100.093
+Sugar,kg,Peshawar,854,76,1.618,1.511,1.725,93.950,92.019,95.881
+Sugar,kg,Quetta,522,44,2.083,1.769,2.398,96.574,94.062,99.086
+Sugar,kg,Islamabad,91,8,1.599,1.444,1.755,98.864,96.636,101.091
+Sugar,kg,Other towns,3559,302,1.284,1.239,1.330,97.708,97.071,98.345
+Sugar,kg,All urban,10960,941,1.155,1.132,1.177,97.246,96.756,97.736
+Tea,grams,Karachi,1964,168,120.971,114.560,127.382,94.783,92.630,96.936
+Tea,grams,Lahore,1374,116,75.467,71.064,79.870,97.301,96.472,98.131
+Tea,grams,Faisalabad,542,48,66.390,59.252,73.529,96.053,93.880,98.225
+Tea,grams,Rawalpindi,499,44,88.508,77.625,99.391,97.475,95.049,99.901
+Tea,grams,Gujranwala,627,56,86.116,77.088,95.144,97.437,95.934,98.940
+Tea,grams,Multan,429,36,73.714,65.090,82.337,97.917,96.721,99.112
+Tea,grams,Hyderabad,499,43,96.280,86.414,106.145,100.000,100.000,100.000
+Tea,grams,Peshawar,854,76,116.384,110.108,122.659,98.499,97.188,99.809
+Tea,grams,Quetta,522,44,117.458,100.242,134.673,99.053,98.263,99.844
+Tea,grams,Islamabad,91,8,76.303,56.700,95.905,98.864,96.636,101.091
+Tea,grams,Other towns,3559,302,89.605,86.115,93.095,98.520,97.856,99.184
+Tea,grams,All urban,10960,941,92.028,89.809,94.247,97.287,96.731,97.842
+"Meat (beef, mutton, chicken)",kg,Karachi,1964,168,0.889,0.805,0.972,97.816,96.945,98.686
+"Meat (beef, mutton, chicken)",kg,Lahore,1374,116,0.662,0.601,0.723,84.453,81.936,86.969
+"Meat (beef, mutton, chicken)",kg,Faisalabad,542,48,0.724,0.551,0.897,80.876,75.798,85.954
+"Meat (beef, mutton, chicken)",kg,Rawalpindi,499,44,0.858,0.779,0.936,94.223,90.800,97.646
+"Meat (beef, mutton, chicken)",kg,Gujranwala,627,56,0.549,0.486,0.613,85.170,81.633,88.708
+"Meat (beef, mutton, chicken)",kg,Multan,429,36,0.568,0.458,0.678,96.065,94.541,97.589
+"Meat (beef, mutton, chicken)",kg,Hyderabad,499,43,0.758,0.640,0.876,95.296,92.449,98.143
+"Meat (beef, mutton, chicken)",kg,Peshawar,854,76,0.980,0.842,1.119,80.964,77.045,84.883
+"Meat (beef, mutton, chicken)",kg,Quetta,522,44,0.832,0.736,0.929,96.875,94.995,98.755
+"Meat (beef, mutton, chicken)",kg,Islamabad,91,8,0.965,0.693,1.238,93.276,86.771,99.782
+"Meat (beef, mutton, chicken)",kg,Other towns,3559,302,0.634,0.573,0.695,89.806,88.186,91.427
+"Meat (beef, mutton, chicken)",kg,All urban,10960,941,0.722,0.692,0.753,90.339,89.508,91.170
+Eggs,number,Karachi,1964,168,4.535,4.185,4.884,92.524,90.843,94.205
+Eggs,number,Lahore,1374,116,5.403,4.920,5.886,82.187,79.522,84.851
+Eggs,number,Faisalabad,542,48,3.890,3.455,4.325,88.293,84.473,92.112
+Eggs,number,Rawalpindi,499,44,4.547,3.848,5.246,72.591,65.337,79.845
+Eggs,number,Gujranwala,627,56,4.639,3.946,5.333,88.112,85.416,90.809
+Eggs,number,Multan,429,36,3.513,2.880,4.146,87.269,82.880,91.657
+Eggs,number,Hyderabad,499,43,3.349,2.836,3.863,80.504,74.658,86.350
+Eggs,number,Peshawar,854,76,1.963,1.423,2.503,66.120,61.306,70.935
+Eggs,number,Quetta,522,44,4.165,3.415,4.915,63.395,57.329,69.461
+Eggs,number,Islamabad,91,8,4.773,2.736,6.811,74.526,58.668,90.385
+Eggs,number,Other towns,3559,302,3.447,3.185,3.710,71.996,69.169,74.824
+Eggs,number,All urban,10960,941,4.190,4.031,4.349,81.317,80.132,82.502
+Fresh fruit,$,Karachi,1964,168,5.050,4.168,5.932,95.213,93.648,96.778
+Fresh fruit,$,Lahore,1374,116,4.528,4.047,5.009,90.690,88.890,92.489
+Fresh fruit,$,Faisalabad,542,48,3.438,2.884,3.993,80.215,75.932,84.498
+Fresh fruit,$,Rawalpindi,499,44,5.251,4.131,6.370,92.744,89.761,95.728
+Fresh fruit,$,Gujranwala,627,56,4.538,3.968,5.108,91.579,88.631,94.527
+Fresh fruit,$,Multan,429,36,4.126,3.050,5.201,93.981,91.494,96.469
+Fresh fruit,$,Hyderabad,499,43,2.871,2.370,3.372,89.834,85.965,93.704
+Fresh fruit,$,Peshawar,854,76,3.237,2.805,3.670,84.665,81.486,87.845
+Fresh fruit,$,Quetta,522,44,2.306,1.804,2.809,73.950,69.431,78.469
+Fresh fruit,$,Islamabad,91,8,6.788,3.894,9.682,96.780,92.417,101.143
+Fresh fruit,$,Other towns,3559,302,3.704,3.418,3.989,88.208,86.493,89.922
+Fresh fruit,$,All urban,10960,941,4.250,4.009,4.491,90.266,89.463,91.069
+Vegetables,$,Karachi,1964,168,8.886,8.343,9.429,99.372,99.002,99.743
+Vegetables,$,Lahore,1374,116,7.807,7.406,8.208,99.053,98.483,99.623
+Vegetables,$,Faisalabad,542,48,7.803,7.128,8.479,98.060,96.821,99.299
+Vegetables,$,Rawalpindi,499,44,8.796,8.170,9.423,97.664,94.974,100.354
+Vegetables,$,Gujranwala,627,56,8.021,7.197,8.845,99.008,98.137,99.879
+Vegetables,$,Multan,429,36,7.978,6.838,9.117,99.074,98.206,99.942
+Vegetables,$,Hyderabad,499,43,7.134,6.439,7.829,100.000,100.000,100.000
+Vegetables,$,Peshawar,854,76,8.380,7.917,8.843,98.835,97.822,99.848
+Vegetables,$,Quetta,522,44,7.024,6.200,7.849,99.811,99.439,100.182
+Vegetables,$,Islamabad,91,8,10.368,8.734,12.001,97.727,94.811,100.643
+Vegetables,$,Other towns,3559,302,7.261,6.965,7.556,99.107,98.743,99.470
+Vegetables,$,All urban,10960,941,7.968,7.778,8.157,99.012,98.747,99.277
+Cold drinks,litres,Karachi,1964,168,0.409,0.329,0.489,39.700,35.150,44.249
+Cold drinks,litres,Lahore,1374,116,0.506,0.399,0.613,37.248,32.467,42.029
+Cold drinks,litres,Faisalabad,542,48,0.684,0.576,0.792,61.505,54.287,68.722
+Cold drinks,litres,Rawalpindi,499,44,0.312,0.210,0.415,28.940,21.899,35.980
+Cold drinks,litres,Gujranwala,627,56,0.616,0.491,0.740,58.468,52.452,64.484
+Cold drinks,litres,Multan,429,36,0.318,0.216,0.419,41.827,30.887,52.766
+Cold drinks,litres,Hyderabad,499,43,0.271,0.194,0.349,34.419,25.609,43.228
+Cold drinks,litres,Peshawar,854,76,0.215,0.133,0.298,18.883,13.028,24.739
+Cold drinks,litres,Quetta,522,44,0.153,0.104,0.203,23.605,19.011,28.200
+Cold drinks,litres,Islamabad,91,8,0.339,0.119,0.558,33.618,17.376,49.859
+Cold drinks,litres,Other towns,3559,302,0.358,0.312,0.405,36.170,32.516,39.825
+Cold drinks,litres,All urban,10960,941,0.421,0.389,0.452,39.667,37.746,41.589
+Bottled water,litres,Karachi,1964,168,0.420,0.081,0.759,3.727,1.691,5.762
+Bottled water,litres,Lahore,1374,116,0.050,-0.008,0.108,1.522,0.487,2.556
+Bottled water,litres,Faisalabad,542,48,0.031,-0.004,0.066,1.931,0.211,3.650
+Bottled water,litres,Rawalpindi,499,44,0.059,0.003,0.115,3.654,0.944,6.363
+Bottled water,litres,Gujranwala,627,56,0.019,-0.013,0.052,0.298,-0.111,0.706
+Bottled water,litres,Multan,429,36,0.002,-0.001,0.005,0.463,-0.169,1.095
+Bottled water,litres,Hyderabad,499,43,0.042,-0.008,0.092,1.744,0.154,3.334
+Bottled water,litres,Peshawar,854,76,0.000,0.000,0.000,0.000,0.000,0.000
+Bottled water,litres,Quetta,522,44,0.001,-0.001,0.002,0.189,-0.182,0.561
+Bottled water,litres,Islamabad,91,8,0.251,-0.148,0.650,9.091,-2.077,20.259
+Bottled water,litres,Other towns,3559,302,0.063,0.035,0.091,2.433,1.856,3.010
+Bottled water,litres,All urban,10960,941,0.123,0.053,0.193,2.268,1.725,2.811
+Eating out & takeaway,$,Karachi,1964,168,15.515,11.978,19.051,95.985,94.640,97.331
+Eating out & takeaway,$,Lahore,1374,116,6.975,5.781,8.168,79.663,76.194,83.132
+Eating out & takeaway,$,Faisalabad,542,48,8.007,6.103,9.910,86.160,82.609,89.711
+Eating out & takeaway,$,Rawalpindi,499,44,11.646,9.626,13.665,96.329,94.441,98.217
+Eating out & takeaway,$,Gujranwala,627,56,7.032,5.519,8.545,82.781,79.229,86.333
+Eating out & takeaway,$,Multan,429,36,3.873,2.877,4.870,93.729,90.649,96.809
+Eating out & takeaway,$,Hyderabad,499,43,6.451,4.742,8.159,83.404,77.433,89.374
+Eating out & takeaway,$,Peshawar,854,76,6.369,5.362,7.376,78.608,73.538,83.677
+Eating out & takeaway,$,Quetta,522,44,5.479,3.231,7.727,61.777,53.707,69.847
+Eating out & takeaway,$,Islamabad,91,8,16.534,9.112,23.956,97.727,93.273,102.182
+Eating out & takeaway,$,Other towns,3559,302,5.191,4.602,5.779,80.771,78.204,83.338
+Eating out & takeaway,$,All urban,10960,941,8.509,7.703,9.315,85.856,84.765,86.948

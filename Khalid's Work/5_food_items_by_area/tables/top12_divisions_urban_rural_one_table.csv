@@ -1,0 +1,14 @@
+division,population (m) urban,spending per person ($/day) urban,sample_households urban,population (m) rural,spending per person ($/day) rural,sample_households rural
+Lahore (Punjab),15.243,9.318,1374,6.324,7.068,699
+Karachi (Sindh),17.842,9.902,1964,1.393,6.360,249
+Gujranwala (Punjab),7.464,8.203,627,10.641,7.362,1381
+Faisalabad (Punjab),6.129,9.342,542,9.674,6.704,1004
+Multan (Punjab),4.443,6.092,429,10.261,5.067,1082
+Dera Ghazi Khan (Punjab),2.750,5.390,237,10.961,4.303,1148
+Bahawalpur (Punjab),3.995,7.558,380,9.248,4.714,1086
+Rawalpindi (Punjab),6.249,9.154,499,5.667,7.574,730
+Hyderabad (Sindh),4.527,7.528,499,7.198,3.995,1715
+Peshawar (KP),2.739,7.571,854,8.821,5.076,688
+Malakand (KP),0.975,7.364,332,9.406,5.720,928
+Sargodha (Punjab),2.762,7.501,287,6.748,5.588,830
+Pakistan,92.931,8.353,10960,146.892,5.463,19163

@@ -1,0 +1,299 @@
+# hiespk concept dictionary, v0 (Phase 0 draft)
+#
+# One entry per concept the package can measure. A concept is defined ONCE, independent of any survey round.
+# Each round's specification (rounds/*.yaml) says where the concept is found in that round's raw files.
+# The crosswalk (crosswalk.csv) says which rounds have the concept and how comparable they are.
+#
+# Fields
+#   id          stable name, never reused for a different meaning (rename = new id + deprecation note)
+#   label       short human-readable name
+#   level       household | person | item   (the level the raw data is recorded at)
+#   type        id | design | count | money_month | binary | category | number | date
+#   unit        e.g. households, persons, Rs per month, years
+#   definition  what the concept means, in words
+#   derived     (optional) for concepts computed from other concepts, the formula in words
+#
+# Money concepts are always stored as Rs per month in the round's own prices; conversion to dollars or to another
+# year's prices is done by the measures module using parameters/ppp_cpi.csv, never inside a round spec.
+
+schema_version: "0.1"
+
+concepts:
+
+  # ------------------------------------------------------------------ identifiers and sample design
+  - id: hh.id
+    label: Household ID
+    level: household
+    type: id
+    unit: ""
+    definition: Unique identifier of the household within the round; used to join every file of the round.
+
+  - id: design.psu
+    label: Primary sampling unit
+    level: household
+    type: design
+    unit: ""
+    definition: Identifier of the primary sampling unit (enumeration block or village) the household was drawn from.
+
+  - id: design.stratum
+    label: Sampling stratum
+    level: household
+    type: design
+    unit: ""
+    definition: Stratum used in the sample design; needed, with the PSU, for design-based standard errors.
+
+  - id: design.weight
+    label: Household weight
+    level: household
+    type: design
+    unit: households
+    definition: Number of households in the population that the sampled household represents. The default weight for every estimate; population totals use weight × hh.size and must be requested explicitly.
+
+  - id: geo.province
+    label: Province
+    level: household
+    type: category
+    unit: ""
+    definition: Province (and Islamabad Capital Territory where the round codes it separately) of the household.
+
+  - id: geo.division
+    label: Administrative division
+    level: household
+    type: category
+    unit: ""
+    definition: "Administrative division of the household (urban and rural households alike). Divisions are not an official HIES reporting domain: samples are small in some divisions, so estimates need confidence intervals. Districts are coded only for rural households in HIES, so no district concept is defined for HIES rounds."
+
+  - id: geo.region
+    label: Urban or rural
+    level: household
+    type: category
+    unit: ""
+    definition: Urban or rural area of the household, as defined by PBS for the round.
+
+  - id: survey.quarter
+    label: Survey quarter
+    level: household
+    type: category
+    unit: ""
+    definition: Quarter of the fieldwork year in which the household was interviewed.
+
+  # ------------------------------------------------------------------ household members
+  - id: person.member
+    label: Usual household member
+    level: person
+    type: binary
+    unit: ""
+    definition: The person is a usual member of the household (people listed but not members are excluded from all counts).
+
+  - id: person.sex
+    label: Sex
+    level: person
+    type: category
+    unit: ""
+    definition: Sex of the person.
+
+  - id: person.age
+    label: Age
+    level: person
+    type: number
+    unit: years
+    definition: Age in completed years.
+
+  - id: person.relation_head
+    label: Relation to household head
+    level: person
+    type: category
+    unit: ""
+    definition: Relationship of the person to the head of household.
+
+  - id: hh.size
+    label: Household size
+    level: household
+    type: count
+    unit: persons
+    definition: Number of usual household members.
+    derived: count of persons with person.member = yes
+
+  # ------------------------------------------------------------------ consumption (all Rs per month)
+  - id: cons.total
+    label: Total consumption
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Value of all goods and services consumed by the household, whether bought or received in kind (wages in kind, own production including the rental value of an owned home, gifts and assistance). Durable purchases are included as recorded by PBS.
+    derived: cons.bought + cons.wages_in_kind + cons.own_production + cons.gifts
+
+  - id: cons.bought
+    label: Consumption paid in cash
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Part of total consumption paid for in cash.
+
+  - id: cons.wages_in_kind
+    label: Consumption received as wages in kind
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Part of total consumption received as payment in goods or services for work.
+
+  - id: cons.own_production
+    label: Consumption from own production
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Part of total consumption produced by the household itself, including the imputed rental value of an owner-occupied home.
+
+  - id: cons.gifts
+    label: Consumption received as gifts or assistance
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Part of total consumption received free as gifts or assistance.
+
+  - id: cons.imputed_rent
+    label: Imputed rent of owned home
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Estimated rental value of the home for owner-occupiers. Part of cons.own_production.
+
+  - id: cons.coicop_division
+    label: Consumption by COICOP division
+    level: item
+    type: category
+    unit: ""
+    definition: Classification of each consumption item into the 12 COICOP divisions (food, tobacco, clothing, housing and utilities, furnishings, health, transport, communication, recreation, education, restaurants and hotels, personal care and miscellaneous).
+
+  # ------------------------------------------------------------------ income (all Rs per month)
+  - id: income.work_wage
+    label: Cash income from wages and salaries
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Cash earnings of household members working as paid employees (monthly or daily), including wages received in kind and sold.
+
+  - id: income.work_business
+    label: Cash income from own non-farm business
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Cash earnings of household members who are employers, self-employed outside agriculture, or contributing family workers.
+
+  - id: income.work_farm
+    label: Cash income from farming and livestock
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Cash earnings of household members who are owner cultivators, sharecroppers, contract cultivators or livestock keepers.
+
+  - id: income.work_other
+    label: Cash income from work, other status
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Cash earnings reported by members whose employment status is not a work status (for example landlord, student, other). Kept separate so the work parts add up to total cash income from work.
+
+  - id: income.pension
+    label: Pensions
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Cash pensions and similar benefits received by household members.
+
+  - id: income.remit_domestic
+    label: Remittances from within Pakistan
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Money received from people living elsewhere in Pakistan.
+
+  - id: income.remit_abroad
+    label: Remittances from abroad
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Money received from abroad through any channel (bank, hundi/hawala, mobile, other).
+
+  - id: income.bisp_govt
+    label: BISP and government assistance
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Cash received from BISP/Ehsaas and other government assistance programmes.
+
+  - id: income.assistance
+    label: Other assistance received
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Assistance received from public or private bodies other than BISP/government programmes.
+
+  - id: income.boarders_gifts_sold
+    label: Receipts from boarders and gifts sold
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Receipts from boarders or lodgers, and gifts received in kind and then sold.
+
+  - id: income.zakat
+    label: Zakat and usher received
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Zakat or usher received in cash.
+
+  - id: income.rent
+    label: Rent received
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Rent received from land, buildings, business assets or farm equipment let out.
+
+  - id: income.profit
+    label: Profit and dividends
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Profit on savings, dividends and similar returns on financial assets.
+
+  - id: income.in_kind
+    label: Income in kind
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: Value of goods and services the household used without paying cash (wages in kind, own production including owned-home rent, gifts in kind). Equal to the non-cash part of consumption.
+    derived: cons.wages_in_kind + cons.own_production + cons.gifts
+
+  - id: income.full
+    label: Full household income
+    level: household
+    type: money_month
+    unit: Rs per month
+    definition: "All income of the household, cash and in kind. OPEN DECISION (v0): zakat is left out, following Experiment 1; the PBS definition of household income includes it."
+    derived: income.work_wage + income.work_business + income.work_farm + income.work_other + income.pension + income.remit_domestic + income.remit_abroad + income.bisp_govt + income.assistance + income.boarders_gifts_sold + income.rent + income.profit + income.in_kind
+
+  # ------------------------------------------------------------------ durable goods (binary: household owns at least one)
+  - {id: asset.television, label: Television (conventional), level: household, type: binary, unit: "", definition: The household owns at least one conventional television set.}
+  - {id: asset.lcd_led, label: LCD/LED television, level: household, type: binary, unit: "", definition: The household owns at least one LCD or LED television.}
+  - {id: asset.refrigerator, label: Refrigerator, level: household, type: binary, unit: "", definition: The household owns at least one refrigerator.}
+  - {id: asset.freezer, label: Freezer, level: household, type: binary, unit: "", definition: The household owns at least one freezer.}
+  - {id: asset.washing_machine, label: Washing machine, level: household, type: binary, unit: "", definition: The household owns at least one washing machine.}
+  - {id: asset.air_conditioner, label: Air conditioner, level: household, type: binary, unit: "", definition: The household owns at least one air conditioner.}
+  - {id: asset.air_cooler, label: Air cooler, level: household, type: binary, unit: "", definition: The household owns at least one air cooler.}
+  - {id: asset.fan, label: Electric fan, level: household, type: binary, unit: "", definition: The household owns at least one electric fan.}
+  - {id: asset.sewing_machine, label: Sewing machine, level: household, type: binary, unit: "", definition: The household owns at least one sewing machine.}
+  - {id: asset.solar_panel, label: Solar panel, level: household, type: binary, unit: "", definition: The household owns at least one solar panel.}
+  - {id: asset.bicycle, label: Bicycle, level: household, type: binary, unit: "", definition: The household owns at least one bicycle.}
+  - {id: asset.motorcycle, label: Motorcycle, level: household, type: binary, unit: "", definition: The household owns at least one motorcycle.}
+  - {id: asset.scooter, label: Scooter, level: household, type: binary, unit: "", definition: The household owns at least one scooter.}
+  - {id: asset.car, label: Car, level: household, type: binary, unit: "", definition: The household owns at least one car.}
+  - {id: asset.tractor, label: Tractor or trolley, level: household, type: binary, unit: "", definition: The household owns at least one tractor or tractor trolley.}
+
+  # ------------------------------------------------------------------ digital access
+  - {id: digital.mobile_any, label: Mobile phone, level: household, type: binary, unit: "", definition: At least one household member owns a mobile phone or smartphone.}
+  - {id: digital.smartphone_any, label: Smartphone, level: household, type: binary, unit: "", definition: At least one household member owns a smartphone.}
+  - {id: digital.internet_home, label: Internet facility at home, level: household, type: binary, unit: "", definition: "The household reports having an internet facility (any type of connection, including mobile data)."}
+  - {id: digital.desktop, label: Desktop computer, level: household, type: binary, unit: "", definition: The household has a desktop computer.}
+  - {id: digital.laptop, label: Laptop or notebook, level: household, type: binary, unit: "", definition: The household has a laptop or notebook computer.}
+  - {id: digital.tablet, label: Tablet, level: household, type: binary, unit: "", definition: The household has a tablet or iPad.}
